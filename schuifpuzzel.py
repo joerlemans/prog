@@ -1,4 +1,3 @@
-import doctest
 
 Board = list[list[int]]
 
