@@ -32,6 +32,7 @@ def move_tile(board: Board, tile: int) -> bool:
         valid = True
     if q == t and abs(p - s) == 1:
         board[p][q], board[s][t] = board[s][t], board[p][q]
+        valid = True
         
 
 def print_board(board: Board) -> None:
