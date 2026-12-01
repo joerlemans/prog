@@ -26,7 +26,7 @@ def move_tile(board: Board, tile: int) -> bool:
             if board[i][j] == 0:
                 s, t = i, j
                 break
-    if p == s and abs(q - t)
+    if p == s and abs(q - t) 
         
 
 def print_board(board: Board) -> None:
