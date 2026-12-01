@@ -82,7 +82,7 @@ def print_board(board: Board) -> None:
 def create_board() -> Board:
     """
     Initialiseert een bord van formaat 4 x 4.
-    Sorteert de nummers op aflopende volgorde van links boven naar rechts 
+    Sorteert de nummers op aflopende volgorde van links boven naar rechts
     beneden. De volgorde van de tegels 1 en 2 is verwisseld.
 
     >>> b = create_board()
