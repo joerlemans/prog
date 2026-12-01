@@ -22,7 +22,6 @@ def read_stopwords():
             # TODO put the word in the stopwords set
             # but make sure it is stripped from punctuation etc
             stopwords.add(word)
-            ...
     return stopwords
 
 def convert_word(word):
