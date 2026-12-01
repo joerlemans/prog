@@ -98,9 +98,6 @@ def create_board() -> Board:
     return [[15, 14, 13, 12], [11, 10, 9, 8], [7, 6, 5, 4], [3, 1, 2, 0]]
 
 if __name__ == '__main__':
-    # Voer automatisch de doctests uit
-    doctest.testmod()
-    
     print("Welkom bij de schuifpuzzel!")
     board = create_board()
     print(board)
