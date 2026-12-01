@@ -21,7 +21,7 @@ def read_stopwords():
         for word in file:
             # TODO put the word in the stopwords set
             # but make sure it is stripped from punctuation etc
-            
+            stopwords.add(word)
             ...
     return stopwords
 
