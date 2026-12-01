@@ -19,7 +19,8 @@ def print_board(board: Board) -> None:
     voorbeelden onderaan de opdracht.
     """
     for i in range(4):
-        for j in range(4)
+        for j in range(4):
+            
 
 def create_board() -> Board:
     """
