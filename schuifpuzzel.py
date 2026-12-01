@@ -22,6 +22,7 @@ def move_tile(board: Board, tile: int) -> bool:
                 p, q = i, j
                 break
     for i in range(4):
+        for j in range(4)
         
 
 def print_board(board: Board) -> None:
