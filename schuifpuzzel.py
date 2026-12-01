@@ -25,6 +25,7 @@ def create_board() -> Board:
     Sorteert de nummers op aflopende volgorde van links boven naar rechts beneden.
     De volgorde van de tegels 1 en 2 is verwisseld.
     """
+    return [[]]
 
 if __name__ == '__main__':
     print("Welkom bij de schuifpuzzel!")
