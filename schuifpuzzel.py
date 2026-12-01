@@ -16,6 +16,9 @@ def move_tile(board: Board, tile: int) -> bool:
     configuratie van het bord en geeft True. Als dat niet het geval is, blijft
     het bord in de oorspronkelijke configuratie en functie geeft False.
     """
+    for i in range(4):
+        for j in range(4):
+            
 
 def print_board(board: Board) -> None:
     """
