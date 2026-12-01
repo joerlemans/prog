@@ -6,7 +6,7 @@ def is_won(board: Board) -> bool:
     de configuratie winnend is, False als dat niet het geval is.
     """
     win = False
-    if board == [[0, 1, 2, 3], [4, 5, 6, 7]]
+    if board == [[0, 1, 2, 3], [4, 5, 6, 7], [8, 9, 10, 11], [12, 13, 14 ,15]]
 
 def move_tile(board: Board, tile: int) -> bool:
     """
