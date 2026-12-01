@@ -53,6 +53,7 @@ def create_index(filename, stopwords):
             for word in line.split():
                 if word.strip() not in stopwords:
                     index.setdefault(word.strip(), []).append(line_number)
+    print(index)
     return index
     
 
