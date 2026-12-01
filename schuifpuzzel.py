@@ -28,6 +28,7 @@ def move_tile(board: Board, tile: int) -> bool:
                 break
     if p == s and abs(q - t) == 1:
         
+        
 
 def print_board(board: Board) -> None:
     """
