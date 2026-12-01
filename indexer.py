@@ -51,7 +51,7 @@ def create_index(filename, stopwords):
             # TODO use the two variables `line_number` and `line`
             # to add each word from the line to index
             Index[line_number]
-            print(f"Line {line_number}: {line.strip()}")
+    print(f"Line {line_number}: {line.strip()}")
 
 def search_index(word, book_index):
     """
