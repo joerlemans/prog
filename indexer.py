@@ -52,7 +52,7 @@ def create_index(filename, stopwords):
             # to add each word from the line to index
             for word in line.split():
                 if word.strip() not in stopwords:
-                    
+                    index.setdefault(cleaned_word, []).append(line_number)
     
 
 def search_index(word, book_index):
