@@ -1,4 +1,3 @@
-
 Board = list[list[int]]
 
 def is_won(board: Board) -> bool:
