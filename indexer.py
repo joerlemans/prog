@@ -50,7 +50,7 @@ def create_index(filename, stopwords):
         for line_number, line in enumerate(file, 1):
             # TODO use the two variables `line_number` and `line`
             # to add each word from the line to index
-            Index[line_number] = line
+            Index[line_number] = line.strip()
     print(Index)
 
 def search_index(word, book_index):
