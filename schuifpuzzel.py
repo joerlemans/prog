@@ -71,8 +71,8 @@ def print_board(board: Board) -> None:
     ...              [7, 6, 5, 4], [3, 1, 2, 0]])
     15 14 13 12
     11 10  9  8
-     7  6  5  4 
-     3  1  2  0 
+     7  6  5  4
+     3  1  2  0
     """
     for i in range(4):
         for j in range(4):
