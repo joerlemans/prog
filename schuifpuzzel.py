@@ -23,7 +23,7 @@ def move_tile(board: Board, tile: int) -> bool:
                 break
     for i in range(4):
         for j in range(4):
-            if board[i][j] == tile:
+            if board[i][j] == 0:
                 s, t = i, j
                 break
         
