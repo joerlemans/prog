@@ -62,7 +62,7 @@ def search_index(word, book_index):
     Find the word in book_index. Returns a list of the line numbers where
     word occurs. If the word does not occur, returns an empty list.
     """
-    
+    return
 
 def show_search_results(searched_word, line_numbers):
     """
