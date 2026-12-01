@@ -21,7 +21,8 @@ def move_tile(board: Board, tile: int) -> bool:
             if board[i][j] == tile:
                 p, q = i, j
                 break
-    
+    for in range(4):
+        
 
 def print_board(board: Board) -> None:
     """
