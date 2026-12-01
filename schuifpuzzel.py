@@ -7,15 +7,21 @@ def is_won(board: Board) -> bool:
     Controleert of het bord in een winnende configuratie staat. Geeft True als
     de configuratie winnend is, False als dat niet het geval is.
 
-    >>> is_won([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12], [13, 14 ,15, 0]])
+    >>> b_win = [[0, 1, 2, 3], [4, 5, 6, 7], 
+    ...          [8, 9, 10, 11], [12, 13, 14, 15]]
+    >>> is_won(b_win)
     True
-    >>> is_won([[15, 14, 13, 12], [11, 10, 9, 8], [7, 6, 5, 4], [3, 1, 2, 0]])
+    >>> b_loss = [[15, 14, 13, 12], [11, 10, 9, 8], 
+    ...           [7, 6, 5, 4], [3, 1, 2, 0]]
+    >>> is_won(b_loss)
     False
-    >>> is_won([[1, 0, 2, 3], [4, 5, 6, 7], [8, 9, 10, 11], [12, 13, 14, 15]])
+    >>> b_almost = [[1, 0, 2, 3], [4, 5, 6, 7], 
+    ...             [8, 9, 10, 11], [12, 13, 14, 15]]
+    >>> is_won(b_almost)
     False
     """
     win = False
-    if board == [[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12], [13, 14 ,15, 0]]:
+    if board == [[0, 1, 2, 3], [4, 5, 6, 7], [8, 9, 10, 11], [12, 13, 14 ,15]]:
         win = True
     return win
 
@@ -25,10 +31,12 @@ def move_tile(board: Board, tile: int) -> bool:
     configuratie van het bord en geeft True. Als dat niet het geval is, blijft
     het bord in de oorspronkelijke configuratie en functie geeft False.
 
-    >>> b = [[1, 0, 2, 3], [4, 5, 6, 7], [8, 9, 10, 11], [12, 13, 14, 15]]
+    >>> b = [[1, 0, 2, 3], [4, 5, 6, 7], 
+    ...      [8, 9, 10, 11], [12, 13, 14, 15]]
     >>> move_tile(b, 1)
     True
-    >>> b == [[0, 1, 2, 3], [4, 5, 6, 7], [8, 9, 10, 11], [12, 13, 14, 15]]
+    >>> b == [[0, 1, 2, 3], [4, 5, 6, 7], 
+    ...       [8, 9, 10, 11], [12, 13, 14, 15]]
     True
     >>> move_tile(b, 15)
     False
@@ -57,18 +65,23 @@ def print_board(board: Board) -> None:
     Print alle rijen van het bord onder elkaar. Het format is zoals in de
     voorbeelden onderaan de opdracht.
 
-    >>> b = [[0, 1, 2, 3], [4, 5, 6, 7], [8, 9, 10, 11], [12, 13, 14, 15]]
+    >>> b = [[0, 1, 2, 3], [4, 5, 6, 7], 
+    ...      [8, 9, 10, 11], [12, 13, 14, 15]]
     >>> print_board(b)
      0  1  2  3 
      4  5  6  7 
      8  9 10 11 
     12 13 14 15 
-    >>> print_board([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12], [13, 14, 15, 0]])
+    >>> b2 = [[1, 2, 3, 4], [5, 6, 7, 8], 
+    ...       [9, 10, 11, 12], [13, 14, 15, 0]]
+    >>> print_board(b2)
      1  2  3  4 
      5  6  7  8 
      9 10 11 12 
     13 14 15  0 
-    >>> print_board([[15, 14, 13, 12], [11, 10, 9, 8], [7, 6, 5, 4], [3, 1, 2, 0]])
+    >>> b3 = [[15, 14, 13, 12], [11, 10, 9, 8], 
+    ...       [7, 6, 5, 4], [3, 1, 2, 0]]
+    >>> print_board(b3)
     15 14 13 12 
     11 10  9  8 
      7  6  5  4 
@@ -82,8 +95,8 @@ def print_board(board: Board) -> None:
 def create_board() -> Board:
     """
     Initialiseert een bord van formaat 4 x 4.
-    Sorteert de nummers op aflopende volgorde van links boven naar rechts 
-    beneden. De volgorde van de tegels 1 en 2 is verwisseld.
+    Sorteert de nummers op aflopende volgorde van links boven naar rechts beneden.
+    De volgorde van de tegels 1 en 2 is verwisseld.
 
     >>> b = create_board()
     >>> len(b)
@@ -96,7 +109,6 @@ def create_board() -> Board:
     return [[15, 14, 13, 12], [11, 10, 9, 8], [7, 6, 5, 4], [3, 1, 2, 0]]
 
 if __name__ == '__main__':
-    # Voer automatisch de doctests uit
     doctest.testmod()
     
     print("Welkom bij de schuifpuzzel!")
