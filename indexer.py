@@ -45,7 +45,7 @@ def create_index(filename, stopwords):
     * Empty strings and stopwords are ignored and not indexed.
     """
 
-    # sample code for reading the file
+    index = 
     with open(filename, "r") as file:
         for line_number, line in enumerate(file, 1):
             # TODO use the two variables `line_number` and `line`
