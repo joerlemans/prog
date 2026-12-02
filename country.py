@@ -20,7 +20,6 @@ if __name__ == '__main__':
     print(canada.population)
     print(canada.area)
 
-    # stap 2
     usa = Country('United States of America', 313914040, 9826675)
     print(canada.is_larger(usa)) # geeft True
 
