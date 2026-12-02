@@ -8,6 +8,8 @@ class LineSegment():
         self.point1 = point1
         self.point2 = point2
     
+    def 
+    
 if __name__ == '__main__':
 
     segment = LineSegment(Point(1, 1), Point(3, 2))
