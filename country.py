@@ -11,7 +11,7 @@ class Country():
     >>> print(canada.is_larger(usa))
     True
     >>> print(canada.population_density())
-
+    
     usa = Country('United States of America', 313914040, 9826675)
     print(usa)
     """
