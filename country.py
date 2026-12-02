@@ -3,6 +3,7 @@ class Country():
         self.name = name
         self.population = population
         self.area = area
+    
     def is_larger(self, other: 'Country'):
         return self.area > other.area
         
