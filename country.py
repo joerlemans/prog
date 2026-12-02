@@ -23,8 +23,6 @@ if __name__ == '__main__':
     usa = Country('United States of America', 313914040, 9826675)
     print(canada.is_larger(usa)) # geeft True
 
-    # stap 3
-    # bevolkingsdichtheid <- mensen per vierkante kilometer
     print(canada.population_density())
 
     # stap 4
