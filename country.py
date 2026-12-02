@@ -11,8 +11,7 @@ class Country():
         return self.population / self.area
     
     def __str__(self):
-        return f"United States of America has a population 
-        of 313914040 and is 9826675 square km."
+        return f"United States of America has a population of 313914040 and is 9826675 square km."
         
 if __name__ == '__main__':
 
