@@ -4,6 +4,7 @@ class Country():
     >>> print(canada.name)
     Canada
     >>> print(canada.population)
+    34482779
     print(canada.area)
 
     """
