@@ -39,17 +39,3 @@ class Country():
         """
         return f"{self.name} has a population of {self.population} and is {self.area} square km."
         
-if __name__ == '__main__':
-
-    canada = Country('Canada', 34482779, 9984670)
-    print(canada.name)
-    print(canada.population)
-    print(canada.area)
-
-    usa = Country('United States of America', 313914040, 9826675)
-    print(canada.is_larger(usa)) # geeft True
-
-    print(canada.population_density())
-
-    usa = Country('United States of America', 313914040, 9826675)
-    print(usa)
