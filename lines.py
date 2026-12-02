@@ -9,7 +9,7 @@ class LineSegment():
         self.point2 = point2
     
     def slope(self) -> float:
-        abs
+        abs(point)
         
     
 if __name__ == '__main__':
