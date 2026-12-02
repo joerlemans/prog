@@ -5,7 +5,7 @@ class Country():
     Canada
     >>> print(canada.population)
     34482779
-    print(canada.area)
+    >>> print(canada.area)
 
     """
     def __init__(self, name, population, area):
