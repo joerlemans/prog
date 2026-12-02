@@ -3,7 +3,7 @@ class Country():
         self.name = name
         self.population = population
         self.area = area
-    def
+    def is_larger()
 if __name__ == '__main__':
 
     # stap 1
