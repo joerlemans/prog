@@ -5,6 +5,7 @@ class Country():
         self.area = area
     def is_larger(self, other: 'Country'):
         
+        
 if __name__ == '__main__':
 
     # stap 1
