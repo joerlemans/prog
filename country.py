@@ -14,7 +14,7 @@ class Country():
         self.population = population
         self.area = area
     
-    def is_larger(self, other: 'Country') -> any:
+    def is_larger(self, other: 'Country') -> bool:
         """
         >>> canada = Country('Canada', 34482779, 9984670)
         >>> usa = Country('United States of America', 313914040, 9826675)
