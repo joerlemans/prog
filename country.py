@@ -31,6 +31,11 @@ class Country():
         self.area = area
     
     def is_larger(self, other: 'Country'):
+        """
+        >>> usa = Country('United States of America', 313914040, 9826675)
+    >>> print(canada.is_larger(usa))
+    True
+        """
         return self.area > other.area
     
     def population_density(self):
