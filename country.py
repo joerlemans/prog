@@ -1,4 +1,5 @@
-
+class Country():
+    
 if __name__ == '__main__':
 
     # stap 1
