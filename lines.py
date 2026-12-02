@@ -1,5 +1,5 @@
 class Point():
-    def __init__(self, int1: int, int2: int) :
+    def __init__(self, int1: int, int2: int) -> NOne:
         self.int1 = int1
         self.int2 = int2
 
