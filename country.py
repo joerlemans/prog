@@ -1,5 +1,5 @@
 class Country():
-    def __init__
+    def __init__(self, )
 if __name__ == '__main__':
 
     # stap 1
