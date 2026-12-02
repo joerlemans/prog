@@ -1,6 +1,6 @@
 class Country():
 
-    def __init__(self, name: str, population: , area) -> None:
+    def __init__(self, name: str, population: int, area) -> None:
         """
         >>> canada = Country('Canada', 34482779, 9984670)
         >>> print(canada.name)
