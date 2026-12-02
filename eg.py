@@ -8,4 +8,4 @@ class Rectangle():
     >>> rectangle1.area()
     7395
     """
-    def area()
+    def area():
