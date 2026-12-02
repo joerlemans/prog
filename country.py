@@ -7,7 +7,7 @@ class Country():
     def is_larger(self, other: 'Country'):
         return self.area > other.area
     
-    def population_density()
+    def population_density(self)
         
 if __name__ == '__main__':
 
