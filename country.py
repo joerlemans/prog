@@ -8,8 +8,7 @@ if __name__ == '__main__':
 
     # stap 1
     # per land: naam, aantal mensen, opp. in vierkante kilometers
-    canada = Countr
-    y('Canada', 34482779, 9984670)
+    canada = Country('Canada', 34482779, 9984670)
     print(canada.name)
     print(canada.population)
     print(canada.area)
