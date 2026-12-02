@@ -31,7 +31,7 @@ class Country():
         """
         return self.population / self.area
     
-    def __str__(self):
+    def __str__(self) -> str:
         """
         >>> usa = Country('United States of America', 313914040, 9826675)
         >>> print(usa)
