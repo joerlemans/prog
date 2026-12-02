@@ -7,3 +7,4 @@ class Rectangle():
     >>> rectangle1.y = 199
     >>> rectangle1.area()
     7395
+    """
