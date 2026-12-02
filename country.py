@@ -10,6 +10,10 @@ class Country():
     >>> usa = Country('United States of America', 313914040, 9826675)
     >>> print(canada.is_larger(usa))
     True
+    print(canada.population_density())
+
+    usa = Country('United States of America', 313914040, 9826675)
+    print(usa)
     """
     def __init__(self, name, population, area):
         self.name = name
