@@ -7,7 +7,8 @@ class Country():
     34482779
     >>> print(canada.area)
     9984670
-
+    usa = Country('United States of America', 313914040, 9826675)
+    print(canada.is_larger(usa))
     """
     def __init__(self, name, population, area):
         self.name = name
