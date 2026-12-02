@@ -4,7 +4,7 @@ class Point():
         self.int2 = int2
 
 class LineSegment():
-    def __init__(self, point1: 'Point', point2 : 'Point'):
+    def __init__(self, point1: 'Point', point2 : 'Point') > None:
         self.point1 = point1
         self.point2 = point2
     
