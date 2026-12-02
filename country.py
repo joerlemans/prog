@@ -25,7 +25,5 @@ if __name__ == '__main__':
 
     print(canada.population_density())
 
-    # stap 4
-    # definieer de __str__ method
     usa = Country('United States of America', 313914040, 9826675)
     print(usa)
