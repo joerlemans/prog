@@ -39,6 +39,10 @@ class Country():
         return self.area > other.area
     
     def population_density(self):
+        """
+        >>> print(canada.population_density())
+    3.4535722262227995
+        """
         return self.population / self.area
     
     def __str__(self):
