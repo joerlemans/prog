@@ -23,7 +23,7 @@ class Country():
         """
         return self.area > other.area
     
-    def population_density(self) -> any:
+    def population_density(self) -> float:
         """
         >>> canada = Country('Canada', 34482779, 9984670)
         >>> print(canada.population_density())
