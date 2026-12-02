@@ -1,21 +1,5 @@
 class Country():
-    """
-    >>> canada = Country('Canada', 34482779, 9984670)
-    >>> print(canada.name)
-    Canada
-    >>> print(canada.population)
-    34482779
-    >>> print(canada.area)
-    9984670
-    >>> usa = Country('United States of America', 313914040, 9826675)
-    >>> print(canada.is_larger(usa))
-    True
-    >>> print(canada.population_density())
-    3.4535722262227995
-    >>> usa = Country('United States of America', 313914040, 9826675)
-    >>> print(usa)
-    United States of America has a population of 313914040 and is 9826675 square km.
-    """
+
     def __init__(self, name, population, area):
         """
         >>> canada = Country('Canada', 34482779, 9984670)
