@@ -15,7 +15,6 @@ class Country():
         
 if __name__ == '__main__':
 
-    
     canada = Country('Canada', 34482779, 9984670)
     print(canada.name)
     print(canada.population)
