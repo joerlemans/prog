@@ -19,12 +19,12 @@ class Country():
     def __init__(self, name, population, area):
         """
         >>> canada = Country('Canada', 34482779, 9984670)
-    >>> print(canada.name)
-    Canada
-    >>> print(canada.population)
-    34482779
-    >>> print(canada.area)
-    9984670
+        >>> print(canada.name)
+        Canada
+        >>> print(canada.population)
+        34482779
+        >>> print(canada.area)
+        9984670
         """
         self.name = name
         self.population = population
