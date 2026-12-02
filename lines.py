@@ -12,6 +12,7 @@ class LineSegment():
         return abs(self.point1.int2 - self.point2.int2) / abs(self.point1.int1 - self.point2.int1)
     
     def length(self) -> float:
+        
     
 if __name__ == '__main__':
 
