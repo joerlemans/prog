@@ -2,6 +2,7 @@ class Country():
     """
     >>> canada = Country('Canada', 34482779, 9984670)
     >>> print(canada.name)
+    
     print(canada.population)
     print(canada.area)
 
