@@ -40,6 +40,7 @@ class Country():
     
     def population_density(self):
         """
+        >>> canada = Country('Canada', 34482779, 9984670)
         >>> print(canada.population_density())
         3.4535722262227995
         """
