@@ -9,6 +9,9 @@ class Country():
     
     def population_density(self):
         return self.population / self.area
+    
+    def __str__(self):
+        
         
 if __name__ == '__main__':
 
