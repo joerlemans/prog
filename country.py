@@ -17,6 +17,15 @@ class Country():
     United States of America has a population of 313914040 and is 9826675 square km.
     """
     def __init__(self, name, population, area):
+        """
+        >>> canada = Country('Canada', 34482779, 9984670)
+    >>> print(canada.name)
+    Canada
+    >>> print(canada.population)
+    34482779
+    >>> print(canada.area)
+    9984670
+        """
         self.name = name
         self.population = population
         self.area = area
