@@ -7,7 +7,7 @@ class Country():
     34482779
     >>> print(canada.area)
     9984670
-    usa = Country('United States of America', 313914040, 9826675)
+    >>> usa = Country('United States of America', 313914040, 9826675)
     print(canada.is_larger(usa))
     True
     """
