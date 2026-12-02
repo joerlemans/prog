@@ -13,7 +13,7 @@ class Country():
     >>> print(canada.population_density())
     3.4535722262227995
     >>> usa = Country('United States of America', 313914040, 9826675)
-    print(usa)
+    >>> print(usa)
     """
     def __init__(self, name, population, area):
         self.name = name
