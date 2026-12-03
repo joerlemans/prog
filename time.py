@@ -40,8 +40,7 @@ class Time():
         else:
             s = str(second)
         return f"{h}:{m}:{s}"
-            
-        
+
     
     def __add__(self, sec: int) -> 'Time':
         return self.to_string(self.to_seconds() + sec)
