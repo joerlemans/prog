@@ -46,7 +46,7 @@ class Time():
         return self.to_string(self.to_seconds() + sec)
     
     def __sub__(self, sec: int) -> 'Time':
-        return self.tos
+        return self.to_string
         
 if __name__ == '__main__':
     t = Time("10:31:00")
