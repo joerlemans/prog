@@ -11,6 +11,7 @@ class RGB():
         return RGB(r, g, b)
     
     def darker(self, scalar: float):
+        r = 
         
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
