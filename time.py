@@ -5,7 +5,8 @@ class Time():
         self.m = int(t[3] + t[4])
         self.s = int(t[6] + t[7])
     
-    def __str__(self):
+    def __str__(self) -> str:
+        
         
     
     def to_seconds(self) -> int:
