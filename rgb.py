@@ -5,7 +5,7 @@ class RGB():
         self.blue = blue
     
     def lighter(self, scalar: float) -> other: 'RGB':
-        RGB()
+        RGB(self.red)
     
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
