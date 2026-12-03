@@ -24,7 +24,7 @@ class Time():
         second = 0
         while sec > 0:
             second += 1
-            
+            sec -= 1
         
     
     def __add__(self, sec: int) -> 'Time':
