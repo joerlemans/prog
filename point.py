@@ -4,6 +4,9 @@ class Point():
         self.x = x
         self.y = y
     
+    def __str__(self):
+        
+    
     def __add__(self, other: 'Point') -> 'Point':
         x2 = self.x + other.x
         y2 = self.y + other.y
