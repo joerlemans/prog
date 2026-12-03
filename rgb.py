@@ -6,7 +6,8 @@ class RGB():
     
     def lighter(self, scalar: float) -> other: 'RGB':
         r = round(self.red + 255 * scalar)
-        g = round(self.green + 255 )
+        g = round(self.green + 255 * scalar)
+        
     
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
