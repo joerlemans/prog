@@ -14,6 +14,7 @@ class Time():
     08:00:00
     >>> print(t.prev_minute())
     10:30:00
+    
     >>> print(t)
     10:31:00
     >>> print(t + 3600)
