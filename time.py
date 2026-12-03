@@ -7,7 +7,7 @@ class Time():
     
     def __add__(self, sec: int):
         while sec > 60:
-            sec -
+            sec - 60
         
 if __name__ == '__main__':
     t = Time("10:31:00")
