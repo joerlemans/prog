@@ -11,6 +11,7 @@ class Point():
     def __str__(self) -> str:
         """
         print(p3)
+        
         """
         return f"({self.x}, {self.y})"
     
