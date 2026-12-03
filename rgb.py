@@ -14,6 +14,7 @@ class RGB():
         r = round(self.red - self.red * scalar)
         g = round(self.green - self.green * scalar)
         b = round(self.blue - self.blue * scalar)
+        return RGB(r, g, b)
         
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
