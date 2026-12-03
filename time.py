@@ -7,7 +7,7 @@ class Time():
     10:32:30
     >>> print(t - 45)
     10:30:15
-    print(t.next_hour())
+    >>> print(t.next_hour())
     print(t.prev_minute())
     print(t)       
     """
