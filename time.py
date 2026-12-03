@@ -16,6 +16,8 @@ class Time():
         hour = 0
         while sec >= 3600:
             hour += 1
+        minute = 0
+        while
     
     def __add__(self, sec: int) -> 'Time':
         return to_string(self.to_seconds() + sec)
