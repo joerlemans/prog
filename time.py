@@ -21,7 +21,7 @@ class Time():
         while sec >= 60:
             minute += 1
             sec -= 60
-        second
+        second = 0
         while sec > 0:
             
         
