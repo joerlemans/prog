@@ -31,7 +31,7 @@ class Time():
             h = "0" + str(hour)
         else:
             h = str(hour)
-        elif minute < 10:
+        elseelif minute < 10:
             m = "0" + str(minute)
         else:
             m = str(minute)
