@@ -1,4 +1,5 @@
-
+class Time():
+    
 if __name__ == '__main__':
     t = Time("10:31:00")
     print(t + 90)          # 90 seconden later
