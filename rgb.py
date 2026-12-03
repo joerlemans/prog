@@ -4,6 +4,12 @@ class RGB():
     >>> print(c)
     
     """
+    
+    def __init__(self, red, green, blue) -> None:
+        self.red = red
+        self.green = green
+        self.blue = blue
+    
     def __str__(self) -> str:
         """
         >>> c = RGB(100, 150, 200)
@@ -11,11 +17,6 @@ class RGB():
         RGB(100, 150, 200)
         """
         return f"RGB({self.red}, {self.green}, {self.blue})"
-    
-    def __init__(self, red, green, blue) -> None:
-        self.red = red
-        self.green = green
-        self.blue = blue
     
     def lighter(self, scalar: float) -> object:
         r = round(self.red + (255 - self.red) * scalar)
