@@ -18,7 +18,7 @@ class RGB():
     
     def invert(self):
         r = round(255 - self.red)
-        
+        g = round(255 - self.green)
         
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
