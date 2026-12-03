@@ -16,6 +16,7 @@ class Time():
         hour = 0
         while sec >= 3600:
             hour += 1
+            sec -= 1
         minute = 0
         while sec >= 60:
             minute += 1
