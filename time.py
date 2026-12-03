@@ -4,7 +4,7 @@ class Time():
     >>> print(t.to_seconds())
     37860
     print(t + 90)          
-    print(t - 45)          # 45 seconden eerder
+    print(t - 45
     print(t.next_hour())   # 11:00:00
     print(t.prev_minute()) # 10:30:00
     print(t)       
