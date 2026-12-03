@@ -49,7 +49,7 @@ class Time():
         return Time(self.to_string(self.to_seconds() - sec))
     
     def next_hour(self):
-        return Time(self.to_string(self.to_seconds() - sec))
+        return Time(self.to_string(self.to_seconds() + 3600))
         
 if __name__ == '__main__':
     t = Time("10:31:00")
