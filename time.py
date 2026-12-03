@@ -3,7 +3,7 @@ class Time():
     def __init__(self, t: str) -> None:
         self.h = t[0] + t[1]
         self.m = t[3] + t[4]
-        self.s = int(t[6] + t[7]
+        self.s = int(t[6] + t[7])
     
     def to_seconds(self) -> int:
         return self.h * 3600 + self.m * 60 + self.s
