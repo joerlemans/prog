@@ -12,7 +12,7 @@ class Time():
     def to_seconds(self) -> int:
         return self.h * 3600 + self.m * 60 + self.s
     
-    def to_string(self, secs)
+    def to_string(self, sec: int)
     
     def __add__(self, sec: int) -> 'Time':
         retrun to_string(self.to_seconds() + sec)
