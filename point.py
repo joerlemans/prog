@@ -30,7 +30,12 @@ class Point():
     
     def distance_to(self, other: 'Point') -> float:
         """
-        
+        p1 = Point(2, 3)
+        p2 = Point(5, -1)
+        p3 = p1 + p2
+        print(p3)  # Point(7, 2)
+
+        print(p1.distance_to(p2))
         """
         dx = other.x - self.x
         dy = other.y - self.y
