@@ -28,6 +28,7 @@ class Time():
         if hour >= 24:
             hour = hour - 24
         
+        
     
     def __add__(self, sec: int) -> 'Time':
         return to_string(self.to_seconds() + sec)
