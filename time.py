@@ -19,7 +19,7 @@ class Time():
     >>> print(t)
     10:31:00
     >>> print(h)
-    07:
+    07:24;56
     >>> print(t + 3600)
     11:31:00
     >>> print(t + 1)
