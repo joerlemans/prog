@@ -44,7 +44,7 @@ class Time():
     
     def to_string(self, sec: int) -> str:
         if sec < 0:
-            sec =
+            sec = 24 * 3600 + sec
         if sec > 24 * 3600
         hour = 0
         while sec >= 3600:
