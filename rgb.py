@@ -43,6 +43,12 @@ class RGB():
         return RGB(r, g, b)
     
     def invert(self) -> 'RGB':
+        """
+        >>> c = RGB(100, 150, 200)
+        >>> inv = c.invert()
+        >>> inv.red, inv.green, inv.blue
+        (155, 105, 55)
+        """
         r = round(255 - self.red)
         g = round(255 - self.green)
         b = round(255 - self.blue)
