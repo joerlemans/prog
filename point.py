@@ -11,8 +11,8 @@ class Point():
     def __str__(self) -> str:
         """
         p1 = Point(2, 3)
-    p2 = Point(5, -1)
-    p3 = p1 + p2
+        p2 = Point(5, -1)
+        >>> p3 = p1 + p2
         >>> print(p3)
         (7, 2)
         """
