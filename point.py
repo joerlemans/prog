@@ -1,3 +1,4 @@
+
 if __name__ == '__main__':
     p1 = Point(2, 3)
     p2 = Point(5, -1)
