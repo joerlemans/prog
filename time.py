@@ -39,7 +39,7 @@ class Time():
             s = "0" + str(second)
         else:
             s = str(second)
-        return f"{}{}{}"
+        return f"{h}{m}{s}"
             
         
     
