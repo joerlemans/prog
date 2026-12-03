@@ -4,6 +4,13 @@ class RGB():
     >>> print(c)
     
     """
+    def __str__(self) -> str:
+        """
+        >>> c = RGB(100, 150, 200)
+        >>> print(c)
+        RGB(100, 150, 200)
+        """
+        return f"RGB({self.red}, {self.green}, {self.blue})"
     def __init__(self, red, green, blue) -> None:
         self.red = red
         self.green = green
