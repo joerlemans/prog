@@ -44,6 +44,7 @@ class Time():
     
     def __add__(self, sec: int) -> 'Time':
         new_time = self.to_string(self.to_seconds() + sec)
+        return()
     
     def __sub__(self, sec: int) -> 'Time':
         return self.to_string(self)
