@@ -28,6 +28,7 @@ class Time():
     10:31:01
     >>> print(t2 + 4)
     07:25:00
+    >>> 
     """
     
     def __init__(self, t: str) -> None:
