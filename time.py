@@ -3,7 +3,7 @@ class Time():
     >>> t = Time("10:31:00")
     >>> print(t.to_seconds())
     37860
-    print(t + 90)          
+    print(t + 90)
     print(t - 45
     print(t.next_hour())   # 11:00:00
     print(t.prev_minute()) # 10:30:00
