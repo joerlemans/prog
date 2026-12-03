@@ -30,7 +30,7 @@ class Point():
     
     def distance_to(self, other: 'Point') -> float:
         dx = other.x - self.x
-        dy = other.x - self.x
+        dy = other.y - self.x
         return (dx**2 + dy**2)**0.5
 
 if __name__ == '__main__':
