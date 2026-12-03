@@ -29,7 +29,7 @@ class Time():
     10:31:01
     >>> print(t2 + 4)
     07:25:00
-    >>> print(t5.prev_minute())
+    >>> print(t5 - 45)
     23:59:45
     """
     
