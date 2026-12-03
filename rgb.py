@@ -21,7 +21,7 @@ class RGB():
         g = round(255 - self.green)
         b = round(255 - self.blue)
         return RGB(r, g ,b)
-        
+    
     
         
 if __name__ == '__main__':
