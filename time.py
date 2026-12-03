@@ -30,6 +30,7 @@ class Time():
         if hour < 10:
             hs = "0" + str(hour)
         else:
+            hs = str
             
         
     
