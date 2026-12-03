@@ -30,7 +30,7 @@ class RGB():
         b = round(self.blue - self.blue * scalar)
         return RGB(r, g, b)
     
-    def invert(self) -> object:
+    def invert(self) -> 'RGB':
         r = round(255 - self.red)
         g = round(255 - self.green)
         b = round(255 - self.blue)
