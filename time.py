@@ -51,7 +51,7 @@ class Time():
     def next_hour(self) -> 'Time':
         return Time(self.to_string(self.to_seconds() + 3600))
     
-    
+    def 
         
 if __name__ == '__main__':
     t = Time("10:31:00")
