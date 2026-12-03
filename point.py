@@ -3,7 +3,6 @@ class Point():
     def __init__(self, x: int, y: int) -> None:
         """
         >>> p1 = Point(2, 3)
-        
         >>> p2 = Point(5, -1)
         """
         self.x = x
