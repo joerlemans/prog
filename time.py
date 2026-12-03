@@ -8,7 +8,7 @@ class Time():
     def to_seconds(self) -> int:
         return self.h * 3600 + self.m * 60 + self.s
     
-    def __add__(self, sec: int):
+    #def __add__(self, sec: int):
         
         
 if __name__ == '__main__':
