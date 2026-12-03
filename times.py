@@ -46,7 +46,7 @@ class Time():
         return int(self.hours) * 3600 + int(self.minutes) * 60 + int(self.seconds)
     
 
-def to_string(self, sec: int) -> str:
+    def to_string(self, sec: int) -> str:
         # Dit vangt zowel negatieve seconden als tijdgroei > 24 uur in één keer op!
         sec = sec % (24 * 3600)
 
