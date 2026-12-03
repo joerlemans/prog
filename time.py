@@ -11,7 +11,7 @@ class Time():
     def __add__(self, sec: int) -> 'Time':
         new = self.to_seconds + sec
         while new >= 3600:
-            
+            hour += 1
             
         
 if __name__ == '__main__':
