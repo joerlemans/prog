@@ -6,7 +6,7 @@ class Time():
         self.s = t[6] + t[7]
     
     def to_seconds(self) -> int:
-        return self.h * 3600 + self.minutes * 60 + self.seconds
+        return self.h * 3600 + self.m * 60 + self.seconds
     
     def __add__(self, sec: int):
         while sec > 60:
