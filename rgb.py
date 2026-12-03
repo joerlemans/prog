@@ -26,7 +26,7 @@ class RGB():
         r = hex(self.red).removeprefix("0x")
         g = hex(self.green)
         b = hex(self.blue)
-        return f""
+        return f"#"
         
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
