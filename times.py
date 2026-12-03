@@ -36,7 +36,7 @@ class Time():
         self.seconds = t[6] + t[7]
     
     def __str__(self) -> str:
-        return f"{self.h}:{self.m}:{self.s}"
+        return f"{self.hours}:{self.m}:{self.s}"
         
     
     def to_seconds(self) -> int:
