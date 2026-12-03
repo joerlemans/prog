@@ -47,7 +47,6 @@ class Time():
     
 
     def to_string(self, sec: int) -> str:
-        # Dit vangt zowel negatieve seconden als tijdgroei > 24 uur in één keer op!
         sec = sec % (24 * 3600)
 
         hour = sec // 3600
