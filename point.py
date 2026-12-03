@@ -13,7 +13,7 @@ class Point():
         return Point(x2, y2)
     
     def distance_to(self, other: 'Point') -> 'Point':
-        dx = 
+        dx = self.x
 if __name__ == '__main__':
     p1 = Point(2, 3)
     p2 = Point(5, -1)
