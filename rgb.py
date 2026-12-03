@@ -24,6 +24,8 @@ class RGB():
     
     def to_hex(self) -> str:
         r = hex(self.red)
+        g = hex(self.green)
+        b = hex(self.blue)
         
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
