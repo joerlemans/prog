@@ -18,7 +18,8 @@ class Point():
         return (dx**2 + dy**2)**0.5
 
 if __name__ == '__main__':
-    c
+    p1 = Point(2, 3)
+    p2 = Point(5, -1)
     p3 = p1 + p2
     print(p3)  # Point(7, 2)
 
