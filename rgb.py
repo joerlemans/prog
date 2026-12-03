@@ -12,6 +12,7 @@ class RGB():
     
     def darker(self, scalar: float):
         r = round(self.red - self.red * scalar)
+        g = round(self.green - self.green * scalar)
         
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
