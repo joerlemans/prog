@@ -1,7 +1,7 @@
 class Time():
     
     def __init__(self, t: str):
-        self.t = t
+        self.h
         
 if __name__ == '__main__':
     t = Time("10:31:00")
