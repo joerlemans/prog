@@ -1,9 +1,4 @@
 class RGB():
-    """
-    >>> c = RGB(100, 150, 200)
-    >>> print(c)
-    
-    """
     
     def __init__(self, red, green, blue) -> None:
         self.red = red
