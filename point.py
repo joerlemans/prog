@@ -3,7 +3,7 @@ class Point():
     def __init__(self, x: int, y: int) -> None:
         self.x = x
         self.y = y
-    
+    def __add__(self, other: 'Point') -> 'Point':
 if __name__ == '__main__':
     p1 = Point(2, 3)
     p2 = Point(5, -1)
