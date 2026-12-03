@@ -22,7 +22,7 @@ class RGB():
         b = round(255 - self.blue)
         return RGB(r, g ,b)
     
-    def
+    def to_hex
         
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
