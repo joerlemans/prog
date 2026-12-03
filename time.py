@@ -36,7 +36,7 @@ class Time():
         else:
             m = str(minute)
         if second == 0:
-            
+            s = "00"
         if second < 10:
             s = "0" + str(second)
         else:
