@@ -9,7 +9,7 @@ class Time():
         return self.h * 3600 + self.m * 60 + self.s
     
     def __add__(self, sec: int) -> 'Time':
-        self.
+        self.to
         
         
 if __name__ == '__main__':
