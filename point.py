@@ -18,8 +18,8 @@ class Point():
     def __add__(self, other: 'Point') -> 'Point':
         """
         p1 = Point(2, 3)
-    p2 = Point(5, -1)
-    p3 = p1 + p2
+        p2 = Point(5, -1)
+        p3 = p1 + p2
         """
         x2 = self.x + other.x
         y2 = self.y + other.y
