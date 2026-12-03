@@ -27,7 +27,7 @@ class Time():
             sec -= 1
         if hour >= 24:
             hour = hour - 24
-        elif hour < 10:
+        if hour < 10:
             h = "0" + str(hour)
         else:
             h = str(hour)
