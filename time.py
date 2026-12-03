@@ -13,11 +13,7 @@ class Time():
         return self.h * 3600 + self.m * 60 + self.s
     
     def __add__(self, sec: int) -> 'Time':
-        new = self.to_seconds + sec
-        hour = 0
-        while new >= 3600:
-            hour += 1
-        min
+        
         
 if __name__ == '__main__':
     t = Time("10:31:00")
