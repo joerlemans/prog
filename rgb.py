@@ -26,6 +26,7 @@ class RGB():
         r = hex(self.red)
         g = hex(self.green)
         b = hex(self.blue)
+        return r, g, b
         
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
