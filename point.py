@@ -5,6 +5,7 @@ class Point():
         self.y = y
     
     def __add__(self, other: 'Point') -> 'Point':
+        
         return Point()
 if __name__ == '__main__':
     p1 = Point(2, 3)
