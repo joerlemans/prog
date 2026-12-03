@@ -33,7 +33,8 @@ class Time():
             hs = str(hour)
         if minute < 10:
             ms = "0" + str(minute)
-        else: 
+        else:
+            
             
         
     
