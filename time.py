@@ -5,7 +5,7 @@ class Time():
         self.m = t[3] + t[4]
         self.s = t[6] + t[7]
     
-    def __add__(self,):
+    def __add__(self, i):
         
 if __name__ == '__main__':
     t = Time("10:31:00")
