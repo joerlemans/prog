@@ -14,6 +14,8 @@ class Point():
     
     def distance_to(self, other: 'Point') -> 'Point':
         dx = other.x - self.x
+        dy = other.x - self.x
+        
 if __name__ == '__main__':
     p1 = Point(2, 3)
     p2 = Point(5, -1)
