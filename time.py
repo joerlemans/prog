@@ -13,7 +13,7 @@ class Time():
         return self.h * 3600 + self.m * 60 + self.s
     
     def __add__(self, sec: int) -> 'Time':
-        return to_seconds(self) + sec
+        return to_seconds() + sec
         
 if __name__ == '__main__':
     t = Time("10:31:00")
