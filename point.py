@@ -11,7 +11,7 @@ class Point():
     def __str__(self) -> str:
         """
         print(p3)
-        
+        (7, 2)
         """
         return f"({self.x}, {self.y})"
     
