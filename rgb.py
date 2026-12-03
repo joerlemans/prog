@@ -20,7 +20,7 @@ class RGB():
         r = round(255 - self.red)
         g = round(255 - self.green)
         b = round(255 - self.blue)
-        
+        return RGB(r, g ,b)
         
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
