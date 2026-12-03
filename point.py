@@ -9,6 +9,9 @@ class Point():
         self.y = y
     
     def __str__(self) -> str:
+        """
+        print(p3)
+        """
         return f"({self.x}, {self.y})"
     
     def __add__(self, other: 'Point') -> 'Point':
