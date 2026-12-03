@@ -54,7 +54,6 @@ class Time():
         minute = (sec % 3600) // 60
         second = sec % 60
 
-        
         h = f"0{hour}" if hour < 10 else str(hour)
         m = f"0{minute}" if minute < 10 else str(minute)
         s = f"0{second}" if second < 10 else str(second)
