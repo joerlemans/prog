@@ -10,6 +10,7 @@ class Time():
     >>> print(t.next_hour())
     11:00:00
     print(t.prev_minute())
+    
     print(t)       
     """
     
