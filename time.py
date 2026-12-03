@@ -44,6 +44,8 @@ class Time():
     
     def __add__(self, sec: int) -> 'Time':
         return self.to_string(self.to_seconds() + sec)
+    
+    def __sub__
         
 if __name__ == '__main__':
     t = Time("10:31:00")
