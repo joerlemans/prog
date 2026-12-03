@@ -24,7 +24,7 @@ class RGB():
     
     def to_hex(self) -> str:
         r = hex(self.red).removeprefix("0x")
-        g = hex(self.green)
+        g = hex(self.green).removeprefix()
         b = hex(self.blue)
         return f"#{r}{g}{b}"
         
