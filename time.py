@@ -66,7 +66,7 @@ class Time():
         return Time(self.to_string(self.to_seconds() + sec))
     
     def prev_minute(self) -> 'Time':
-        sec 
+        sec =
         return Time(self.to_string(self.to_seconds() - 60))
         
 if __name__ == '__main__':
