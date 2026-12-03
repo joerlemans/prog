@@ -6,7 +6,7 @@ class Time():
         self.s = int(t[6] + t[7])
     
     def __str__(self) -> str:
-        return f"{}{}{}"
+        return f"{self.h}{}{}"
         
     
     def to_seconds(self) -> int:
