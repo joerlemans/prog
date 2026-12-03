@@ -1,5 +1,5 @@
 class Point():
-    def __init__(self):
+    def __init__(self, x: int, y: int):
         self.x = x
         self.y = y
 if __name__ == '__main__':
