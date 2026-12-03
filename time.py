@@ -21,6 +21,8 @@ class Time():
         while sec >= 60:
             minute += 1
             sec -= 60
+        while sec > 0:
+            
         
     
     def __add__(self, sec: int) -> 'Time':
