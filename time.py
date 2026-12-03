@@ -48,7 +48,7 @@ class Time():
     def __sub__(self, sec: int) -> 'Time':
         return Time(self.to_string(self.to_seconds() - sec))
     
-    def next_hour(self):
+    def next_hour(self) -> :
         return Time(self.to_string(self.to_seconds() + 3600))
         
 if __name__ == '__main__':
