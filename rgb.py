@@ -1,5 +1,8 @@
 class RGB():
-    
+    def __init__(self):
+        self.red = red
+        self.green = green
+        self.blue = blue
     
 if __name__ == '__main__':
     c = RGB(100, 150, 200)
