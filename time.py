@@ -18,6 +18,8 @@ class Time():
     07:23:00
     >>> print(t)
     10:31:00
+    >>> print(h)
+    
     >>> print(t + 3600)
     11:31:00
     >>> print(t + 1)
