@@ -5,7 +5,7 @@ class Point():
         self.y = y
     
     def __str__(self):
-        return
+        return f"({})"
     
     def __add__(self, other: 'Point') -> 'Point':
         x2 = self.x + other.x
