@@ -10,7 +10,8 @@ class Time():
     
     def __add__(self, sec: int) -> 'Time':
         new = self.to_seconds + sec
-        while new >
+        while new >= 3600:
+            
             
         
 if __name__ == '__main__':
