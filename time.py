@@ -10,7 +10,7 @@ class Time():
         
     
     def to_seconds(self) -> int:
-        return int(self.h) * 3600 + int(self.m * 60 + self.s
+        return int(self.h) * 3600 + int(self.m) * 60 + self.s
     
     def to_string(self, sec: int) -> str:
         hour = 0
