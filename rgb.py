@@ -4,7 +4,7 @@ class RGB():
         self.green = green
         self.blue = blue
     
-    def lighter(self, scalar: float):
+    def lighter(self, scalar: float) -> object:
         r = round(self.red + (255 - self.red) * scalar)
         g = round(self.green + (255 - self.green) * scalar)
         b = round(self.blue + (255 - self.blue) * scalar)
