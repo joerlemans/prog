@@ -1,7 +1,7 @@
 class Time():
     
     def __init__(self, t: str) -> None:
-        self.h = t[0] + t[1]
+        self.h = int(t[0] + t[1]
         self.m = int(t[3] + t[4])
         self.s = int(t[6] + t[7])
     
