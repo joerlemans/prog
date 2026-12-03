@@ -46,36 +46,19 @@ class Time():
         return int(self.hours) * 3600 + int(self.minutes) * 60 + int(self.seconds)
     
     def to_string(self, sec: int) -> str:
-        if sec < 0:
-            sec = (24 * 3600) % sec
-        if sec > 24 * 3600:
-            sec = sec % 24 * 3600
-        hour = 0
-        while sec >= 3600:
-            hour += 1
-            sec -= 3600
-        minute = 0
-        while sec >= 60:
-            minute += 1
-            sec -= 60
-        second = 0
-        while sec > 0:
-            second += 1
-            sec -= 1
-        if hour >= 24:
-            hour = hour - 24
-        if hour < 10:
-            h = "0" + str(hour)
-        else:
-            h = str(hour)
-        if minute < 10:
-            m = "0" + str(minute)
-        else:
-            m = str(minute)
-        if second < 10:
-            s = "0" + str(second)
-        else:
-            s = str(second)
+def to_string(self, sec: int) -> str:
+        # Dit vangt zowel negatieve seconden als tijdgroei > 24 uur in één keer op!
+        sec = sec % (24 * 3600)
+
+        hour = sec // 3600
+        minute = (sec % 3600) // 60
+        second = sec % 60
+
+        # Formatteer naar strings met voorloopnullen
+        h = f"0{hour}" if hour < 10 else str(hour)
+        m = f"0{minute}" if minute < 10 else str(minute)
+        s = f"0{second}" if second < 10 else str(second)
+
         return f"{h}:{m}:{s}"
 
     
