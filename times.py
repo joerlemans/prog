@@ -4,6 +4,7 @@ class Time():
     >>> t2 = Time("07:24:56")
     >>> t3 = Time("15:00:00")
     >>> t4 = Time("17:54:32")
+    >>> t5 = Time("00:00:30")
     >>> print(t.to_seconds())
     37860
     >>> print(t + 90)
