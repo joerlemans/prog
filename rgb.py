@@ -1,6 +1,6 @@
 class RGB():
     """
-    
+    >>> RGB()
     """
     def __init__(self, red, green, blue) -> None:
         self.red = red
