@@ -13,7 +13,8 @@ class Time():
         return self.h * 3600 + self.m * 60 + self.s
     
     def to_string(self, sec: int):
-        while sec 
+        while sec >= 3600:
+            hour += 1
     
     def __add__(self, sec: int) -> 'Time':
         return to_string(self.to_seconds() + sec)
