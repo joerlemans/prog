@@ -55,6 +55,11 @@ class RGB():
         return RGB(r, g ,b)
     
     def to_hex(self) -> str:
+        """
+        >>> c = RGB(100, 150, 200)
+        >>> c.to_hex()
+        '#6496c8'
+        """
         r = hex(self.red).removeprefix("0x")
         g = hex(self.green).removeprefix("0x")
         b = hex(self.blue).removeprefix("0x")
