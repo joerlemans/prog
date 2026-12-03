@@ -2,7 +2,8 @@ class Time():
     
     def __init__(self, t: str):
         self.h = t[0] + t[1]
-        self.m = t[]
+        self.m = t[3] + t[4]
+        self.s = t[]
         
 if __name__ == '__main__':
     t = Time("10:31:00")
