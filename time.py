@@ -28,11 +28,11 @@ class Time():
         if hour >= 24:
             hour = hour - 24
         if hour < 10:
-            hs = "0" + str(hour)
+            h = "0" + str(hour)
         else:
-            hs = str(hour)
+            h = str(hour)
         if minute < 10:
-            ms = "0" + str(minute)
+            m = "0" + str(minute)
         else:
             m = str(minute)
         if second < 10:
