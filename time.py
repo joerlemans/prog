@@ -10,6 +10,7 @@ class Time():
     
     def __add__(self, sec: int) -> 'Time':
         new = self.to_seconds + sec
+        hour = 0
         while new >= 3600:
             hour += 1
             
