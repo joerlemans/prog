@@ -13,7 +13,7 @@ class Time():
         hour = 0
         while new >= 3600:
             hour += 1
-            
+        min
         
 if __name__ == '__main__':
     t = Time("10:31:00")
