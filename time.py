@@ -11,7 +11,7 @@ class Time():
     11:00:00
     >>> print(t.prev_minute())
     10:30:00
-    print(t)       
+    print(t)     
     """
     
     def __init__(self, t: str) -> None:
