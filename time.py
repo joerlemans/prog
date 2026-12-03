@@ -28,7 +28,7 @@ class Time():
         if hour >= 24:
             hour = hour - 24
         if hour < 10:
-            hs = str
+            hs = "0"
         
     
     def __add__(self, sec: int) -> 'Time':
