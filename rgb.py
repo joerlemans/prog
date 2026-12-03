@@ -10,7 +10,7 @@ class RGB():
         b = round(self.blue + (255 - self.blue) * scalar)
         return RGB(r, g, b)
     
-    def darker(self, scalar: float):
+    def darker(self, scalar: float) -> object:
         r = round(self.red - self.red * scalar)
         g = round(self.green - self.green * scalar)
         b = round(self.blue - self.blue * scalar)
