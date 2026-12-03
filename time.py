@@ -1,6 +1,7 @@
 class Time():
     """
     >>> t = Time("10:31:00")
+    
     >>> print(t.to_seconds())
     37860
     >>> print(t + 90)
