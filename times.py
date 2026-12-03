@@ -3,7 +3,7 @@ class Time():
     >>> t = Time("10:31:00")
     >>> t2 = Time("07:24:56")
     >>> t3 = Time("15:00:00")
-    >>> t4 = Time("17:)
+    >>> t4 = Time("17:54:)
     >>> print(t.to_seconds())
     37860
     >>> print(t + 90)
