@@ -18,7 +18,7 @@ class RGB():
         """
         return f"RGB({self.red}, {self.green}, {self.blue})"
     
-    def lighter(self, scalar: float) -> object:
+    def lighter(self, scalar: float) -> 'RGB':
         r = round(self.red + (255 - self.red) * scalar)
         g = round(self.green + (255 - self.green) * scalar)
         b = round(self.blue + (255 - self.blue) * scalar)
