@@ -2,7 +2,7 @@ class Time():
     """
     >>> t = Time("10:31:00")
     >>> print(t.to_seconds())
-    
+    37860
     print(t + 90)          # 90 seconden later
     print(t - 45)          # 45 seconden eerder
     print(t.next_hour())   # 11:00:00
