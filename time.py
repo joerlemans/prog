@@ -43,7 +43,7 @@ class Time():
 
     
     def __add__(self, sec: int) -> 'Time':
-        return Time(self.to_string(self.to_seconds() + sec)
+        return Time(self.to_string(self.to_seconds() + sec))
     
     def __sub__(self, sec: int) -> 'Time':
         return self.to_string(self)
