@@ -38,7 +38,7 @@ class Point():
         """
         dx = other.x - self.x
         dy = other.y - self.y
-        return (dx**2 + dy**2)**0.5
+        return float((dx**2 + dy**2)**0.5
 
 if __name__ == '__main__':
     p1 = Point(2, 3)
