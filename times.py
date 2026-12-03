@@ -43,6 +43,7 @@ class Time():
         return int(self.hours) * 3600 + int(self.minutes) * 60 + int(self.seconds)
     
     def to_string(self, sec: int) -> str:
+        
         hour = 0
         while sec >= 3600:
             hour += 1
