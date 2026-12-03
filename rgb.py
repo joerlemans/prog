@@ -23,7 +23,7 @@ class RGB():
         return RGB(r, g ,b)
     
     def to_hex(self) -> str:
-        r = hex(self.red)
+        r = hex(self.red).removeprefix
         g = hex(self.green)
         b = hex(self.blue)
         return 
