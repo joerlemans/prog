@@ -50,7 +50,7 @@ class Time():
     
     def next_hour(self) -> 'Time':
         sec
-        return Time(self.to_string(self.to_seconds() + 3600 - (self.to_seconds() % 3600)))
+        return Time(self.to_string(self.to_seconds() + sec))
     
     def prev_minute(self) -> 'Time':
         return Time(self.to_string(self.to_seconds() - 60))
