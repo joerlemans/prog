@@ -8,6 +8,7 @@ class Phonebook():
         >>> print(list2._contacts)
         {'henk': '0657064853', 'jaap': '67'}
         """
+        self.
         self._contacts = {}
         if contact_list:
             self._contacts.update(contact_list)
