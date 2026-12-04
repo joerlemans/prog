@@ -88,5 +88,6 @@ class Inventory():
             result = list(self._storage.keys())
         return result
     
-    def set_limit(self, number: int) -> bool:
+    def set_limit(self, maximum: int) -> bool:
+        
         
