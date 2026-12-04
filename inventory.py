@@ -104,4 +104,7 @@ class Inventory():
     
     def find_by_min_quantity(self): -> list[str]:
         """
+        >>> inv = Inventory({'bananas': 8})
+        >>> inv.set_limit(1)
+        >>> inv.add_item('apples', 1)
         """
