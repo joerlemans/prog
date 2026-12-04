@@ -10,7 +10,7 @@ class Inventory():
             self._storage.update(stored)
     
     def add_item(self, name: str, amount: int = 1) -> None:
-         """
+        """
         >>> inv = Inventory({'apples': 8})
         >>> print(inv._storage)
         {'apples': 8}
