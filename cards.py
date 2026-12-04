@@ -43,6 +43,7 @@ class Deck():
     
     def shuffle(self) -> None:
         """
+        >>> new_deck = Deck()
         >>> new_deck.shuffle()
         """
         return random.shuffle(self._cards)
