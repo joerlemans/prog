@@ -28,7 +28,7 @@ class Inventory():
                     break
             self._storage.update({name: new})
         else:
-            if len(self._storage.keys()) <
+            if len(self._storage.keys()) < maxed:
             self._storage.update({name: amount})
         return
     
