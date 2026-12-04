@@ -26,7 +26,6 @@ class Phonebook():
         """
         try:
             self._contacts[name] = number
-        except:
             raise KeyError(f"duplicate key")
         return
     
