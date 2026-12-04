@@ -115,4 +115,4 @@ class Phonebook():
         return len(self.list_contacts())
     
     def to_dict(self) -> dict:
-        return
+        return Phonebook()
