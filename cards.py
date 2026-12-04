@@ -13,7 +13,7 @@ class Deck():
         _cards = []
         for i in _suits:
             for j in _values:
-                card = Card()
+                card = Card(i)
                 _cards.append()
     
 if __name__ == "__main__":
