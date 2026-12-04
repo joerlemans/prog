@@ -30,7 +30,7 @@ class Phonebook():
         >>> print(list.get_number("jaap"))
         None
         """ 
-        try: self._contacts[name]:
+        try: 
             result = self._contacts[name]
         else:
             result = None
