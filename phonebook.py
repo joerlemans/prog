@@ -93,7 +93,7 @@ class Phonebook():
                 result.append(i)
         return result
     
-    def reverse_lookup(self, number: str) -> list:
+    def reverse_lookup(self, number: str) -> list[]:
         """
         >>> list = Phonebook({"henk": "987"})
         >>> list.add_contact("hein", "987")
