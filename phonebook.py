@@ -101,4 +101,4 @@ class Phonebook():
         ['henk', 'hein']
         """
         for i in self._contacts:
-            if i.values() == 
+            if i.values() == "987"
