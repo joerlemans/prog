@@ -97,5 +97,6 @@ class Phonebook():
         """
         >>> list = Phonebook({"henk": "987"})
         >>> list.add_contact("hein", "987")
-        >>> print()
+        >>> print(list.reverse_lookup("987"))
+        
         """
