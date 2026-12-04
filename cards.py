@@ -53,7 +53,7 @@ class Deck():
         >>> new_deck = Deck()
         >>> card = new_deck.deal()
         >>> print(card.describe()
-        
+        k of 
         """
         return self._cards.pop()
         
