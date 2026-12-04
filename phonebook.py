@@ -110,5 +110,6 @@ class Phonebook():
         """
         >>> list = Phonebook({"henk": "987"})
         >>> print(list.count_contacts())
+        1
         """
         return len(self.list_contacts())
