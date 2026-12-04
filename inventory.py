@@ -94,7 +94,7 @@ class Inventory():
     def set_limit(self, maximum: int) -> None:
         """
         >>> inv = Inventory({'bananas': 8})
-        >>> print(inv.set_limit(1))
+        >>> inv.set_limit(1)
         >>> inv.add_item
         """
         maxed = maximum
