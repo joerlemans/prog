@@ -101,7 +101,7 @@ class Phonebook():
         ['henk', 'hein']
         """
         result = []
-        i for i in self._contacts:
+        i for i, j in self._contacts:
             if i.values() == number:
                 result.append(i.keys())
         return result
