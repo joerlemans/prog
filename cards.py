@@ -34,6 +34,9 @@ class Deck():
         self._cards = _cards
     
     def describe(self) -> str:
+        """
+        new_deck = Deck()
+        """
         return f"{len(self._cards)} cards in the deck"
     
     def shuffle(self) -> None:
