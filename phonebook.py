@@ -4,6 +4,7 @@ class Phonebook():
         """
         >>> list = Phonebook({"henk": "0657064853"})
         >>> list2 = Phonebook({"henk": "0657064853", "jaap": "67"})
+        >>> list3 = Phonebook()
         >>> print(list._contacts)
         {'henk': '0657064853'}
         >>> print(list2._contacts)
