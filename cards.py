@@ -42,6 +42,9 @@ class Deck():
         return f"{len(self._cards)} cards in the deck"
     
     def shuffle(self) -> None:
+        """
+        >>> new_deck.shuffle()
+        """
         return random.shuffle(self._cards)
     
     def deal(self) -> 'Card':
