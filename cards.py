@@ -33,7 +33,7 @@ class Deck():
                 _cards.append(Card(j, i))
         self._cards = _cards
     
-    def describe(self) -> str:
+    def description(self) -> str:
         """
         >>> new_deck = Deck()
         >>> print(new_deck.describe())
