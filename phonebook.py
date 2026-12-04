@@ -1,7 +1,7 @@
 class Phonebook():
     def __init__(self, contact_list=None):
         """
-        >>> list = Phonebook({"henk": "0657064853"})
+        >>> list = Phonebook({'henk: "0657064853"})
         >>> list2 = Phonebook({"henk": "0657064853", "jaap": "67"})
         >>> print(list._contacts)
         {'henk': '0657064853'}
