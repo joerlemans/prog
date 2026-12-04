@@ -32,7 +32,7 @@ if __name__ == "__main__":
     new_card = Card("Ace", "spades")
     print(new_card.describe())
     new_deck = Deck()
-    print(new_deck.shuffle())
+    new_deck.shuffle()
     card = new_deck.deal()
     print(card.describe())
     print(new_deck.describe())
