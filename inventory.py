@@ -40,6 +40,8 @@ class Inventory():
         return
     
     def get_quantity(self, name: str) -> int:
+        """
+        """
         
         
     
