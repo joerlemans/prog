@@ -111,4 +111,4 @@ class Inventory():
         ['apples', 'pears']
         """
         result = []
-        for i in list(self._storage.values()
+        for i in list(self._storage.values())
