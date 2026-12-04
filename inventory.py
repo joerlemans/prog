@@ -68,6 +68,7 @@ class Inventory():
         >>> inv = Inventory({'bananas': 8})
         >>> inv.add_item('apples', 9)
         >>> print(inv._storage)
+        {
         >>> inv.list_items(True)
         ['apples', 'bananas']
         """
