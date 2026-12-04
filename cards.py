@@ -11,6 +11,8 @@ class Card():
     
     def describe(self) -> str:
         """
+        >>> new_card = Card("Ace", "spades")
+        >>> new_card2 = Card("K", "Diamonds")
         >>> print(new_card.describe())
         Ace of spades
         >>> print(new_card2.describe())
