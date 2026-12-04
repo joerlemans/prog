@@ -80,7 +80,7 @@ class Phonebook():
         ['arie', 'henk', 'Piet']
         """
         
-        return result
+        return 
     
     def search_by_prefix(self, prefix: str) -> list[str]:
         """
