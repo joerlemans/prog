@@ -35,7 +35,7 @@ class Deck():
     
     def describe(self) -> str:
         """
-        new_deck = Deck()
+        >>> new_deck = Deck()
         """
         return f"{len(self._cards)} cards in the deck"
     
