@@ -27,7 +27,7 @@ class Phonebook():
         if name in self._contacts:
             raise KeyError(f"duplicate key")
         else:
-        self._contacts[name] = number
+            self._contacts[name] = number
         return
     
     def get_number(self, name: str) -> any:
