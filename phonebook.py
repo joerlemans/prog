@@ -104,5 +104,4 @@ class Phonebook():
         for i, j in self._contacts:
             if j == number:
                 result.append(i)
-            
         return result
