@@ -12,4 +12,5 @@ class Phonebook():
         if contact_list:
             self._contacts.update(contact_list)
     
-    def add_contact(self, name: str, number: str):
+    def add_contact(self, name: str, number: str) -> None:
+        
