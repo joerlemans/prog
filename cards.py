@@ -37,6 +37,7 @@ class Deck():
         """
         >>> new_deck = Deck()
         >>> print(new_deck.describe())
+        52 cards in the deck
         """
         return f"{len(self._cards)} cards in the deck"
     
