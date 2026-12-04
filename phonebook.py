@@ -101,6 +101,6 @@ class Phonebook():
         ['henk', 'hein']
         """
         result = []
-        i for i, j in self._contacts:
+        for i, j in self._contacts:
             
         return result
