@@ -14,7 +14,7 @@ class Deck():
         for i in _suits:
             for j in _values:
                 _cards.append(Card(i, j))
-        self.cards = _cards
+        self._cards = _cards
     
     def describe(self):
         return f"{len(self._cards)} cards in the deck"
