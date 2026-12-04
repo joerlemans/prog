@@ -71,7 +71,7 @@ class Phonebook():
             self._contacts.update({name: new_number})
         return
     
-    def list_contacts(self) -> list[]:
+    def list_contacts(self) -> list
         """
         >>> list = Phonebook({"henk": "0657064853"})
         >>> list.add_contact("Piet", "987")
