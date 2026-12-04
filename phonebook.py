@@ -24,8 +24,8 @@ class Phonebook():
         >>> print(list._contacts)
         {'henk': '0657064853', 'Piet': '987'}
         """
+        if name in self.
         self._contacts[name] = number
-            raise KeyError(f"duplicate key")
         return
     
     def get_number(self, name: str) -> any:
