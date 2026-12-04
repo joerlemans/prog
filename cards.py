@@ -34,7 +34,6 @@ if __name__ == "__main__":
     new_deck = Deck()
     card = new_deck.deal()
     print(card.describe())
-    print(new_deck.shuffle())
     print(new_deck.describe())
     
     
