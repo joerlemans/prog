@@ -1,2 +1,3 @@
 dict = {}
-dict[1]
+dict[1] = 0
+dict
