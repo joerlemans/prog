@@ -1,7 +1,7 @@
 class Phonebook():
     def __init__(self, conact_list=None):
         """
-        >>> list = Phonebook()
+        >>> list = Phonebook({})
         """
         self._contacts = {}
         if conact_list:
