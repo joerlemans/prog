@@ -80,7 +80,7 @@ class Phonebook():
         """
         return list(self._contacts.keys())
     
-    def search_by_prefix(self, prefix: str) -> list[]:
+    def search_by_prefix(self, prefix: str) -> list[str]:
         """
         >>> list = Phonebook({"henk": "0657064853"})
         >>> list.add_contact("hein", "987")
