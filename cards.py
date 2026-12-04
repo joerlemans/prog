@@ -22,7 +22,7 @@ class Deck():
         return f"{len(self._cards)} cards in the deck"
     
     def shuffle(self):
-        return random.shuffle()
+        return random.shuffle(self._cards)
         
     
 if __name__ == "__main__":
