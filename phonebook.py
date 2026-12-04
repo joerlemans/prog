@@ -80,4 +80,4 @@ class Phonebook():
         """
         return self._contacts.keys()
     
-    def search_by_prefix(self, prefix)
+    def search_by_prefix(self, prefix: str)
