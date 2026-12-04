@@ -14,7 +14,7 @@ class Deck():
         for i in _suits:
             for j in _values:
                 _cards.append(Card(i, j))
-        self.
+        self.cards =
     
 if __name__ == "__main__":
     card = Card("Ace", "spades")
