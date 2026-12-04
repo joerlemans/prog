@@ -67,5 +67,5 @@ class Inventory():
         """
         """
         if sortd == True:
-            result = 
+            result = self.
     
