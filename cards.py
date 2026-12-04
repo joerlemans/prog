@@ -30,5 +30,5 @@ if __name__ == "__main__":
     print(new_card.describe())
     new_deck = Deck()
     print(new_deck.describe())
-    print()
+    print(self)
 
