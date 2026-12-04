@@ -102,5 +102,6 @@ class Phonebook():
         """
         result = []
         for i, j in self._contacts:
+            if j
             
         return result
