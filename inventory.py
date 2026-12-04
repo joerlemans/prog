@@ -67,5 +67,5 @@ class Inventory():
         """
         """
         if sortd == True:
-            result = self._storage.keys()
+            result = list(self._storage.keys())
     
