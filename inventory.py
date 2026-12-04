@@ -50,7 +50,7 @@ class Inventory():
     def __contains__(self, name: str) -> bool:
         """
         >>> inv = Inventory({'apples': 8})
-        
+        >>> print('apples' in)
         """
         return name in self._storage.keys()
         
