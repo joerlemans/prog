@@ -61,6 +61,6 @@ class Inventory():
         >>> len(inv)
         1
         """
-        return self._storage.items()
+        return len(self._storage.items()
         
     
