@@ -71,4 +71,4 @@ class Phonebook():
             self._contacts.update({name: new_number})
         return
     
-    
+    def list_contacts()
