@@ -100,4 +100,4 @@ class Phonebook():
         >>> print(list.reverse_lookup("987"))
         ['henk', 'hein']
         """
-        
+        for i in self.list_contacts():
