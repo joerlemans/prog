@@ -83,7 +83,7 @@ class Phonebook():
     def search_by_prefix(self, prefix: str) -> list:
         """
         >>> list = Phonebook({"henk": "0657064853"})
-        >>> list = Phonebook({"henk": "0657064853"})
+        
         """
         result = []
         for i in self.list_contacts():
