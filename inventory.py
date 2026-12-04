@@ -2,7 +2,7 @@ class Inventory():
     def __init__(self, stored: dict[str, int] | None = None) -> None:
         """
         >>> inv = Inventory({'apples': 8})
-        >>> print()
+        >>> print(inv.)
         """
         self._storage = {}
         if stored:
