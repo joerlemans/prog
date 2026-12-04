@@ -46,5 +46,7 @@ class Inventory():
         8
         """
         return self._storage[name]
+    
+    def __contains__ 
         
     
