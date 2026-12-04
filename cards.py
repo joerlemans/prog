@@ -21,7 +21,7 @@ class Deck():
     def describe(self) -> str:
         return f"{len(self._cards)} cards in the deck"
     
-    def shuffle(self) -> list:
+    def shuffle(self) -> None:
         return random.shuffle(self._cards)
         
     
