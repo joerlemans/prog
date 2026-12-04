@@ -82,7 +82,7 @@ class Phonebook():
         result = []
         for i in self._contacts.keys():
             result.append(i.lower)
-        return sorted()
+        return sorted(result)
     
     def search_by_prefix(self, prefix: str) -> list[str]:
         """
