@@ -54,5 +54,6 @@ class Inventory():
         True
         """
         return name in self._storage.keys()
+    
         
     
