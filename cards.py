@@ -26,7 +26,7 @@ class Deck():
         >>> new_deck = Deck()
         """
         self._suits = ['Hearts','Diamonds','Clubs','Spades']
-        _values = ['A','2','3','4','5','6','7','8','9','10','J','Q','K']
+        self._values = ['A','2','3','4','5','6','7','8','9','10','J','Q','K']
         _cards = []
         for i in _suits:
             for j in _values:
