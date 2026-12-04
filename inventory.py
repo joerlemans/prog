@@ -43,7 +43,7 @@ class Inventory():
         """
         >>> inv = Inventory({'apples': 8})
         >>> inv.get_quantity('apples')
-        {'apples': 8}
+        8
         """
         return self._storage[name]
         
