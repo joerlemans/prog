@@ -6,6 +6,8 @@ class Card:
     def describe(self):
         return f"{self.value} of {self.suit}"
 
+class Deck:
+    
 if __name__ == "__main__":
     card = Card("Ace", "spades")
     print(card.describe())
