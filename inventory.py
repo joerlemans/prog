@@ -107,5 +107,6 @@ class Inventory():
         >>> inv = Inventory({'bananas': 8})
         >>> inv.add_item('apples', 1)
         >>> inv.add_item('pears', 1)
-        >>> inv.find_by_min_quantity()
+        >>> print(inv.find_by_min_quantity())
+        []
         """
