@@ -73,6 +73,8 @@ class Phonebook():
     
     def list_contacts(self) -> list:
         """
-        
+        >>> list = Phonebook({"henk": "0657064853"})
+        >>> list.add_contact("Piet", "987")
+        >>> 
         """
         return self._contacts.keys()
