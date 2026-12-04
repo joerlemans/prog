@@ -32,7 +32,7 @@ class Phonebook():
         self._contacts[name] = number
         return
     
-    def get_number(self, name: str) -> str or None:
+    def get_number(self, name: str) -> str | None:
         """
         >>> list = Phonebook({"henk": "0657064853"})
         >>> print(list.get_number("henk"))
