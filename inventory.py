@@ -13,5 +13,5 @@ class Inventory():
         for i, j in self._storage.items():
             if name == i:
                 new = j + amount
-                name
+                break
     
