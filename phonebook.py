@@ -81,7 +81,7 @@ class Phonebook():
         """
         result = []
         for i in list(self._contacts.keys()):
-            result.append(i.lower)
+            result.append(i.lower())
         return result
     
     def search_by_prefix(self, prefix: str) -> list[str]:
