@@ -47,6 +47,7 @@ class Inventory():
         """
         return self._storage[name]
     
-    def __contains__(self, name: str)
+    def __contains__(self, name: str) -> bool:
+        
         
     
