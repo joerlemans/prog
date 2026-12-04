@@ -13,7 +13,7 @@ class Card():
         """
         >>> new_card = Card("Ace", "spades")
         >>> new_card2 = Card("K", "Diamonds")
-        >>> print(new_card.describe())
+        >>> print(new_card.description())
         Ace of spades
         >>> print(new_card2.describe())
         K of Diamonds
