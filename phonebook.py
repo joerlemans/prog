@@ -32,6 +32,6 @@ class Phonebook():
         """ 
         try: 
             result = self._contacts[name]
-        else:
+        except KeyError:
             result = None
         return result
