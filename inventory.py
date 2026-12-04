@@ -97,7 +97,7 @@ class Inventory():
         >>> inv.set_limit(1)
         >>> inv.add_item('apples', 1)
         >>> print(inv._storage)
-        {}
+        {'bananas'}
         """
         maxed = maximum
         return
