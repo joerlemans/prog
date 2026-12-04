@@ -23,7 +23,7 @@ class Card():
 class Deck():
     def __init__(self) -> None:
         """
-        
+        >>> new_deck = Deck()
         """
         _suits = ['Hearts','Diamonds','Clubs','Spades']
         _values = ['A','2','3','4','5','6','7','8','9','10','J','Q','K']
