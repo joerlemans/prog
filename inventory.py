@@ -41,6 +41,9 @@ class Inventory():
     
     def get_quantity(self, name: str) -> int:
         """
+        >>> inv = Inventory({'apples': 8})
+        >>> print(inv._storage)
+        {'apples': 8}
         """
         return self._storage[name]
         
