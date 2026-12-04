@@ -60,4 +60,4 @@ class Phonebook():
             return
         return
     
-    def update_number(name, new_number)
+    def update_number(self, name, new_number)
