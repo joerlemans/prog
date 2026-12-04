@@ -21,6 +21,7 @@ class Phonebook():
         >>> list = Phonebook({"henk": "0657064853"})
         >>> list.add_contact("Piet", "987")
         >>> list.add_contact("Piet", "987")
+        
         KeyError: 'duplicate key'
         >>> print(list._contacts)
         {'henk': '0657064853', 'Piet': '987'}
