@@ -1,2 +1,2 @@
 class Inventory():
-    def
+    def __init__(self,)
