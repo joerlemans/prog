@@ -109,5 +109,6 @@ class Phonebook():
     def count_contacts(self) -> int:
         """
         >>> list = Phonebook({"henk": "987"})
+        
         """
         return len(self.list_contacts())
