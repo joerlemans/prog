@@ -3,7 +3,7 @@ import random
 class Card():
     def __init__(self, value: str, suit: str) -> None:
         """
-        new_card = Card("Ace", "spades")
+        >>> new_card = Card("Ace", "spades")
         """
         self.suit = suit
         self.value = value
