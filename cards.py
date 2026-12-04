@@ -15,7 +15,7 @@ class Deck():
         _cards = []
         for i in _suits:
             for j in _values:
-                _cards.append(Card(j, j))
+                _cards.append(Card(j, i))
         self._cards = _cards
     
     def describe(self) -> str:
