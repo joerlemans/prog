@@ -79,6 +79,7 @@ class Phonebook():
         >>> print(list.list_contacts())
         ['arie', 'henk', 'Piet']
         """
+        result = []
         for i in self._contacts.keys():
             
         return sorted()
