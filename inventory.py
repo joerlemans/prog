@@ -10,6 +10,7 @@ class Inventory():
             self._storage.update(stored)
     
     def add_item(self, name: str, amount: int = 1) -> None:
+        
         for i, j in self._storage.items():
             if name == i:
                 new = j + amount
