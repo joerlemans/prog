@@ -113,3 +113,5 @@ class Phonebook():
         1
         """
         return len(self.list_contacts())
+    
+    def to_dict()
