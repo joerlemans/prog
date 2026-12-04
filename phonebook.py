@@ -1,6 +1,6 @@
 class Phonebook():
     
-    def __init__(self, contact_list=None):
+    def __init__(self, contact_list=None) -> None:
         """
         >>> list = Phonebook({"henk": "0657064853"})
         >>> list2 = Phonebook({"henk": "0657064853", "jaap": "67"})
