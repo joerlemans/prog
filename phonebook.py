@@ -119,6 +119,6 @@ class Phonebook():
         >>> list = Phonebook({"henk": "987"})
         >>> list.add_contact("hein", "987")
         >>> print(list.to_dict())
-        {'henk':
+        {'henk': "987"
         """
         return Phonebook(self._contacts)
