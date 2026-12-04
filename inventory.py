@@ -111,5 +111,6 @@ class Inventory():
         ['apples', 'pears']
         """
         result = []
-        lowest = min(list(self._storage.values()):
+        lowest = min(list(self._storage.values()))
+        for i, j in self._storage
             
