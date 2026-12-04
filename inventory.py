@@ -12,7 +12,7 @@ class Inventory():
     def add_item(self, name: str, amount: int = 1) -> None:
         """
         >>> inv = Inventory({'apples': 8})
-        >>> inv.add_item()
+        >>> inv.add_item('apples',)
         >>> print(inv._storage)
         {'apples': 8}
         """
