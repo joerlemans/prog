@@ -99,6 +99,6 @@ class Inventory():
         >>> print(inv._storage)
         {'bananas': 8}
         """
-        maxed = maximum
+        
         return
         
