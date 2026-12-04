@@ -9,6 +9,7 @@ class Phonebook():
         {'henk': '0657064853'}
         >>> print(list2._contacts)
         {'henk': '0657064853', 'jaap': '67'}
+        >>> print
         """
         self._contacts = {}
         if contact_list:
