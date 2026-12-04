@@ -51,6 +51,7 @@ class Inventory():
         """
         >>> inv = Inventory({'apples': 8})
         >>> print('apples' in inv)
+        True
         """
         return name in self._storage.keys()
         
