@@ -3,7 +3,7 @@ class Phonebook():
         """
         >>> list = Phonebook({"henk": 0657064853})
         >>> print(self._contacts)
-        {}
+        {"henk": }
         """
         self._contacts = {}
         if conact_list:
