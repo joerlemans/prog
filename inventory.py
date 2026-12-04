@@ -62,5 +62,6 @@ class Inventory():
         1
         """
         return len(self._storage.items())
-        
+    
+    def
     
