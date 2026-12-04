@@ -123,4 +123,4 @@ class Phonebook():
         """
         return dict(self._contacts)
     
-    def merge(other_phonebook)
+    def merge(self, other_phonebook)
