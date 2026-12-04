@@ -38,10 +38,10 @@ class Inventory():
         {'apples': 0}
         """
         if name in self._storage.keys():
-        for i, j in self._storage.items():
-            if name == i:
-                new = j - amount
-                break
+            for i, j in self._storage.items():
+                if name == i:
+                    new = j - amount
+                    break
             if new < 0:
                 new = 0
                 self._storage.update({name: new})
