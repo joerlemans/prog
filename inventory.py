@@ -55,6 +55,7 @@ class Inventory():
         """
         return name in self._storage.keys()
     
-    def __len__(self)
+    def __len__(self) -> int:
+        
         
     
