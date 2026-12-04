@@ -9,7 +9,7 @@ class Card():
         return f"{self.value} of {self.suit}"
 
 class Deck():
-    def __init__(self):
+    def __init__(self) -> None:
         _suits = ['Hearts','Diamonds','Clubs','Spades']
         _values = ['A','2','3','4','5','6','7','8','9','10','J','Q','K']
         _cards = []
