@@ -13,7 +13,7 @@ class Card():
         """
         >>> print(new_card.describe())
         Ace of spades
-        >>> print(new_card.describe())
+        >>> print(new_card2.describe())
         """
         return f"{self.value} of {self.suit}"
 
