@@ -41,7 +41,7 @@ class Inventory():
             if name == i:
                 new = j - amount
                 break
-        
+        try:
         if new < 0:
             new = 0
             self._storage.update({name: new})
