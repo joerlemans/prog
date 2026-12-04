@@ -20,7 +20,7 @@ class Inventory():
             if name == i:
                 new = j + amount
                 break
-        return self._storage.update({name: new})
+        return \self._storage.update({name: new})
     
     def remove_item(self, name: str, amount: int = 1) -> None:
         """
