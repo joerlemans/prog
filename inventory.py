@@ -37,3 +37,5 @@ class Inventory():
             new = 0
         return self._storage.update({name: new})
     
+    
+    
