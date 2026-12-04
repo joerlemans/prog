@@ -17,7 +17,7 @@ class Deck():
         self.cards = _cards
     
     def describe(self):
-        return
+        return f"{len(self._cards)} cards in the deck"
     
 if __name__ == "__main__":
     new_card = Card("Ace", "spades")
