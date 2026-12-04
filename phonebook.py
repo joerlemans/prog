@@ -25,6 +25,6 @@ class Phonebook():
     def get_number(self, name):
         """
         >>> list = Phonebook({"henk": "0657064853"})
-        >>> print(list)
+        >>> print(list.get_number())
         """ 
         return self._contacts[name]
