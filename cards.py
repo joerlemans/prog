@@ -16,7 +16,7 @@ class Deck():
                 _cards.append(Card(i, j))
         self.cards = _cards
     
-    def
+    def describe(self)
     
 if __name__ == "__main__":
     new_card = Card("Ace", "spades")
