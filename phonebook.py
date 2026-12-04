@@ -43,7 +43,6 @@ class Phonebook():
         """
         >>> list = Phonebook({"henk": "0657064853"})
         >>> list.remove_contact("henk")
-        
         >>> print(list._contacts)
         {}
         """
