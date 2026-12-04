@@ -120,4 +120,4 @@ class Phonebook():
         >>> list.add_contact("hein", "987")
         >>> list.to_dict()
         """
-        return Phonebook(self._contacts)
+        return dict(self._contacts)
