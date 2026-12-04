@@ -18,7 +18,7 @@ class Deck():
                 _cards.append(Card(i, j))
         self._cards = _cards
     
-    def describe(self):
+    def describe(self) -> str:
         return f"{len(self._cards)} cards in the deck"
     
     def shuffle(self):
