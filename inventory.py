@@ -39,6 +39,7 @@ class Inventory():
         self._storage.update({name: new})
         return
     
-    def get_quantity(self, name: str):
+    def get_quantity(self, name: str) -> int:
+        
         
     
