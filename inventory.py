@@ -23,6 +23,12 @@ class Inventory():
         return self._storage.update({name: new})
     
     def remove_item(self, name; str, amount: int = 1):
+        """
+        >>> inv = Inventory({'apples': 8})
+        >>> inv.add_item('apples', 9)
+        >>> print(inv._storage)
+        {'apples': 17}
+        """
         for i, j in self._storage.items():
             if name == i:
                 new = j - amount
