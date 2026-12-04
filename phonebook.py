@@ -1,5 +1,5 @@
 class Phonebook():
-    def __init__(self, conact_list=None):
+    def __init__(self, contact_list=None):
         """
         >>> list = Phonebook({"henk": "0657064853"})
         >>> print(list._contacts)
