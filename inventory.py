@@ -96,6 +96,6 @@ class Inventory():
         >>> print(inv.set_limit(1))
         >>> inv.add_item
         """
-        
+        maxed = maximum
         return
         
