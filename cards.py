@@ -4,5 +4,5 @@ class Card:
         self.value = value
     
     def describe(self):
-        return f"{self.value} of {suit}"
+        return f"{self.value} of {self.suit}"
         
