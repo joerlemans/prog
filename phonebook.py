@@ -5,7 +5,7 @@ class Phonebook():
         >>> list2 = Phonebook({"henk": "0657064853", "jaap": "67"})
         >>> print(list._contacts)
         {'henk': '0657064853'}
-        >>> print(list2._)
+        >>> print(list2._contacts)
         """
         self._contacts = {}
         if contact_list:
