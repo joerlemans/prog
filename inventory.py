@@ -63,5 +63,5 @@ class Inventory():
         """
         return len(self._storage.items())
     
-    def >>> inv = Inventory({'apples': 8})
+    def 
     
