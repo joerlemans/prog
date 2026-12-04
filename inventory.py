@@ -110,4 +110,5 @@ class Inventory():
         >>> print(inv.find_by_min_quantity())
         ['apples', 'pears']
         """
+        result = []
         
