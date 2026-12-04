@@ -126,4 +126,4 @@ class Phonebook():
     def merge(self, other_phonebook: 'Phonebook') -> None:
         """
         """
-        self.update(other_phonebook.)
+        self.update(other_phonebook.to_dict)
