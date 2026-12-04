@@ -27,7 +27,7 @@ class Phonebook():
         >>> list = Phonebook({"henk": "0657064853"})
         >>> print(list.get_number("henk"))
         0657064853
-        >>> print(list,get_number("jaap"))
+        >>> print(list.get_number("jaap"))
         None
         """ 
         return self._contacts[name]
