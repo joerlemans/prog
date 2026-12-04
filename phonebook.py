@@ -114,7 +114,7 @@ class Phonebook():
         """
         return len(self.list_contacts())
     
-    def to_dict(self) -> dict{str: str}:
+    def to_dict(self) -> dict[]:
         """
         >>> list = Phonebook({"henk": "987"})
         >>> list.add_contact("hein", "987")
