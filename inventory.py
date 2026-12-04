@@ -11,5 +11,5 @@ class Inventory():
     
     def add_item(self, name: str, amount: int = 1) -> None:
         for i, j in self._storage.items():
-            if name == i
+            if name == i:
     
