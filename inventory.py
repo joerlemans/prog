@@ -20,7 +20,7 @@ class Inventory():
         >>> print(inv2._storage)
         {'bananas': 8, 'apples': 9}
         """
-        if name in self._storage.keys()
+        if name in self._storage.keys():
         for i, j in self._storage.items():
             if name == i:
                 new = j + amount
