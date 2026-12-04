@@ -26,6 +26,8 @@ class Inventory():
                     new = j + amount
                     break
             self._storage.update({name: new})
+        else:
+            
         return
     
     def remove_item(self, name: str, amount: int = 1) -> None:
