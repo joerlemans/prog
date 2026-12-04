@@ -65,7 +65,6 @@ class Inventory():
     
     def list_items(self, sortd: bool = False) -> list[str]:
         """
-        
         >>> inv = Inventory({'apples': 8})
         """
         if sortd == True:
