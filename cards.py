@@ -49,6 +49,9 @@ class Deck():
         return random.shuffle(self._cards)
     
     def deal(self) -> 'Card':
+        """
+        >>> new_deck = Deck()
+        """
         return self._cards.pop()
         
     
