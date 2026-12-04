@@ -31,4 +31,7 @@ class Phonebook():
         None
         """ 
         if self._contacts[name]:
-        result = self._contacts[name]
+            result = self._contacts[name]
+        else:
+            result = None
+        return result
