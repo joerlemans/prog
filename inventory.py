@@ -35,7 +35,8 @@ class Inventory():
                 break
         if new < 0:
             new = 0
-        return self._storage.update({name: new})
+        self._storage.update({name: new})
+        return
     
     def get_quantity(self, name: str):
         
