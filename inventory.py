@@ -102,7 +102,7 @@ class Inventory():
         self.maxed = maximum
         return
     
-    def find_by_min_quantity(self): -> list[str]:
+    def find_by_min_quantity(self) -> list[str]:
         """
         >>> inv = Inventory({'bananas': 8})
         >>> inv.add_item('apples', 1)
