@@ -5,4 +5,6 @@ class Card:
     
     def describe(self):
         return f"{self.value} of {self.suit}"
-        
+
+if __name__ == "__main__":
+    
