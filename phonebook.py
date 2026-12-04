@@ -107,4 +107,4 @@ class Phonebook():
         return result
     
     def count_contacts(self) -> int:
-        return len(list_contacts)
+        return len(self.list_contacts)
