@@ -24,7 +24,7 @@ class Phonebook():
         >>> print(list._contacts)
         {'henk': '0657064853', 'Piet': '987'}
         """
-            self._contacts[name] = number
+        self._contacts[name] = number
             raise KeyError(f"duplicate key")
         return
     
