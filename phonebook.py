@@ -125,6 +125,8 @@ class Phonebook():
     
     def merge(self, other_phonebook: 'Phonebook') -> None:
         """
+        >>> list = Phonebook({"henk": "987"})
+        >>> list = Phonebook({"henk": "987"})
         """
         self.update(other_phonebook.to_dict)
         return
