@@ -1,2 +1,3 @@
 class Inventory():
-    def __init__(self, stored: dict[str, int] | None = None)
+    def __init__(self, stored: dict[str, int] | None = None) -> None:
+        
