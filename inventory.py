@@ -9,6 +9,6 @@ class Inventory():
         if stored:
             self._storage.update(stored)
     
-    def add_item(self, amount: int = 1) -> None:
+    def add_item(self,name: str, amount: int = 1) -> None:
         
     
