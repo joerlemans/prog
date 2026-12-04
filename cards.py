@@ -25,7 +25,7 @@ class Deck():
         return random.shuffle(self._cards)
     
     def deal(self) ->:
-        
+        return self._cards
         
     
 if __name__ == "__main__":
