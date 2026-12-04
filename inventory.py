@@ -106,5 +106,5 @@ class Inventory():
         """
         >>> inv = Inventory({'bananas': 8})
         >>> inv.add_item('apples', 1)
-        >>> inv.add_item(')
+        >>> inv.add_item('pears)
         """
