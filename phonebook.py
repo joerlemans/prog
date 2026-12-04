@@ -62,6 +62,7 @@ class Phonebook():
     
     def update_number(self, name: str, new_number: str) -> None:
         """
+        >>> list = Phonebook({"henk": "0657064853"})
         
         """
         if name in self._contacts:
