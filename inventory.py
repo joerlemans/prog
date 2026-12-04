@@ -16,8 +16,8 @@ class Inventory():
         >>> print(inv._storage)
         {'apples': 17}
         >>> inv2 = Inventory({'bananas': 8})
-        >>> inv.add_item('apples', 9)
-        >>> print(inv._storage)
+        >>> inv2.add_item('apples', 9)
+        >>> print(inv2._storage)
         {'bananas': 8, 'apples': 9}
         """
         for i, j in self._storage.items():
