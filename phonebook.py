@@ -129,7 +129,7 @@ class Phonebook():
         >>> list2 = Phonebook({"hein": "987"})
         >>> list.merge(list2)
         >>> print(list._contacts)
-        {'henk': '987', 
+        {'henk': '987', 'hein': '987'}
         """
         self.update(other_phonebook.to_dict)
         return
