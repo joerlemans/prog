@@ -39,7 +39,7 @@ class Phonebook():
             result = None
         return result
     
-    def remove_contact(name):
+    def remove_contact(self, name):
         """
         >>> list = Phonebook({"henk": "0657064853"})
         """
