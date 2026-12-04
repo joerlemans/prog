@@ -30,4 +30,4 @@ class Phonebook():
         >>> print(list.get_number("jaap"))
         None
         """ 
-        return self._contacts[name]
+        result = self._contacts[name]
