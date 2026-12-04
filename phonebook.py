@@ -61,4 +61,4 @@ class Phonebook():
         return
     
     def update_number(self, name: str, new_number: str) -> None:
-        self._contacts.update()
+        self._contacts.update({name, new_number})
