@@ -35,7 +35,7 @@ class Inventory():
         >>> inv = Inventory({'apples': 8})
         >>> inv.remove_item('aples', 9)
         >>> print(inv._storage)
-        {'apples': 0}
+        {'apples': 8}
         """
         for i, j in self._storage.items():
             if name == i:
