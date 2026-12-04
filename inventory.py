@@ -66,6 +66,7 @@ class Inventory():
     def list_items(self, sortd: bool = False) -> list[str]:
         """
         >>> inv = Inventory({'bananas': 8})
+        >>> inv.add_item('apples', 9)
         """
         if sortd == True:
             result = sorted(list(self._storage.keys()))
