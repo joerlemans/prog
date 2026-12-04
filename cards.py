@@ -51,6 +51,7 @@ class Deck():
     def deal(self) -> 'Card':
         """
         >>> new_deck = Deck()
+        
         """
         return self._cards.pop()
         
