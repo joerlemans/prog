@@ -102,4 +102,4 @@ class Inventory():
         self.maxed = maximum
         return
     
-    def find_by_min_quantity()
+    def find_by_min_quantity(self)
