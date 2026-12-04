@@ -106,4 +106,4 @@ class Phonebook():
                 result.append(i)
         return result
     
-    
+    def count_contacts()
