@@ -52,7 +52,7 @@ class Deck():
         """
         >>> new_deck = Deck()
         >>> card = new_deck.deal()
-        >>> print(card.describe())
+        >>> print(card.description())
         K of Spades
         """
         return self._cards.pop()
