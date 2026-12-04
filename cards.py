@@ -60,7 +60,7 @@ class Deck():
     
 if __name__ == "__main__":
     new_card = Card("Ace", "spades")
-    print(new_card.describe())
+    print(new_card.description())
     new_deck = Deck()
     new_deck.shuffle()
     card = new_deck.deal()
