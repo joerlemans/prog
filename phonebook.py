@@ -82,4 +82,4 @@ class Phonebook():
     
     def search_by_prefix(self, prefix: str):
         for i in self.list_contacts():
-            if i.prefix
+            if i.startswith(prefix)
