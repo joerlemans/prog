@@ -45,7 +45,7 @@ class Inventory():
             if new < 0:
                 new = 0
                 self._storage.update({name: new})
-        except 
+        except UnboundLocalError
         return
     
     def get_quantity(self, name: str) -> int:
