@@ -72,4 +72,4 @@ class Phonebook():
         return
     
     def list_contacts(self) -> list:
-        return 
+        return self._contacts.keys()
