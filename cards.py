@@ -4,7 +4,7 @@ class Card():
     def __init__(self, value: str, suit: str) -> None:
         """
         >>> new_card = Card("Ace", "spades")
-        >>> new_card2 = Card("K", ")
+        >>> new_card2 = Card("K", "Diamonds)
         """
         self.suit = suit
         self.value = value
