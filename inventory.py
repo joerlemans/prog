@@ -50,6 +50,6 @@ class Inventory():
     def __contains__(self, name: str) -> bool:
         """
         """
-        
+        return 
         
     
