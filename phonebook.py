@@ -102,6 +102,5 @@ class Phonebook():
         """
         result = []
         i for i, j in self._contacts:
-            if i.values() == number:
-                result.append(i.keys())
+            
         return result
