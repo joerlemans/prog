@@ -81,5 +81,6 @@ class Phonebook():
         return self._contacts.keys()
     
     def search_by_prefix(self, prefix: str):
+        result = []
         for i in self.list_contacts():
             if i.startswith(prefix):
