@@ -23,6 +23,8 @@ class Deck():
     
     def shuffle(self) -> None:
         return random.shuffle(self._cards)
+    
+    def deal(self)
         
     
 if __name__ == "__main__":
