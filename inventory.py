@@ -3,7 +3,7 @@ class Inventory():
         """
         >>> inv = Inventory({'apples': 8})
         >>> print(inv._storage)
-        {
+        {'apples': 8}
         """
         self._storage = {}
         if stored:
