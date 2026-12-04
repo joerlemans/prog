@@ -25,7 +25,7 @@ class Deck():
         return random.shuffle(self._cards)
     
     def deal(self) -> 'Card':
-        return self._cards.pop(0)
+        return self._cards.pop()
         
     
 if __name__ == "__main__":
