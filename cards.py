@@ -14,6 +14,7 @@ class Card():
         >>> print(new_card.describe())
         Ace of spades
         >>> print(new_card2.describe())
+        K of Diamonds
         """
         return f"{self.value} of {self.suit}"
 
