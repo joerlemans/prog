@@ -24,7 +24,7 @@ class Phonebook():
         {'henk': '0657064853', 'Piet': '987'}
         """
         try:
-        return self._contacts.update({name: number})
+            self._contacts.update({name: number})
     
     def get_number(self, name: str) -> any:
         """
