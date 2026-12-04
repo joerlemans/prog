@@ -12,7 +12,7 @@ class Card():
     def describe(self) -> str:
         """
         >>> print(new_card.describe())
-        Ace of 
+        Ace of spades
         """
         return f"{self.value} of {self.suit}"
 
