@@ -20,3 +20,5 @@ class Phonebook():
         {'henk': '0657064853', 'Piet': '987'}
         """
         return self._contacts.update({name: number})
+    
+    def get_number(name)
