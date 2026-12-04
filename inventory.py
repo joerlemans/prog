@@ -92,7 +92,7 @@ class Inventory():
         """
         >>> inv = Inventory({'bananas': 8})
         >>> inv.set_limit(1)
-        >>> add_item
+        >>> inv.add_item
         """
         return len(self._storage.items()) >= maximum
         
