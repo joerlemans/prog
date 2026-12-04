@@ -114,4 +114,5 @@ class Phonebook():
         """
         return len(self.list_contacts())
     
-    def to_dict(self) ->
+    def to_dict(self) -> dict:
+        return
