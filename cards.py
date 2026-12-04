@@ -9,7 +9,7 @@ class Card():
         self.suit = suit
         self.value = value
     
-    def describe(self) -> str:
+    def description(self) -> str:
         """
         >>> new_card = Card("Ace", "spades")
         >>> new_card2 = Card("K", "Diamonds")
