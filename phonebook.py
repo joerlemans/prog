@@ -6,5 +6,5 @@ class Phonebook():
         {"henk": "0657064853"}
         """
         self._contacts = {}
-        if conact_list:
+        if contact_list:
             self._contacts.update({contact_list})
