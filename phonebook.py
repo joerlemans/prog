@@ -27,6 +27,7 @@ class Phonebook():
             self._contacts[name] = number
         except:
             raise KeyError(f"duplicate key")
+        return
     
     def get_number(self, name: str) -> any:
         """
