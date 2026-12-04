@@ -1,5 +1,5 @@
 class Inventory():
-    maxed
+    maxed = False
     def __init__(self, stored: dict[str, int] | None = None) -> None:
         """
         >>> inv = Inventory({'apples': 8})
