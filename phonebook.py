@@ -91,6 +91,10 @@ class Phonebook():
         >>> print(list.search_by_prefix("he"))
         ['henk', 'hein']
         """
+        result = []
+        for i in self.list_contacts():
+            if i.startswith(prefix):
+                result.append(i)
         return result
     
     def reverse_lookup(self, number: str) -> list[str]:
