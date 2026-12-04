@@ -17,7 +17,7 @@ class Deck():
         self.cards =
     
 if __name__ == "__main__":
-    card = Card("Ace", "spades")
+    new_card = Card("Ace", "spades")
     print(card.describe())
     deck = Deck()
     
