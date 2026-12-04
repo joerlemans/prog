@@ -118,6 +118,6 @@ class Phonebook():
         """
         >>> list = Phonebook({"henk": "987"})
         >>> list.add_contact("hein", "987")
-        >>> list.to_dict())
+        >>> list.to_dict()
         """
         return Phonebook(self._contacts)
