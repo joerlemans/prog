@@ -68,5 +68,5 @@ class Phonebook():
         {'henk': '1'}
         """
         if name in self._contacts:
-            self._contacts.update({name, new_number})
+            self._contacts.update({name: new_number})
         return
