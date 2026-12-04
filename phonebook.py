@@ -46,4 +46,5 @@ class Phonebook():
         >>> print(list._contacts)
         {}
         """
-        tryself._contacts.pop(name)
+        try:
+            self._contacts.pop(name)
