@@ -25,7 +25,7 @@ class Phonebook():
         {'henk': '0657064853', 'Piet': '987'}
         """
         if name in self._contacts:
-                raise KeyError(f"duplicate key")
+            raise KeyError(f"duplicate key")
         self._contacts[name] = number
         return
     
