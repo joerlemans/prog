@@ -29,7 +29,7 @@ class Inventory():
             self._storage.update({name: new})
         else:
             if len(self._storage.keys()) < maxed:
-            self._storage.update({name: amount})
+                self._storage.update({name: amount})
         return
     
     def remove_item(self, name: str, amount: int = 1) -> None:
