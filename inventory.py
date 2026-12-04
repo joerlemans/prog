@@ -63,5 +63,5 @@ class Inventory():
         """
         return len(self._storage.items())
     
-    def list_items(self, sorted=False)
+    def list_items(self, sorted: bool = False)
     
