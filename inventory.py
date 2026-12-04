@@ -111,4 +111,4 @@ class Inventory():
         ['apples', 'pears']
         """
         result = []
-        
+        for
