@@ -131,5 +131,5 @@ class Phonebook():
         >>> print(list._contacts)
         {'henk': '987', 'hein': '987'}
         """
-        self._contacts.update(other_phonebook.to_dict)
+        self._contacts.update(other_phonebook.to_dict())
         return
