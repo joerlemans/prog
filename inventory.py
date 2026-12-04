@@ -21,10 +21,10 @@ class Inventory():
         {'bananas': 8, 'apples': 9}
         """
         if name in self._storage.keys():
-        for i, j in self._storage.items():
-            if name == i:
-                new = j + amount
-                break
+            for i, j in self._storage.items():
+                if name == i:
+                    new = j + amount
+                    break
         self._storage.update({name: new})
         return
     
