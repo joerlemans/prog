@@ -41,5 +41,5 @@ class Phonebook():
     
     def remove_contact(name):
         """
-        
+        >>> list = Phonebook({"henk": "0657064853"})
         """
