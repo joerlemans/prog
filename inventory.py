@@ -14,5 +14,5 @@ class Inventory():
             if name == i:
                 new = j + amount
                 break
-        return
+        return self
     
