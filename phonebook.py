@@ -63,7 +63,7 @@ class Phonebook():
     def update_number(self, name: str, new_number: str) -> None:
         """
         >>> list = Phonebook({"henk": "0657064853"})
-        >>> list.update_number({"henk": "1"})
+        >>> list.update_number("henk": "1"})
         >>> print(list._contacts)
         {'henk': '1'}
         """
