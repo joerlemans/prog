@@ -119,5 +119,6 @@ class Phonebook():
         >>> list = Phonebook({"henk": "987"})
         >>> list.add_contact("hein", "987")
         >>> list.to_dict()
+        {'henk': '987', 'hein': '987'}
         """
         return dict(self._contacts)
