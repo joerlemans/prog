@@ -95,5 +95,5 @@ class Inventory():
         >>> print(inv.set_limit(1))
         >>> inv.add_item
         """
-        return len(self._storage.items()) >= maximum
+        return maximum
         
