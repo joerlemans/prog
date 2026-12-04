@@ -9,3 +9,5 @@ class Inventory():
         if stored:
             self._storage.update(stored)
     
+    
+    
