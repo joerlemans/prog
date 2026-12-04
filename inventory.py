@@ -67,6 +67,7 @@ class Inventory():
         """
         >>> inv = Inventory({'bananas': 8})
         >>> inv.add_item('apples', 9)
+        
         """
         if sortd == True:
             result = sorted(list(self._storage.keys()))
