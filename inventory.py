@@ -28,7 +28,7 @@ class Inventory():
                     break
             self._storage.update({name: new})
         else:
-            if len()
+            if len(self._storage)
             self._storage.update({name: amount})
         return
     
