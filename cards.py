@@ -11,7 +11,7 @@ class Card():
     
     def describe(self) -> str:
         """
-        print(new_card.describe())
+        >>> print(new_card.describe())
         """
         return f"{self.value} of {self.suit}"
 
