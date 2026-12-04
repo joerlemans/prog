@@ -80,7 +80,6 @@ class Phonebook():
         ['arie', 'henk', 'Piet']
         """
         result = []
-        list(self._contacts.keys())
         for i in names:
             result.append(i.lower)
         return result
