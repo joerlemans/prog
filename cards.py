@@ -21,6 +21,8 @@ class Deck():
     def describe(self):
         return f"{len(self._cards)} cards in the deck"
     
+    def shuffle(self):
+        
     
 if __name__ == "__main__":
     new_card = Card("Ace", "spades")
