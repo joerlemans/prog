@@ -75,7 +75,7 @@ class Phonebook():
         """
         >>> list = Phonebook({"henk": "0657064853"})
         >>> list.add_contact("Piet", "987")
-        >>> list.
+        >>> list.add_contact("arie", "8")
         >>> print(list.list_contacts())
         ['henk', 'Piet']
         """
