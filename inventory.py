@@ -114,5 +114,5 @@ class Inventory():
         lowest = min(list(self._storage.values()))
         for i, j in self._storage.items():
             if j == lowest:
-                result.append
+                result.append(i)
             
