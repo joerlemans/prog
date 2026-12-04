@@ -79,7 +79,7 @@ class Phonebook():
         >>> print(list.list_contacts())
         ['arie', 'henk', 'Piet']
         """
-        list(self._contacts.keys())
+        names = list(self._contacts.keys())
     
     def search_by_prefix(self, prefix: str) -> list[str]:
         """
