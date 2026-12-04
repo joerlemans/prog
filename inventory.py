@@ -45,6 +45,8 @@ class Inventory():
             if new < 0:
                 new = 0
                 self._storage.update({name: new})
+        else:
+            return
         return
     
     def get_quantity(self, name: str) -> int:
