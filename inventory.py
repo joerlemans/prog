@@ -15,6 +15,10 @@ class Inventory():
         >>> inv.add_item('apples', 9)
         >>> print(inv._storage)
         {'apples': 17}
+        >>> inv = Inventory({'bananas': 8})
+        >>> inv.add_item('apples', 9)
+        >>> print(inv._storage)
+        {'bananas': 8, 'apples': 9}
         """
         for i, j in self._storage.items():
             if name == i:
