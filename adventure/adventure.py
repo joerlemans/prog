@@ -1,4 +1,4 @@
-import loader
+import TinyAdv.dat
 
 class Adventure():
 
