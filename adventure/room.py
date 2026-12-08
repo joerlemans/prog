@@ -5,4 +5,4 @@ class Room():
         self.visited = False
     
     def set_visited(self):
-        sel
+        self.visited = True
