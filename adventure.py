@@ -70,12 +70,12 @@ if __name__ == "__main__":
             break
         elif command == "BACK":
             adventure.back()
-        elif command == "TAKE":
-            adventure.items.append(adventure._current_room.items[0])
-            adventure._current_room.items.remove(adventure._current_room.items[0])
-        elif command == "DROP":
-            adventure._current_room.append(adventure.items[0])
-            adventure.items.remove(adventure.items[0])
+        #elif command == "TAKE":
+        #    adventure.items.append(adventure._current_room.items[0])
+        #    adventure._current_room.items.remove(adventure._current_room.items[0])
+        #elif command == "DROP":
+        #    adventure._current_room.append(adventure.items[0])
+        #    adventure.items.remove(adventure.items[0])
         elif adventure.move(command) == False:
             print('Invalid command')
         if "FORCED" in adventure._current_room.connections:
