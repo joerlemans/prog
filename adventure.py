@@ -16,6 +16,9 @@ class Adventure():
         if self._current_room.get_direction(direction):
             connected = True
             self._current_room = self._current_room.get_direction(direction)
+        else:
+            connected = False
+        return connected
 
 
 if __name__ == "__main__":
