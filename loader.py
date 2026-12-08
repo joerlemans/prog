@@ -18,7 +18,7 @@ def load_room_graph(filename):
             source_room = rooms[int(line[0])]
             line.pop(0)
             for i in range(0, len(line) - 1, 2):
-                
+                direction = line[i - 1]
                 
     assert 1 in rooms
     assert rooms[1].s_description == "Outside building"
