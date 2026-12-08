@@ -20,6 +20,7 @@ class Adventure():
             connected = True
             self._current_room = self._current_room.get_connection(direction)
             self.history._add_(self._current_room)
+            
         else:
             connected = False
         return connected
