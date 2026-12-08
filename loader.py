@@ -26,6 +26,7 @@ def load_room_graph(filename):
     assert rooms[2].get_connection("EAST").s_description == "Outside building"
 
 def load_synonyms(filename):
+    synonyms = dict()
     with open(filename) as f:
         while True:
             line = f.readline().split('=')
