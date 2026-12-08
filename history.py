@@ -1,6 +1,6 @@
 class History():
     def __init__(self, start):
-        self.stack = list()
+        self.stack = list(start)
     
     def
         
