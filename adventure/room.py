@@ -16,5 +16,5 @@ class Room():
         self.connections.update({direction: other})
         return
     
-    def has_connection(self, dire)
+    def has_connection(self, direction)
 
