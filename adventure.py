@@ -72,7 +72,7 @@ if __name__ == "__main__":
             adventure.back()
         elif command == "TAKE":
             adventure.items.append(adventure._current_room.items[0])
-            adventure._current_room.items
+            adventure._current_room.items.re
         elif command == "DROP"
         
         elif adventure.move(command) == False:
