@@ -25,7 +25,7 @@ class Adventure():
             connected = False
         return connected
     
-    def back(self):
+    def back(self) -> None:
         self._current_room = self.history._back_()
 
 
