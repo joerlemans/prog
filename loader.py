@@ -20,7 +20,8 @@ def load_room_graph(filename: str) -> 'Room':
             for i in range(0, len(line) - 1, 2):
                 source_room.add_connection(line[i], rooms[int(line[i + 1])])
         
-        while True
+        while True:
+            
     return rooms[1]
     assert 1 in rooms
     assert rooms[1].s_description == "Outside building"
