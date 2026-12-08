@@ -42,3 +42,4 @@ class Room():
         return room
 
 if __name__ == "__main__":
+    
