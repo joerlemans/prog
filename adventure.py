@@ -70,7 +70,7 @@ if __name__ == "__main__":
             adventure.back()
         elif adventure.move(command) == False:
             print('Invalid command')
-        i
+        if adv
         print(adventure.room_description())
         
     
