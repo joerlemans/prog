@@ -14,4 +14,5 @@ class Room():
     
     def add_connection(self, direction, other: 'Room'):
         self.connections.update({direction: other})
+        return
 
