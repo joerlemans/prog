@@ -69,7 +69,7 @@ if __name__ == "__main__":
             break
         elif command == "BACK":
             adventure._current_room = adventure.back()
-        elif adventure.move(command) == False:
+        else adventure.move(command) == False:
             print('Invalid command')
         print(adventure.room_description())
         
