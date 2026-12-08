@@ -1,4 +1,7 @@
 class Room():
+    """
+    
+    """
     def __init__(self, s_description, l_description):
         self.s_description = s_description
         self.l_description = l_description
