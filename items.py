@@ -4,4 +4,4 @@ class Items():
         self.description = description
     
     def _str_(self) -> str:
-        return f""
+        return f"{}"
