@@ -5,10 +5,7 @@ class Adventure():
     # Create rooms and items for the game that was specified at the command line
     def __init__(self, filename):
         self._current_room = loader.load_room_graph(filename)
-    
-    def load_room_graph(self, filename):
-        return 
-
+ 
     # Pass along the description of the current room, be it short or long
     def room_description(self):
         return self._current_room.description()
