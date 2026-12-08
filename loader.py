@@ -35,4 +35,4 @@ def load_synonyms(filename):
             line[-1] = line[-1].removesuffix("\n")
             for i in range(0, len(line) - 1, 2):
                 synonyms.update({line[i]: line[i + 1]})
-        return synonyms
+    return synonyms
