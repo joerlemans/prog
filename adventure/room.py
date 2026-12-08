@@ -3,7 +3,7 @@ class Room():
         self.s_description = s_description
         self.l_description = l_description
         self.visited = False
-        self.connections = dict
+        self.connections = dict()
     
     def set_visited(self):
         self.visited = True
