@@ -51,10 +51,10 @@ if __name__ == "__main__":
     while True:
 
         # Prompt, converting all input to upper case
+        adventure._current_room.set_visited()
         command = input("> ").upper()
         if command == "QUIT":
             break
-        adventure._current_room.set_visited()
         if adventure.move(command) == False:
             print('Invalid command')
         print(adventure.room_description())
