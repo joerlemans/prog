@@ -13,4 +13,3 @@ def load_room_graph(filename):
     assert 1 in rooms
     assert rooms[1].s_description == "Outside building"
 
-load_room_graph()
