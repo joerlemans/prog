@@ -5,7 +5,7 @@ class History():
     def _add_(self, other: 'Room') -> None:
         self.stack.append(other)
     
-    def _back_(self) -> other: 'Room':
+    def _back_(self) -> 'Room':
         if len(self.stack) > 1:
             self.stack.pop()
         return self.stack[-1]
