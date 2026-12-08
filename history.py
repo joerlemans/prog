@@ -2,7 +2,7 @@ class History():
     def __init__(self) -> None:
         self.stack = list()
     
-    def _add_(self, other: 'Room'):
+    def _add_(self, other: 'Room') -> None:
         self.stack.append(other)
     
     def _back_(self):
