@@ -69,7 +69,7 @@ if __name__ == "__main__":
         if command[0] == "QUIT":
             break
         elif command[0] == "TAKE":
-            
+            adventur
         elif command[0] == "BACK":
             adventure.back()
         #elif command == "TAKE":
