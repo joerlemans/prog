@@ -35,4 +35,4 @@ def load_synonyms(filename):
             if line == ['\n']:
                 break
             for i in range(0, len(line) - 1, 2):
-                synonyms.update({line[i]})
+                synonyms.update({line[i]: line[i + 1]})
