@@ -9,6 +9,6 @@ def load_room_graph():
                 break
             line[-1] = line[-1].removesuffix("\n")
             rooms.update({int(line[0]): Room(line[0], line[1], line[2])})
-    return rooms
 
-print(load_room_graph())
+assert 1 in rooms
+assert rooms[1]._short_description == "Outside building"
