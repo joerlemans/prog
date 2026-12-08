@@ -41,5 +41,4 @@ class Room():
             room = self.connections[direction]
         return room
 
-if __name__ == "__main__":
     
