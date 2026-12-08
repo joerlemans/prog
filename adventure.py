@@ -67,7 +67,8 @@ if __name__ == "__main__":
             command = adventure.synonyms[command]
         if command == "QUIT":
             break
-        if 
+        if command == "BACK":
+            
         if adventure.move(command) == False:
             print('Invalid command')
         print(adventure.room_description())
