@@ -55,7 +55,8 @@ if __name__ == "__main__":
         print(adventure.synonyms)
         command = input("> ").upper()
         if command in adventure.synonyms:
-            command = 
+            command = adventure.synonyms
+            
         if command == "QUIT":
             break
         if adventure.move(command) == False:
