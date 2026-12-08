@@ -7,7 +7,7 @@ class Adventure():
         self._current_room = loader.load_room_graph(filename)
     
     def load_room_graph(filename):
-        
+        return load
 
     # Pass along the description of the current room, be it short or long
     def room_description(self):
