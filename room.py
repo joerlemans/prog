@@ -10,7 +10,7 @@ class Room():
     >>> r2.get_connection("WEST")
     <__main__.Room object at 0x7f36f65076a0>
     >>> r1.description()
-    "Long description 1"
+    "Long description 1'
     >>> r1.set_visited()
     >>> r1.description()
     'Room 1'
