@@ -5,3 +5,5 @@ def load_room_graph():
     for i in range(2):
         line = f.readline()
     print(line)
+
+load_room_graph()
