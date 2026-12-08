@@ -6,5 +6,5 @@ class History():
         self.stack.append(room)
     
     def _remove_(self, room):
-        self.stack
+        self.stack.pop()
         
