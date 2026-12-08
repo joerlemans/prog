@@ -12,3 +12,5 @@ def load_room_graph():
 
     assert 1 in rooms
     assert rooms[1]._short_description == "Outside building"
+
+load_room_graph()
