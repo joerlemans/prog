@@ -1,5 +1,5 @@
 from room import Room
-from 
+from items import
 
 def load_room_graph(filename: str) -> 'Room':
     rooms = dict()
