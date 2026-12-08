@@ -52,7 +52,7 @@ if __name__ == "__main__":
 
         # Prompt, converting all input to upper case
         command = input("> ").upper()
-
+        
         # Perform the move or other command
         # TODO
 
