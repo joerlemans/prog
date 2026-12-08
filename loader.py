@@ -17,7 +17,6 @@ def load_room_graph(filename):
             line[-1] = line[-1].removesuffix("\n")
             source_room = rooms[int(line[0])]
             line.pop(0)
-            print(line)
             for i in range(0, len(line) - 1, 2):
                 direction = line[i]
                 destination_room = int(line[i + 1])
