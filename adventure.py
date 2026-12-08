@@ -65,7 +65,7 @@ if __name__ == "__main__":
             adventure.history._add_(adventure._current_room)
         command = input("> ").upper().split(" ")
         if command[0] in adventure.synonyms:
-            command = adventure.synonyms[command]
+            command[0] = adventure.synonyms[command]
         if command == "QUIT":
             break
         elif command == "BACK":
