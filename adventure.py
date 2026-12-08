@@ -26,7 +26,7 @@ class Adventure():
     
     def back(self):
         if self.history._back_():
-            
+            last = 
 
 
 if __name__ == "__main__":
