@@ -17,8 +17,7 @@ def load_room_graph(filename):
             line[-1] = line[-1].removesuffix("\n")
             source_room = rooms[int(line[0])]
             line.pop(0)
-            for i in line:
-                if i == type(str):
+            for i in range(0, len(entries) - 1, 2):
                 
     assert 1 in rooms
     assert rooms[1].s_description == "Outside building"
