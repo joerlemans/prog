@@ -8,12 +8,12 @@ class Room():
     >>> r2.has_connection("WEST")
     True
     >>> r2.get_connection("WEST")
-<__main__.Room object at 0x7f36f65076a0>
->>> r1.description()
-"Long description 1"
->>> r1.set_visited()
->>> r1.description()
-"Room 1"
+    <__main__.Room object at 0x7f36f65076a0>
+    >>> r1.description()
+    "Long description 1"
+    >>> r1.set_visited()
+    >>> r1.description()
+    "Room 1"
     """
     def __init__(self, s_description, l_description):
         self.s_description = s_description
