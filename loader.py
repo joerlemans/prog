@@ -15,7 +15,7 @@ def load_room_graph(filename):
             if line == ['\n']:
                 break
             line[-1] = line[-1].removesuffix("\n")
-            source_room = rooms[int(line[0]]
+            source_room = rooms[int(line[0])]
     assert 1 in rooms
     assert rooms[1].s_description == "Outside building"
 
