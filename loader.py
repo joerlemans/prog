@@ -2,7 +2,7 @@ from room import Room
 
 def load_room_graph(filename):
     rooms = dict()
-    with open(filename) as f:
+    with open("Small") as f:
         while True:
             line = f.readline().split('\t')
             if line == ['\n']:
