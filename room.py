@@ -22,7 +22,7 @@ class Room():
         self.visited = False
         self.connections = dict()
     
-    def set_visited(self):
+    def set_visited(self) -> None:
         self.visited = True
     
     def description(self):
