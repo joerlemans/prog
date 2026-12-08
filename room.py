@@ -15,7 +15,7 @@ class Room():
     >>> r1.description()
     "Room 1"
     """
-    def __init__(self, s_description, l_description):
+    def __init__(self, number, s_description, l_description):
         self.s_description = s_description
         self.l_description = l_description
         self.visited = False
