@@ -11,7 +11,7 @@ def load_room_graph(filename):
             rooms.update({int(line[0]): Room(line[0], line[1], line[2])})
         
         while True:
-            line = f.readline()
+            line = f.readline().split('\t')
 
     assert 1 in rooms
     assert rooms[1].s_description == "Outside building"
