@@ -1,2 +1,2 @@
 class History():
-    __init__
+    def __init__
