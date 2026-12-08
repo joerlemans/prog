@@ -7,7 +7,7 @@ def load_room_graph():
             line = f.readline().split('\t')
             if line == ['\n']:
                 break
-            line[-1].removeprefix("\n")
+            line[-1] = line[-1].removesuffix("\n")
             print(line)
 
 load_room_graph()
