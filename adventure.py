@@ -71,7 +71,7 @@ if __name__ == "__main__":
         elif command == "BACK":
             adventure.back()
         elif command == "TAKE":
-            
+            adventure.
         elif command == "DROP"
         
         elif adventure.move(command) == False:
