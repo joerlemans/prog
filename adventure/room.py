@@ -21,5 +21,5 @@ class Room():
     
     def get_connection(self, direction):
         if has_connection(self, direction) == True:
-            
+            room = self.connections[direction]
 
