@@ -25,7 +25,7 @@ def load_room_graph(filename: str) -> dict[int, other: 'Room']:
     assert rooms[1].has_connection("WEST")
     assert rooms[2].get_connection("EAST").s_description == "Outside building"
 
-def load_synonyms(filename: str) -> :
+def load_synonyms(filename: str) -> dict[]:
     synonyms = dict()
     with open(filename) as f:
         while True:
