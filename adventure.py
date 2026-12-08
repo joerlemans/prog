@@ -52,7 +52,7 @@ if __name__ == "__main__":
 
         # Prompt, converting all input to upper case
         command = input("> ").upper()
-        adventure.
+        adventure.set_visited()
         if adventure.move(command) == False:
             print('Invalid command')
         
