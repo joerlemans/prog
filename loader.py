@@ -3,7 +3,7 @@ from room import Room
 def load_room_graph():
     rooms = dict()
     with open("TinyAdv.dat") as f:
-        for i in range(5):
+        while True:
             line = f.readline().split('\t')
             print(line)
 
