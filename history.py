@@ -9,4 +9,3 @@ class History():
         self.stack.pop()
         if len(self.stack) != 0:
             self.stack.pop()
-        
