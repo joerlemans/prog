@@ -63,7 +63,7 @@ if __name__ == "__main__":
         adventure._current_room.set_visited()
         if adventure._current_room != adventure.history.stack[-1]:
             adventure.history._add_(adventure._current_room)
-        command = input("> ").upper()
+        command = input("> ").upper().split()
         if command in adventure.synonyms:
             command = adventure.synonyms[command]
         if command == "QUIT":
