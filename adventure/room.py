@@ -20,5 +20,6 @@ class Room():
         return True if direction in self.connections else False
     
     def get_connection(self, direction):
-        if has_connection()
+        if has_connection(self, direction) == True:
+            
 
