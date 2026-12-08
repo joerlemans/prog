@@ -31,4 +31,6 @@ def load_synonyms(filename):
     with open(filename) as f:
         synonyms = dict()
         while True:
-            
+            line = f.readline().split('\t')
+            if line == ['\n']:
+                break
