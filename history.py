@@ -7,4 +7,4 @@ class History():
     
     def _back_(self):
         self.stack.pop()
-        return self.stack[-1] if self.stack else
+        return self.stack[-1]
