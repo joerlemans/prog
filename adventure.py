@@ -76,7 +76,8 @@ if __name__ == "__main__":
             print(adventure.room_description())
             adventure.move("FORCED")
             #adventure.back()
-        for i in adventure._current_room.items
+        for i in adventure._current_room.items:
+            print(i)
         print(adventure.room_description())
         
     
