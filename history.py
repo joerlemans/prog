@@ -4,6 +4,7 @@ class History():
     
     def _add_(self, room):
         self.stack.append(room)
+        return
     
     def _back_(self):
         self.stack.pop()
