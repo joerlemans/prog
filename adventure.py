@@ -74,7 +74,7 @@ if __name__ == "__main__":
             adventure.items.append(adventure._current_room.items[0])
             adventure._current_room.items.remove[0]
         elif command == "DROP":
-        
+            
         elif adventure.move(command) == False:
             print('Invalid command')
         if "FORCED" in adventure._current_room.connections:
