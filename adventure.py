@@ -32,7 +32,8 @@ class Adventure():
     def _take_(self, item: str) -> bool:
         for i in self._current_room.items:
             if i.item == item:
-                adventure.items.append
+                adventure.items.append(adventure._current_room.items[0])
+        #    adventure._current_room.items.remove(adventure._current_room.items[0])
 
 
 if __name__ == "__main__":
