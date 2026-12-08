@@ -1,6 +1,6 @@
 from room import Room
 
-def load_room_graph(filename: str) -> dict(int, other:):
+def load_room_graph(filename: str) -> dict(int, other: 'Room'):
     rooms = dict()
     with open(filename) as f:
         while True:
