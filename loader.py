@@ -5,6 +5,6 @@ def load_room_graph():
     with open("TinyAdv.dat") as f:
         while True:
             line = f.readline().split('\t')
-            print(line)
+            if line == []
 
 load_room_graph()
