@@ -21,7 +21,7 @@ def load_room_graph(filename):
                 direction = line[i]
                 destination_room = int(line[i + 1])
                 source_room.add_connection(direction, rooms[destination_room])
-        return
+        return rooms
     assert 1 in rooms
     assert rooms[1].s_description == "Outside building"
     assert rooms[1].has_connection("WEST")
