@@ -8,4 +8,4 @@ class History():
     def _back_(self):
         if len(self.stack) != 0:
             self.stack.pop()
-        return
+        return self.stack[-1]
