@@ -2,5 +2,6 @@ class History():
     def __init__(self, start):
         self.stack = list(start)
     
-    def _add_(self, room)
+    def _add_(self, room):
+        
         
