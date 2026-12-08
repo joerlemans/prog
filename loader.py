@@ -8,6 +8,6 @@ def load_room_graph():
             if line == ['\n']:
                 break
             line[-1] = line[-1].removesuffix("\n")
-            print(line)
+            Room()
 
 load_room_graph()
