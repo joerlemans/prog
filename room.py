@@ -31,7 +31,7 @@ class Room():
     def add_connection(self, direction, other: 'Room') -> None:
         self.connections.update({direction: other})
     
-    def has_connection(self, direction):
+    def has_connection(self, direction) -> bool:
         return True if direction in self.connections else False
     
     def get_connection(self, direction):
