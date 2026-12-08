@@ -9,5 +9,5 @@ class Room():
         return
     
     def description(self):
-        return if self.visited == True:
+        return self.s_description if self.visited == True:
 
