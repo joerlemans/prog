@@ -36,7 +36,7 @@ if __name__ == "__main__":
         game_name = argv[1]
     elif len(argv) == 1:
         game_name = "Small"
-    filename = f"data/{game_name}Adv.dat"
+    filename = f"{game_name}Adv.dat"
 
     # Create game
     adventure = Adventure(filename)
