@@ -20,6 +20,7 @@ def load_room_graph(filename):
             for i, j in line:
                 direction = i
                 room = j
+            
     assert 1 in rooms
     assert rooms[1].s_description == "Outside building"
 
