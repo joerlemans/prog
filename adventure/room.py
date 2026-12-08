@@ -3,5 +3,6 @@ class Room():
         self.s_description = s_description
         self.l_discription = l_discription
     
-    def 
+    def set_visited(self):
+        
         
