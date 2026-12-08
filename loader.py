@@ -10,7 +10,8 @@ def load_room_graph(filename):
             line[-1] = line[-1].removesuffix("\n")
             rooms.update({int(line[0]): Room(line[0], line[1], line[2])})
         
-        
+        while True:
+            
 
     assert 1 in rooms
     assert rooms[1].s_description == "Outside building"
