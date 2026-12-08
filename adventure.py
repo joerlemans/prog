@@ -34,6 +34,7 @@ class Adventure():
             if i.item == item:
                 adventure.items.append(i)
                 adventure._current_room.items.remove(i)
+                
 
 
 if __name__ == "__main__":
