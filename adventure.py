@@ -36,6 +36,7 @@ class Adventure():
                 adventure.items.append(i)
                 adventure._current_room.items.remove(i)
                 approved = True
+        return approved
 
 
 if __name__ == "__main__":
