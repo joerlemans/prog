@@ -54,6 +54,7 @@ if __name__ == "__main__":
         command = input("> ").upper()
         if adventure.move(command)) == False:
             print('Invalid command')
+        
         # Perform the move or other command
         # TODO
 
