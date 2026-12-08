@@ -34,3 +34,4 @@ def load_synonyms(filename):
             line = f.readline().split('=')
             if line == ['\n']:
                 break
+            
