@@ -1,6 +1,7 @@
 import loader
 
-class Room
+class Room():
+    
 class Adventure():
 
     # Create rooms and items for the game that was specified at the command line
