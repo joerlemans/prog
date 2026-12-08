@@ -7,7 +7,7 @@ class Room():
     False
     >>> r2.has_connection("WEST")
     True
->>> r2.get_connection("WEST")
+    >>> r2.get_connection("WEST")
 <__main__.Room object at 0x7f36f65076a0>
 >>> r1.description()
 "Long description 1"
