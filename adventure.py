@@ -4,7 +4,7 @@ import history
 class Adventure():
 
     # Create rooms and items for the game that was specified at the command line
-    def __init__(self, filename: str, syn_dat:):
+    def __init__(self, filename: str, syn_dat: str):
         self._current_room = loader.load_room_graph(filename)
         self.synonyms = loader.load_synonyms(syn_dat)
         self.history = history.History()
