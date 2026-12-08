@@ -54,6 +54,7 @@ if __name__ == "__main__":
         adventure._current_room.set_visited()
         print(adventure.synonyms)
         command = input("> ").upper()
+        
         if command == "QUIT":
             break
         if adventure.move(command) == False:
