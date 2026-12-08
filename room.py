@@ -13,7 +13,7 @@ class Room():
     "Long description 1"
     >>> r1.set_visited()
     >>> r1.description()
-    "Room 1'
+    'Room 1'
     """
     def __init__(self, number, s_description, l_description):
         self.number = number
