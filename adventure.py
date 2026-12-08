@@ -73,7 +73,6 @@ if __name__ == "__main__":
         if "FORCED" in adventure._current_room.connections:
             print(adventure.room_description())
             adventure.move("FORCED")
-        adventure.history._add_(adventure._current_room)
         print(adventure.room_description())
         
     
