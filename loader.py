@@ -7,7 +7,7 @@ def load_room_graph():
             line = f.readline().split('\t')
             if line == ['\n']:
                 break
-            line[2].replace("\n", "")
+            re.sub(r"[$,()!]", "", text)
             print(line)
 
 load_room_graph()
