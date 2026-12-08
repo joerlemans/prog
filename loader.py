@@ -8,6 +8,6 @@ def load_room_graph():
             if line == ['\n']:
                 break
             line[-1].replace("\n", "")
-            print
+            print(line)
 
 load_room_graph()
