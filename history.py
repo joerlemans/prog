@@ -6,6 +6,6 @@ class History():
         self.stack.append(other)
     
     def _back_(self):
-        if len(self.stack) != 0:
+        if len(self.stack) > 0:
             self.stack.pop()
         return self.stack[-1]
