@@ -19,7 +19,6 @@ class Adventure():
         if self._current_room.get_connection(direction):
             connected = True
             self._current_room = self._current_room.get_connection(direction)
-            if direction != "FORCED":
                 self.history._add_(self._current_room)
         else:
             connected = False
