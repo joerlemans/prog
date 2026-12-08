@@ -19,7 +19,7 @@ def load_room_graph(filename):
             line.pop(0)
             print(line)
             for i in range(0, len(line) - 1, 2):
-                direction = line[i - 1]
+                direction = line[i]
                 destination_room = int(line[i])
                 source_room.add_connection(direction, rooms(destination_room))
     assert 1 in rooms
