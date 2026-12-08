@@ -28,6 +28,8 @@ class Adventure():
     
     def back(self) -> None:
         self._current_room = self.history._back_()
+    
+    def _take_(self, )
 
 
 if __name__ == "__main__":
