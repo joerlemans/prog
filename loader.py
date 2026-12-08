@@ -19,7 +19,7 @@ def load_room_graph(filename):
             line.pop(0)
             for i in line:
                 if i == type(str):
-                source_room.add_connection(direction, destination_room)
+                
     assert 1 in rooms
     assert rooms[1].s_description == "Outside building"
     assert rooms[1].has_connection("WEST")
