@@ -40,7 +40,7 @@ if __name__ == "__main__":
     filename = f"{game_name}Adv.dat"
 
     # Create game
-    adventure = Adventure(filename)
+    adventure = Adventure(filename, "Synonyms.dat")
 
     # Welcome user
     print("Welcome to Adventure.\n")
