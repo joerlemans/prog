@@ -30,7 +30,7 @@ class Adventure():
         self._current_room = self.history._back_()
     
     def _take_(self, item: str) -> bool:
-        
+        if
 
 
 if __name__ == "__main__":
