@@ -71,7 +71,7 @@ if __name__ == "__main__":
         elif command == "BACK":
             adventure.back()
         elif command == "TAKE":
-            adventure.items.append(adventure._current_room.items
+            adventure.items.append(adventure._current_room.items)
         elif command == "DROP"
         
         elif adventure.move(command) == False:
