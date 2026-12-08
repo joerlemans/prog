@@ -27,7 +27,7 @@ def load_room_graph(filename: str) -> 'Room':
                 break
             line[-1] = line[-1].removesuffix("\n")
             
-            rooms[int(line[2])].items = (Items(line[0], line[1]))
+            rooms[int(line[2])].items.append(Items(line[0], line[1]))
                 
     return rooms[1]
     assert 1 in rooms
