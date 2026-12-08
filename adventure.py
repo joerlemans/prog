@@ -52,7 +52,6 @@ if __name__ == "__main__":
     while True:
 
         adventure._current_room.set_visited()
-        print(adventure.synonyms)
         command = input("> ").upper()
         if command in adventure.synonyms:
             command = adventure.synonyms[command]
