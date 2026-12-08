@@ -7,4 +7,5 @@ class History():
     
     def _back_(self):
         self.stack.pop()
-        len(self.stack) !=
+        len(self.stack) != 0
+        
