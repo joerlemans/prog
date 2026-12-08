@@ -24,7 +24,7 @@ def load_room_graph(filename: str) -> 'Room':
             line = f.readline().split("\t")
             if line == ['\n']:
                 break
-            for i in range(int(line[]))
+            for i in range(int(line[2]))
     return rooms[1]
     assert 1 in rooms
     assert rooms[1].s_description == "Outside building"
