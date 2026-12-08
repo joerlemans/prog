@@ -50,7 +50,6 @@ if __name__ == "__main__":
     # Prompt the user for commands until they type QUIT
     while True:
 
-        # Prompt, converting all input to upper case
         adventure._current_room.set_visited()
         command = input("> ").upper()
         if command == "QUIT":
