@@ -15,7 +15,7 @@ class Room():
     >>> r1.description()
     'Room 1'
     """
-    def __init__(self, number: str, s_description: str, l_description: str) -> :
+    def __init__(self, number: str, s_description: str, l_description: str) -> None:
         self.number = number
         self.s_description = s_description
         self.l_description = l_description
