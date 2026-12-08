@@ -11,4 +11,6 @@ class Room():
     
     def description(self):
         return self.s_description if self.visited == True else self.l__description
+    
+    def add
 
