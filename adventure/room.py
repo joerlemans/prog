@@ -1,12 +1,12 @@
 class Room():
     """
     >>> r1 = Room(1, "Room 1", "Long description 1")
->>> r2 = Room(2, "Room 2", "Long description 2")
->>> r2.add_connection("WEST", r1)
->>> r2.has_connection("EAST")
-False
->>> r2.has_connection("WEST")
-True
+    >>> r2 = Room(2, "Room 2", "Long description 2")
+    >>> r2.add_connection("WEST", r1)
+    >>> r2.has_connection("EAST")
+    False
+    >>> r2.has_connection("WEST")
+    True
 >>> r2.get_connection("WEST")
 <__main__.Room object at 0x7f36f65076a0>
 >>> r1.description()
