@@ -13,7 +13,7 @@ class Adventure():
 
     # Move to a different room by changing "current" room, if possible
     def move(self, direction):
-        
+        self._current_room
 
 
 if __name__ == "__main__":
