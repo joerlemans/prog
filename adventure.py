@@ -31,7 +31,8 @@ class Adventure():
     
     def _take_(self, item: str) -> bool:
         for i in self._current_room.items:
-            if i.
+            if i.item == item:
+                
 
 
 if __name__ == "__main__":
