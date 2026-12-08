@@ -71,7 +71,7 @@ if __name__ == "__main__":
             adventure.back()
         elif adventure.move(command) == False:
             print('Invalid command')
-        elif "FORCED" in adventure._current_room.connections:
+        if "FORCED" in adventure._current_room.connections:
             print(adventure.room_description())
             adventure.move("FORCED")
         print(adventure.room_description())
