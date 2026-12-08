@@ -27,7 +27,7 @@ class Room():
         return
     
     def description(self):
-        return self.s_description if self.visited == True else self.l__description
+        return self.s_description if self.visited == True else self.l_description
     
     def add_connection(self, direction, other: 'Room'):
         self.connections.update({direction: other})
