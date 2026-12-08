@@ -55,7 +55,6 @@ if __name__ == "__main__":
         adventure._current_room.set_visited()
         if adventure.move(command) == False:
             print('Invalid command')
-        
         print(adventure.room_description())
         # Perform the move or other command
         # TODO
