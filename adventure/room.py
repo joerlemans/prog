@@ -13,5 +13,5 @@ class Room():
         return self.s_description if self.visited == True else self.l__description
     
     def add_connection(self, direction, other: 'Room'):
-        
+        self.connections
 
