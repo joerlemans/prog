@@ -1,3 +1,3 @@
 class Items():
-    def __init__(self, type: str) -> None:
+    def __init__(self, item: str) -> None:
         
