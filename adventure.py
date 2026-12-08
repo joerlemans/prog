@@ -25,7 +25,7 @@ class Adventure():
         return connected
     
     def back(self):
-        self._current_room
+        self._current_room = 
 
 
 if __name__ == "__main__":
