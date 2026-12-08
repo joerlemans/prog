@@ -27,7 +27,6 @@ def load_room_graph(filename):
 
 def load_synonyms(filename):
     with open(filename) as f:
-        synonyms = dict()
         while True:
             line = f.readline().split('=')
             if line == ['']:
