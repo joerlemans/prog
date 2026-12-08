@@ -22,7 +22,7 @@ def load_room_graph(filename: str) -> 'Room':
         
         while True:
             line = f.readline().split("\t")
-            if line == ['\n']:
+            if line == ['']:
                 break
             line[-1] = line[-1].removesuffix("\n")
             print(line)
