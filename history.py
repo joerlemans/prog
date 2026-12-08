@@ -10,4 +10,4 @@ class History():
             self.stack.pop()
             return self.stack[-1]
         else:
-            retun 
+            retun self.stack[-1]
