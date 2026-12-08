@@ -1,6 +1,6 @@
 from room import Room
 
-def load_room_graph():
+def load_room_graph(filename):
     rooms = dict()
     with open("TinyAdv.dat") as f:
         while True:
