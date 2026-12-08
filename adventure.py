@@ -60,5 +60,4 @@ if __name__ == "__main__":
         # TODO
 
         # Allows player to exit the game loop
-        if command == "QUIT":
-            break
+        
