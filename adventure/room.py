@@ -1,4 +1,5 @@
 class Room():
     def __init__(self, s_description, l_discription):
-        self.
+        self.s_description = s_description
+        self.l_discription = l_discription
         
