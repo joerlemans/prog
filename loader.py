@@ -11,4 +11,4 @@ def load_room_graph():
             rooms.update({int(line[0]): Room(line[0], line[1], line[2])})
 
     assert 1 in rooms
-assert rooms[1]._short_description == "Outside building"
+    assert rooms[1]._short_description == "Outside building"
