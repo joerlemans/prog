@@ -24,6 +24,7 @@ def load_room_graph(filename: str) -> 'Room':
             line = f.readline().split("\t")
             if line == ['\n']:
                 break
+            line[-1] = line[-1].removesuffix("\n")
             print(line)
             rooms[int(line[2])].items.update({line[0]: line[1]})
                 
