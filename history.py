@@ -9,3 +9,5 @@ class History():
         if len(self.stack) > 1:
             self.stack.pop()
             return self.stack[-1]
+        else:
+            retun 
