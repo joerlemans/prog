@@ -68,7 +68,7 @@ if __name__ == "__main__":
             command = adventure.synonyms[command]
         if command == "QUIT":
             break
-        if command == "BACK":
+        elif command == "BACK":
             adventure.back()
         if command == "TAKE":
             
