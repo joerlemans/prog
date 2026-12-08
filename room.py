@@ -24,7 +24,6 @@ class Room():
     
     def set_visited(self):
         self.visited = True
-        return
     
     def description(self):
         return self.s_description if self.visited == True else self.l_description
