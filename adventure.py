@@ -68,7 +68,7 @@ if __name__ == "__main__":
         if command == "QUIT":
             break
         if command == "BACK":
-            adventur._current_room = adventure.back
+            adventur._current_room = adventure.back()
         if adventure.move(command) == False:
             print('Invalid command')
         print(adventure.room_description())
