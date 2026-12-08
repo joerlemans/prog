@@ -58,5 +58,5 @@ if __name__ == "__main__":
         if adventure.move(command) == False:
             print('Invalid command')
         print(adventure.room_description())
-        # Perform the move or other command
+        
     
