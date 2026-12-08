@@ -1,2 +1,2 @@
 class Items():
-    def 
+    def __init__(self):
