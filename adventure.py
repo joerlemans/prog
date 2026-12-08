@@ -23,6 +23,8 @@ class Adventure():
         else:
             connected = False
         return connected
+    
+    def
 
 
 if __name__ == "__main__":
