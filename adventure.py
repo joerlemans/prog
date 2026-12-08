@@ -52,7 +52,7 @@ if __name__ == "__main__":
     print(adventure.room_description())
 
     # Prompt the user for commands until they type QUIT
-    adventure.history._add_(self._current_room)
+    adventure.history._add_(adventure._current_room)
     while True:
 
         adventure._current_room.set_visited()
