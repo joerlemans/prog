@@ -7,7 +7,7 @@ class Adventure():
     def __init__(self, filename, syn_dat):
         self._current_room = loader.load_room_graph(filename)
         self.synonyms = loader.load_synonyms(syn_dat)
-        self.history = History()
+        self.history = history
  
     # Pass along the description of the current room, be it short or long
     def room_description(self):
