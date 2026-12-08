@@ -27,4 +27,5 @@ def load_room_graph(filename):
     assert rooms[1].has_connection("WEST")
     assert rooms[2].get_connection("EAST").s_description == "Outside building"
 
-def load_synonyms()
+def load_synonyms(filename):
+    
