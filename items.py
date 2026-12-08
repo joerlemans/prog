@@ -3,4 +3,4 @@ class Items():
         self.item = item
         self.description = description
     
-    def _str_(self):
+    def _str_(self) -> str:
