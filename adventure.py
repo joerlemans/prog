@@ -22,7 +22,7 @@ class Adventure():
             if "FORCED" not in self._current_room.connections:
                 self.history._add_(self._current_room)
             else:
-                
+                back()
         else:
             connected = False
         return connected
