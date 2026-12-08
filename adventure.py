@@ -72,7 +72,7 @@ if __name__ == "__main__":
             adventure.back()
         if command == "TAKE":
             
-        if command == ""
+        if command == "DROP"
         elif adventure.move(command) == False:
             print('Invalid command')
         if "FORCED" in adventure._current_room.connections:
