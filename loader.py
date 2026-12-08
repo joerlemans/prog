@@ -11,4 +11,4 @@ def load_room_graph():
             rooms.update({int(line[0]): Room(line[0], line[1], line[2])})
     return rooms
 
-print(load_room_graph()
+print(load_room_graph())
