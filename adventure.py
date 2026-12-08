@@ -59,7 +59,4 @@ if __name__ == "__main__":
             print('Invalid command')
         print(adventure.room_description())
         # Perform the move or other command
-        # TODO
-
-        # Allows player to exit the game loop
-        
+    
