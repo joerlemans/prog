@@ -73,7 +73,7 @@ if __name__ == "__main__":
         elif command == "TAKE":
             adventure.items.append(adventure._current_room.items[0])
             adventure._current_room.items.remove[0]
-        elif command == "DROP"
+        elif command == "DROP":
         
         elif adventure.move(command) == False:
             print('Invalid command')
