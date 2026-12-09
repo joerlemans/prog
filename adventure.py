@@ -52,7 +52,7 @@ class Adventure():
         return approved
     
     def _look_(self):
-        print(self._current_room.l_)
+        print(self._current_room.l_description)
 
 if __name__ == "__main__":
 
