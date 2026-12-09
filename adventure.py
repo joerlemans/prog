@@ -43,7 +43,7 @@ class Adventure():
         approved = False
         for i in self.items:
             if i.item == item:
-                adventure.items.append(i)
+                adventure..append(i)
                 adventure._current_room.items.remove(i)
                 approved = True
         return approved
