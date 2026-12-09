@@ -53,6 +53,7 @@ class Adventure():
     
     def _look_(self):
         print(self._current_room.l_description)
+        print()
 
 if __name__ == "__main__":
 
