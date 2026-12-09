@@ -85,7 +85,9 @@ if __name__ == "__main__":
     adventure.history._add_(adventure._current_room)
     while True:
 
-        
+        adventure._current_room.set_visited()
+        if adventure._current_room != adventure.history.stack[-1]:
+            adventure.history._add_(adventure._current_room)
         command = input("> ").upper().split(" ")
         if command[0] in adventure.synonyms:
             command[0] = adventure.synonyms[command[0]]
