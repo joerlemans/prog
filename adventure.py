@@ -64,7 +64,7 @@ if __name__ == "__main__":
     if len(argv) == 2:
         game_name = argv[1]
     elif len(argv) == 1:
-        game_name = "Cr"
+        game_name = "Crowther"
     filename = f"{game_name}Adv.dat"
 
     # Create game
