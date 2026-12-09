@@ -53,8 +53,8 @@ class Adventure():
     
     def _look_(self) -> None:
         print(self._current_room.l_description)
-        print(for i in self._current_room.items:
-                print(i))
+        for i in self._current_room.items:
+            print(i)
 
 if __name__ == "__main__":
 
