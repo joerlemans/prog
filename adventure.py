@@ -63,7 +63,7 @@ class Adventure():
             HELP prints instructions for the game.
             LOOK lists the complete description of the room and its contents.
             INVENTORY lists all items in your inventory.
-            )
+            "")
     
 if __name__ == "__main__":
 
