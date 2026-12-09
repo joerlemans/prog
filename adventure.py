@@ -38,7 +38,8 @@ class Adventure():
                 adventure._current_room.items.remove(i)
                 approved = True
         return approved
-
+    
+    def _take_(self, item: str) -> bool:
 
 if __name__ == "__main__":
 
