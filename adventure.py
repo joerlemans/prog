@@ -34,14 +34,14 @@ class Adventure():
         approved = False
         for i in self._current_room.items:
             if i.item == item:
-                adventure._current_room.items.append(i)
-                adventure.items.remove(i)
+                adventure.items.append(i)
+                adventure._current_room.items.remove(i)
                 approved = True
         return approved
     
     def _take_(self, item: str) -> bool:
         approved = False
-        for i in self.items:
+        for i in self._current_room.items:
             if i.item == item:
                 adventure.items.append(i)
                 adventure._current_room.items.remove(i)
