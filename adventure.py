@@ -66,7 +66,7 @@ class Adventure():
                 )
     
     def _inventory_(self) -> None:
-        
+        if
 if __name__ == "__main__":
 
     from sys import argv
