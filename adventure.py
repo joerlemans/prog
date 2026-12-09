@@ -51,7 +51,7 @@ class Adventure():
                 approved = True
         return approved
     
-    def _look_(self):
+    def _look_(self) -> None:
         print(self._current_room.l_description)
         print()
 
