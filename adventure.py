@@ -51,7 +51,7 @@ class Adventure():
                 approved = True
         return approved
     
-    def _look_(self, )
+    def _look_(self)
 
 if __name__ == "__main__":
 
