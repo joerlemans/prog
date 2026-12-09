@@ -83,6 +83,11 @@ if __name__ == "__main__":
                 print('No such item.')
             else:
                 print(f"{command[1]} taken.")
+        elif command[0] == "TAKE":
+            if adventure._take_(command[1]) == False:
+                print('No such item.')
+            else:
+                print(f"{command[1]} taken.")
         elif command[0] == "BACK":
             adventure.back()
         #elif command == "TAKE":
