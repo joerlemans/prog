@@ -24,7 +24,7 @@ class Adventure():
                 self.history._add_(self._current_room)
             print(adventure.room_description())
             for i in adventure._current_room.items:
-            print(i)
+                print(i)
         else:
             connected = False
         return connected
