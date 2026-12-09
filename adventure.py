@@ -50,6 +50,8 @@ class Adventure():
                 adventure.items.remove(i)
                 approved = True
         return approved
+    
+    def _look_(self, )
 
 if __name__ == "__main__":
 
