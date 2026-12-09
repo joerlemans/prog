@@ -57,13 +57,13 @@ class Adventure():
             print(i)
     
     def _help_(self) -> None:
-        print("""
-            You can move by typing directions such as EAST/WEST/IN/OUT
-            QUIT quits the game.
-            HELP prints instructions for the game.
-            LOOK lists the complete description of the room and its contents.
-            INVENTORY lists all items in your inventory.
-            """)
+        print(
+    "You can move by typing directions such as EAST/WEST/IN/OUT\n"
+    "QUIT quits the game.\n"
+    "HELP prints instructions for the game.\n"
+    "LOOK lists the complete description of the room and its contents.\n"
+    "INVENTORY lists all items in your inventory."
+)
     
 if __name__ == "__main__":
 
