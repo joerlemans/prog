@@ -65,7 +65,7 @@ class Adventure():
             "INVENTORY lists all items in your inventory."
                 )
     
-    def _inventory_(self)
+    def _inventory_(self):
     
 if __name__ == "__main__":
 
