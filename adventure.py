@@ -107,7 +107,7 @@ if __name__ == "__main__":
         elif command[0] == "BACK":
             adventure.back()
         elif command[0] == "LOOK":
-            adventure.look()
+            adventure._look_()
         elif adventure.move(command[0]) == False:
             print('Invalid command')
         if "FORCED" in adventure._current_room.connections:
