@@ -40,7 +40,13 @@ class Adventure():
         return approved
     
     def _take_(self, item: str) -> bool:
-        
+        approved = False
+        for i in self._current_room.items:
+            if i.item == item:
+                adventure.items.append(i)
+                adventure._current_room.items.remove(i)
+                approved = True
+        return approved
 
 if __name__ == "__main__":
 
