@@ -57,7 +57,7 @@ class Adventure():
             print(i)
     
     def _help_(self) -> None:
-        print(
+        print("""
             You can move by typing directions such as EAST/WEST/IN/OUT
             QUIT quits the game.
             HELP prints instructions for the game.
