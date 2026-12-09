@@ -39,7 +39,7 @@ class Adventure():
                 approved = True
         return approved
     
-    def _take_(self, item: str) -> bool:
+    def _drop_(self, item: str) -> bool:
         approved = False
         for i in self.items:
             if i.item == item:
