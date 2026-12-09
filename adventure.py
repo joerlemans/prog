@@ -58,7 +58,7 @@ class Adventure():
     
     def _help_(self) -> None:
         print(
-    "You can move by typing directions such as EAST/WEST/IN/OUT\n"
+            "You can move by typing directions such as EAST/WEST/IN/OUT\n"
     "QUIT quits the game.\n"
     "HELP prints instructions for the game.\n"
     "LOOK lists the complete description of the room and its contents.\n"
