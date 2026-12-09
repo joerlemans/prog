@@ -40,6 +40,7 @@ class Adventure():
         return approved
     
     def _take_(self, item: str) -> bool:
+        
 
 if __name__ == "__main__":
 
