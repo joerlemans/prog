@@ -87,7 +87,7 @@ if __name__ == "__main__":
             if adventure._drop_(command[1]) == False:
                 print('No such item.')
             else:
-                print(f"{command[1]} taken.")
+                print(f"{command[1]} dropped.")
         elif command[0] == "BACK":
             adventure.back()
         #elif command == "TAKE":
