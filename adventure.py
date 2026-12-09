@@ -106,6 +106,8 @@ if __name__ == "__main__":
                 print(f"{command[1]} dropped.")
         elif command[0] == "BACK":
             adventure.back()
+        elif command[0] == "LOOK":
+            
         elif adventure.move(command[0]) == False:
             print('Invalid command')
         if "FORCED" in adventure._current_room.connections:
