@@ -69,7 +69,8 @@ class Adventure():
         if self.items == []:
             print('Your inventory is empty.')
         else:
-            
+            for i in self.items:
+                print(i)
 if __name__ == "__main__":
 
     from sys import argv
