@@ -84,7 +84,7 @@ if __name__ == "__main__":
             else:
                 print(f"{command[1]} taken.")
         elif command[0] == "DROP":
-            if adventure._take_(command[1]) == False:
+            if adventure._drop_(command[1]) == False:
                 print('No such item.')
             else:
                 print(f"{command[1]} taken.")
