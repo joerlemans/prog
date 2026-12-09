@@ -122,7 +122,7 @@ if __name__ == "__main__":
         elif command[0] == "HELP":
             adventure._help_()
         elif command[0] == "INVENTORY":
-            
+            adventure._inventory_()
         elif adventure.move(command[0]) == False:
             print('Invalid command')
         if "FORCED" in adventure._current_room.connections:
