@@ -56,7 +56,8 @@ class Adventure():
         for i in self._current_room.items:
             print(i)
     
-    def _help_(self)
+    def _help_(self) -> None:
+        
 
 if __name__ == "__main__":
 
