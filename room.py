@@ -47,6 +47,6 @@ class Room():
             return self.connections[direction]
         return None
     
-    def get_cond_con(self, direction: str, item)
+    def get_cond_con(self, direction: str, item: str)
 
     
