@@ -55,7 +55,7 @@ class Room():
         else:
             if self.has_connection(direction, item):
                for i in self.keys:
-                   if i[0], i[1] ==
+                   if i[0], i[1] == 
         return None
     
     def get_cond_con(self, direction: str, item: str) -> 'Room' | None:
