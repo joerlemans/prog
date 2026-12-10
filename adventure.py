@@ -131,8 +131,8 @@ if __name__ == "__main__":
             adventure._inventory_()
         elif adventure.move(command[0]):
             print(adventure.room_description())
-        for i in adventure._current_room.items:
-            print(i)
+            for i in adventure._current_room.items:
+                print(i)
             print('Invalid command')
         print(adventure.room_description())
         for i in adventure._current_room.items:
