@@ -48,6 +48,7 @@ class Room():
         return None
     
     def get_cond_con(self, direction: str, item: str) -> 'Room' | None:
-        if self.has_cond_con(direction)
+        if self.has_cond_con(direction):
+            return sel
 
     
