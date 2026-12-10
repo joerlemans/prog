@@ -22,6 +22,7 @@ def load_room_graph(filename: str) -> 'Room':
                 if "/" in line[i + 1]:
                     conditions = line[i + 1].split("/")
                     source_room.add_cond_con(line[i], rooms[int(conditions[0])], conditions[1])
+                
                 source_room.add_connection(line[i], rooms[int(line[i + 1])])
         
         while True:
