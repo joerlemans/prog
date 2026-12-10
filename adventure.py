@@ -131,7 +131,7 @@ if __name__ == "__main__":
             if adventure.items == []:
                 print('Your inventory is empty.')
             else:
-                for i in self.items:
+                for i in adventure.items:
                     print(i)
         elif adventure.move(command[0]):
             print(adventure.room_description())
