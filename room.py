@@ -22,7 +22,7 @@ class Room():
         self.visited = False
         self.connections = dict()
         self.cond_con = dict()
-        self.keys =
+        self.keys = list()
         self.items = list()
     
     def set_visited(self) -> None:
