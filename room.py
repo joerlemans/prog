@@ -52,7 +52,7 @@ class Room():
                 return self.connections[direction]
         else:
             if self.has_connection(direction, item):
-               return self.cond_con[direction]
+                return self.cond_con[direction]
         return None
     
     
