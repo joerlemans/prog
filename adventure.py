@@ -108,7 +108,7 @@ if __name__ == "__main__":
         if command[0] in adventure.synonyms:
             command[0] = adventure.synonyms[command[0]]
         for i in adventure._current_room.keys:
-        if adventure._current_room.keys
+            
         if command[0] == "QUIT":
             break
         elif command[0] == "TAKE":
