@@ -34,7 +34,7 @@ class Room():
         self.connections.update({direction: other})
     
     def add_cond_con(self, direction: str, other: 'Room'):
-        self.cond_con.update()
+        self.cond_con.update({})
     
     def has_connection(self, direction: str) -> bool:
         return True if direction in self.connections else False
