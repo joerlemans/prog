@@ -102,7 +102,7 @@ if __name__ == "__main__":
             break
         elif command[0] == "TAKE":
             try:
-            if adventure._take_(command[1]) == False:
+                if adventure._take_(command[1]) == False:
                 print('No such item.')
             else:
                 print(f"{command[1]} taken.")
