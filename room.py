@@ -53,7 +53,7 @@ class Room():
             if self.has_connection(direction, item):
                 return self.connections[direction]
         else:
-            if sel.has_connection(dicection, item):
+            if self.has_connection(dicection, item):
                 
         return None
     
