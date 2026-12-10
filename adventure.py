@@ -107,7 +107,7 @@ if __name__ == "__main__":
                 else:
                     print(f"{command[1]} taken.")
             except IndexError:
-                
+                print('No such item.')
         elif command[0] == "DROP":
             if adventure._drop_(command[1]) == False:
                 print('No such item.')
