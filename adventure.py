@@ -23,12 +23,12 @@ class Adventure():
                 item = i[1]
                 has_key = True
         if has_key == False:
-        if self._current_room.get_connection(direction, item):
-            connected = True
-            self._current_room = self._current_room.get_connection(direction, item)
-            if "FORCED" not in self._current_room.connections or "FORCED" in adventure._current_room.cond_con:
+            if self._current_room.get_connection(direction, item):
+                connected = True
+                self._current_room = self._current_room.get_connection(direction, item)
+                if "FORCED" not in self._current_room.connections or "FORCED" in adventure._current_room.cond_con:
                 self.history._add_(self._current_room)
-            print(self.room_description())
+                print(self.room_description())
             for i in self._current_room.items:
                 print(i)
         else:
