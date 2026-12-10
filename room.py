@@ -32,7 +32,7 @@ class Room():
     def add_connection(self, direction: str, other: 'Room') -> None:
         self.connections.update({direction: other})
     
-    def add_cond_con(self, direction, other: 'Room', item: str)
+    def add_cond_con(self, direction: str, other: 'Room', item: str)
     
     def has_connection(self, direction) -> bool:
         return True if direction in self.connections else False
