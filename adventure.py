@@ -101,6 +101,7 @@ if __name__ == "__main__":
         if command[0] == "QUIT":
             break
         elif command[0] == "TAKE":
+            
             if adventure._take_(command[1]) == False:
                 print('No such item.')
             else:
