@@ -39,7 +39,7 @@ class Room():
             self.keys.append([direction, item])
     
     def has_connection(self, direction: str, item: str) -> bool:
-        
+        if item == None:
         return True if direction in self.connections else False
     
     def has_cond_con(self, direction: str) -> bool:
