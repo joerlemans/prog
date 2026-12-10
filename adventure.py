@@ -107,6 +107,7 @@ if __name__ == "__main__":
         command = input("> ").upper().split(" ")
         if command[0] in adventure.synonyms:
             command[0] = adventure.synonyms[command[0]]
+        
         if adventure._current_room.keys
         if command[0] == "QUIT":
             break
