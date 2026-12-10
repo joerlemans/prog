@@ -31,8 +31,8 @@ class Adventure():
                 print(self.room_description())
                 for i in self._current_room.items:
                     print(i)
-        else:
-            connected = False
+            else:
+                connected = False
         return connected
     
     def back(self) -> None:
