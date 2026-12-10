@@ -55,10 +55,6 @@ class Adventure():
                 approved = True
         return approved
     
-    def _look_(self) -> None:
-        print(self._current_room.l_description)
-        for i in self._current_room.items:
-            print(i)
     
     def _help_(self) -> None:
         print(
