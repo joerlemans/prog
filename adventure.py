@@ -129,7 +129,13 @@ if __name__ == "__main__":
             for i in adventure._current_room.items:
                 print(i)
         elif command[0] == "HELP":
-            adventure._help_()
+            print(
+            "You can move by typing directions such as EAST/WEST/IN/OUT\n"
+            "QUIT quits the game.\n"
+            "HELP prints instructions for the game.\n"
+            "LOOK lists the complete description of the room and its contents.\n"
+            "INVENTORY lists all items in your inventory."
+                )
         elif command[0] == "INVENTORY":
             adventure._inventory_()
         elif adventure.move(command[0]):
