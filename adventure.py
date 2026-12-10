@@ -129,7 +129,7 @@ if __name__ == "__main__":
                 )
         elif command[0] == "INVENTORY":
             if self.items == []:
-            print('Your inventory is empty.')
+                print('Your inventory is empty.')
             else:
                 for i in self.items:
                     print(i)
