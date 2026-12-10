@@ -35,7 +35,8 @@ class Room():
         if item == None:
             self.connections.update({direction: other})
         else:
-            
+            self.cond_con.update({direction: other})
+            self.keys.append([direction, item])
     
     def add_cond_con(self, direction: str, other: 'Room', item: str) -> None:
         self.cond_con.update({direction: other})
