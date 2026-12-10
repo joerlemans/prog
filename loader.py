@@ -19,7 +19,7 @@ def load_room_graph(filename: str) -> 'Room':
             source_room = rooms[int(line[0])]
             line.pop(0)
             for i in range(0, len(line) - 1, 2):
-                if line[i + 1]
+                if "/" in line[i + 1]
                 source_room.add_connection(line[i], rooms[int(line[i + 1])])
         
         while True:
