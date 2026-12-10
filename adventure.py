@@ -21,7 +21,7 @@ class Adventure():
         for i in self.items:
             for j in self._current_room.keys
                 if i == j[1] and direction == j[0]:
-                item = i[1]
+                item = i
                 has_key = True
         if has_key == False:
             item = None
