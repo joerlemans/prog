@@ -20,6 +20,7 @@ class Adventure():
         for i in self._current_room.keys:
             if if i[0] == direction and i[1] in items:
                 
+                
         if self._current_room.get_connection(direction, item):
             connected = True
             self._current_room = self._current_room.get_connection(direction, item)
