@@ -121,6 +121,9 @@ if __name__ == "__main__":
                 print(f"{command[1]} dropped.")
         elif command[0] == "BACK":
             adventure.back()
+            print(adventure.room_description())
+            for i in adventure._current_room.items:
+                print(i)
         elif command[0] == "LOOK":
             print(adventure._current_room.l_description)
             for i in adventure._current_room.items:
