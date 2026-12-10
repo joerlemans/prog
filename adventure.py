@@ -126,7 +126,7 @@ if __name__ == "__main__":
         elif command[0] == "BACK":
             adventure.back()
         elif command[0] == "LOOK":
-            print(self._current_room.l_description)
+            print(adventure._current_room.l_description)
             for i in self._current_room.items:
                 print(i)
         elif command[0] == "HELP":
