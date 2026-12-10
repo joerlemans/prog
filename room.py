@@ -48,6 +48,6 @@ class Room():
         return None
     
     def get_cond_con(self, direction: str, item: str) -> 'Room' | None:
-        if self.has_connection
+        if self.has_connection(d)
 
     
