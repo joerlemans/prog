@@ -20,6 +20,7 @@ class Adventure():
         has_key = False
         for i in self._current_room.keys:
             print(i[0], i[1])
+            print()
             if i[0] == direction and i[1] in self.items:
                 print(i)
                 item = i[1]
