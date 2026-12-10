@@ -37,7 +37,6 @@ class Adventure():
     def back(self) -> None:
         self._current_room = self.history._back_()
         
-        
     def _take_(self, item: str) -> bool:
         approved = False
         for i in self._current_room.items:
