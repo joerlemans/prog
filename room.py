@@ -21,7 +21,7 @@ class Room():
         self.l_description = l_description
         self.visited = False
         self.connections = dict()
-        self.cond_con = [dict(), str]
+        self.cond_con = list()
         self.items = list()
     
     def set_visited(self) -> None:
