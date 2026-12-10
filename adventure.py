@@ -19,7 +19,7 @@ class Adventure():
     def move(self, direction: str) -> bool:
         has_key = False
         for i in self.items:
-            for j in self._current_room.keys
+            for j in self._current_room.keys:
                 if i == j[1] and direction == j[0]:
                 item = i
                 has_key = True
