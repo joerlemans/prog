@@ -21,7 +21,6 @@ class Adventure():
         for i in self.items:
             
             if i == direction and i[1] in self.items:
-                print(i)
                 item = i[1]
                 has_key = True
         if has_key == False:
