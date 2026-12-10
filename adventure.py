@@ -133,6 +133,7 @@ if __name__ == "__main__":
             print(adventure.room_description())
             for i in adventure._current_room.items:
                 print(i)
+        else:
             print('Invalid command')
         if "FORCED" in adventure._current_room.connections or "FORCED" in adventure._current_room.cond_con:
             adventure.move("FORCED")
