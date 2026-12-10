@@ -32,7 +32,7 @@ class Room():
         return self.s_description if self.visited == True else self.l_description
     
     def add_connection(self, direction: str, other: 'Room', item: str) -> None:
-        if item
+        if item 
         self.connections.update({direction: other})
     
     def add_cond_con(self, direction: str, other: 'Room', item: str) -> None:
