@@ -24,8 +24,6 @@ def load_room_graph(filename: str) -> 'Room':
                     source_room.add_connection(line[i], rooms[int(conditions[0])], conditions[1])
                 else:
                     source_room.add_connection(line[i], rooms[int(line[i + 1])], None)
-        print(rooms[1].keys)
-        print(rooms[1].cond_con)
         while True:
             line = f.readline().split("\t")
             if line == ['']:
