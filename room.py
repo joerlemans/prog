@@ -53,7 +53,7 @@ class Room():
         else:
             if self.has_connection(direction, item):
                for i in self.keys:
-                   if i[0], i[1] == direction, item:
+                   if i[0] == direction, item:
                        return self.cond_con[direction]
         return None
     
