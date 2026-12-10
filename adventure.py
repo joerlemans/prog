@@ -18,7 +18,8 @@ class Adventure():
     # Move to a different room by changing "current" room, if possible
     def move(self, direction: str) -> bool:
         for i in self._current_room.keys:
-            if i[1]
+            if i[1] in items:
+                
         if self._current_room.get_connection(direction, item):
             connected = True
             self._current_room = self._current_room.get_connection(direction, item)
