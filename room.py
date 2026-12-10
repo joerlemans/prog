@@ -37,7 +37,7 @@ class Room():
     def has_connection(self, direction: str) -> bool:
         return True if direction in self.connections else False
     
-    def get_connection(self, direction) -> 'Room' | None:
+    def get_connection(self, direction: str) -> 'Room' | None:
         if self.has_connection(direction) == True:
             return self.connections[direction]
         return None
