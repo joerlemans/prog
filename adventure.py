@@ -100,7 +100,7 @@ if __name__ == "__main__":
             command[0] = adventure.synonyms[command[0]]
         if command[0] == "QUIT":
             break
-        elif command[0] == "TAKE":
+        elif command[0] == "TAKE" :
             if adventure._take_(command[1]) == False:
                 print('No such item.')
             else:
