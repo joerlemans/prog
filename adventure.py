@@ -22,7 +22,8 @@ class Adventure():
             if i[0] == direction and i[1] in self.items:
                 item = i[1]
                 has_key = True
-        if has
+        if has_key == False:
+            item = None
         if self._current_room.get_connection(direction, item):
             connected = True
             self._current_room = self._current_room.get_connection(direction, item)
