@@ -10,3 +10,5 @@ def group_by_first(inpt: tuple) -> dict(str, list(object)):
             for j in i[1]:
                 new.append(j)
             result.update({i[0], new})
+        else:
+            result.update({i[0]})
