@@ -5,4 +5,4 @@ def group_by_first(inpt: tuple) -> dict(str, list(object)):
     """
     result = dict()
     for i in inpt:
-        
+        result
