@@ -22,4 +22,4 @@ def group_by_first(inpt: tuple) -> dict(str, list(object)):
     
 group_by_first([('x', [3, 5]), ('y', [10]), ('x', [1])])
 
-def keys_containing(dicti, values)
+def keys_containing(dicti: dict(), values)
