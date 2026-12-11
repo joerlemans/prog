@@ -9,6 +9,6 @@ def group_by_first(inpt: tuple) -> dict(str, list(object)):
             new = dict[i[0]]
             for j in i[1]:
                 new.append(j)
-            result.update({i[0], new})
+            result.update({i[0]: new})
         else:
             result.update({i[0]: i[1]})
