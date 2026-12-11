@@ -6,7 +6,7 @@ def group_by_first(inpt: tuple) -> dict(str, list(object)):
     {'z': []}
     >>> group_by_first([('a', [1, 2, 3]), ('b', [3, 6])])
     {'a': [1, 2, 3], 'b': [3, 6]}
-    >>> group_by_first([()])
+    >>> group_by_first([()
     {}
     """
     result = dict()
