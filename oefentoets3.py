@@ -1,4 +1,6 @@
-def group_by_first(inpt: tuple) -> dict(str, list(object)):
+# Schrijf hier je code voor deel 2.
+# Maak deze alleen als je de tussentoets gehaald hebt, of echt klaar met deel 1.
+def group_by_first(inpt: tuple) -> dict(str, list[object]):
     """
     >>> group_by_first([('x', [3, 5]), ('y', [10]), ('x', [1])])
     {'x': [3, 5, 1], 'y': [10]}
@@ -20,9 +22,176 @@ def group_by_first(inpt: tuple) -> dict(str, list(object)):
             result.update({i[0]: i[1]})
     return result
     
-group_by_first([('x', [3, 5]), ('y', [10]), ('x', [1])])
 
-def keys_containing(dicti: dict(str, set), values: list(int)) -> list(str):
+def keys_containing(dicti: dict(str, set), values: list[int]) -> list[str]:
     """
-    >>> keys_containing({'a', {1, 2, 3}})
+    >>> keys_containing({'a': {1, 2, 3}, 'b': {2}, 'c': {2, 3}}, [2, 3])
+    ['a', 'c']
+    >>> keys_containing({'a': {1}}, [])
+    ['a']
+    >>> keys_containing({'a': {}}, [])
+    ['a']
+    >>> keys_containing({'a': {2, 5}, 'b': {4, 8}}, [1, 7])
+    []
     """
+    result = []
+    for i in dicti:
+        match = True
+        for j in values:
+            if j not in dicti[i]:
+                match = False
+        if match:
+            result.append(i)
+    return result
+
+class Gradebook():
+    
+    def __init__(self) -> None:
+        self.grades = dict()
+    
+    def add_grade(self, student: str, grade: float) -> None:
+        """
+        >>> grade = Gradebook()
+        >>> grade.add_grade('Henk', 9.5)
+        >>> grade.add_grade('Henk', 7.3)
+        >>> grade.add_grade('Piet', 3.2)
+        """
+        if student in self.grades:
+            self.grades[student].append(grade)
+        else:
+            self.grades.update({student: [grade]})
+    
+    def average(self, student: str) -> float:
+        """
+        >>> grade = Gradebook()
+        >>> grade.add_grade('Henk', 10.0)
+        >>> grade.add_grade('Henk', 8.0)
+        >>> grade.add_grade('Piet', 7.0)
+        >>> grade.average('Henk')
+        9.0
+        """
+        if self.grades[student]:
+            som = 0
+            for i in self.grades[student]:
+                som += i
+            return som / len(self.grades[student])
+    
+    def overall_average(self) -> float:
+        """
+        >>> grade = Gradebook()
+        >>> grade.add_grade('Henk', 10.0)
+        >>> grade.add_grade('Henk', 8.0)
+        >>> grade.add_grade('Piet', 0.0)
+        >>> grade.overall_average()
+        6.0
+        """
+        som = 0
+        amount = 0
+        for i in self.grades:
+            for j in self.grades[i]:
+                som += j
+            amount += len(self.grades[i])
+        return som / amount
+
+class Pet():
+    
+    def __init__(self, name: str, species: str) -> None:
+        self.name = name
+        self.species = species
+    
+    def __str__(self) -> str:
+        """
+        >>> hond = Pet('Bello', 'hond')
+        >>> print(hond)
+        Bello (hond)
+        """
+        return f"{self.name} ({self.species})"
+    
+class Shelter():
+    
+    def __init__(self) -> None:
+        self.pets = list()
+        
+    def add(self, other: 'Pet') -> None:
+        """
+        >>> hond = Pet('Bello', 'hond')
+        >>> shelter = Shelter()
+        >>> shelter.add(hond)
+        """
+        self.pets.append(other)
+    
+    def adopt(self, name: str) -> None:
+        """
+        >>> hond = Pet('Bello', 'hond')
+        >>> shelter = Shelter()
+        >>> shelter.add(hond)
+        >>> shelter.adopt('Bello')
+        >>> shelter.adopt('Bruno')
+        """
+        for i in self.pets:
+            if i.name == name:
+                self.pets.remove(i)
+    
+    def count_species(self, species: str) -> int:
+        """
+        >>> hond = Pet('Bello', 'hond')
+        >>> hond2 = Pet('Bruno', 'hond')
+        >>> shelter = Shelter()
+        >>> shelter.add(hond)
+        >>> shelter.add(hond2)
+        >>> shelter.count_species('hond')
+        2
+        """
+        count = 0
+        for i in self.pets:
+            if i.species == species:
+                count += 1
+        return count
+
+class Team():
+    
+    def __init__(self, name: str, results: list[tuple]) -> None:
+        self.name = name
+        self.results = results
+    
+    def points(self) -> int:
+        """
+        >>> ams = Team('ams', [(1, 2), (3, 1), (0, 0)])
+        >>> ams.points()
+        4
+        """
+        points = 0
+        for i in self.results:
+            if i[0] > i[1]:
+                points += 3
+            elif i[0] == i[1]:
+                points += 1
+        return points
+    
+    def goal_difference(self) -> int:
+        """
+        >>> ams = Team('ams', [(1, 2), (3, 1), (0, 0)])
+        >>> ams.goal_difference()
+        1
+        """
+        goals = 0
+        for i in self.results:
+            goals += i[0] - i[1]
+        return goals
+    
+    def better_than(self, other: 'Team') -> bool:
+        """
+        >>> ams = Team('ams', [(1, 2), (3, 1), (0, 0)])
+        >>> roffa = Team('roffa', [(1, 2), (3, 1), (0, 0)])
+        >>> ams.better_than(roffa)
+        False
+        """
+        if self.points() > other.points():
+            return True
+        elif self.points() == other.points():
+            if self.goal_difference() > other.goal_difference():
+                return True
+            else:
+                return False
+        else:
+            return False
