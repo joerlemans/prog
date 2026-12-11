@@ -12,6 +12,6 @@ def group_by_first(inpt: tuple) -> dict(str, list(object)):
             result.update({i[0]: new})
         else:
             result.update({i[0]: i[1]})
-    
+    return reslut
             
 group_by_first([('x', [3, 5]), ('y', [10]), ('x', [1])])
