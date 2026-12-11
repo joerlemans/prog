@@ -4,6 +4,7 @@ def group_by_first(inpt: tuple) -> dict(str, list(object)):
     {'x': [3, 5, 1], 'y': [10]}
     >>> group_by_first([('z', []), ('z', [])])
     {'z': []}
+    >>> group_by_first()
     """
     result = dict()
     for i in inpt:
