@@ -1,4 +1,4 @@
 def group_by_first(inpt: tuple) -> dict(str, list):
     """
-    >>> group_by_first([('x', [3, 5]), ('y', [10]), ())
+    >>> group_by_first([('x', [3, 5]), ('y', [10]), ('x', [1]))
     """
