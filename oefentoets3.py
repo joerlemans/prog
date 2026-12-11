@@ -1,1 +1,1 @@
-def group_by_first(input: tuple)
+def group_by_first(inpt: tuple)
