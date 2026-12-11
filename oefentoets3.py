@@ -1,1 +1,2 @@
-def group_by_first(inpt: tuple) -> dict():
+def group_by_first(inpt: tuple) -> dict(str, list):
+    
