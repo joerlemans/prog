@@ -24,5 +24,5 @@ group_by_first([('x', [3, 5]), ('y', [10]), ('x', [1])])
 
 def keys_containing(dicti: dict(str, set), values: list(int)) -> list(str):
     """
-    >>> keys_containing()
+    >>> keys_containing({})
     """
