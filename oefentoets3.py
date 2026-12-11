@@ -9,3 +9,4 @@ def group_by_first(inpt: tuple) -> dict(str, list(object)):
             new = dict[i]
             for j in i[1]:
                 new.append(j)
+            
