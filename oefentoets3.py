@@ -1,4 +1,4 @@
 def group_by_first(inpt: tuple) -> dict(str, list):
     """
-    
+    group_by_first
     """
