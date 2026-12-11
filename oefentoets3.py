@@ -2,7 +2,7 @@ def group_by_first(inpt: tuple) -> dict(str, list(object)):
     """
     >>> group_by_first([('x', [3, 5]), ('y', [10]), ('x', [1])])
     {'x': [3, 5, 1], 'y': [10]}
-    >>> group_by_first([])
+    >>> group_by_first(['z'])
     """
     result = dict()
     for i in inpt:
