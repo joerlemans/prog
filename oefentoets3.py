@@ -5,7 +5,7 @@ def group_by_first(inpt: tuple) -> dict(str, list(object)):
     """
     result = dict()
     for i in inpt:
-        if i[0] in dict():
+        if i[0] in result:
             new = dict[i]
             for j in i[1]:
                 new.append(j)
