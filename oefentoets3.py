@@ -21,3 +21,4 @@ def group_by_first(inpt: tuple) -> dict(str, list(object)):
     return result
     
 group_by_first([('x', [3, 5]), ('y', [10]), ('x', [1])])
+
