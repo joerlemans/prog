@@ -206,7 +206,7 @@ class Shelter():
                 count += 1
         return count
 
-class Team():
+class Team:
     
     def __init__(self, name: str, results: list[tuple]) -> None:
         self.name = name
