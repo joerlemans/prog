@@ -62,7 +62,7 @@ def keys_containing(dicti: dict[str, set[object]], values: list[int]) -> list[st
             result.append(i)
     return result
 
-class Gradebook():
+class Gradebook:
     
     def __init__(self) -> None:
         """
