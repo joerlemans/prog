@@ -42,15 +42,15 @@ def keys_containing(dicti: dict[str, set[object]], values: list[int]) -> list[st
     >>> keys_containing({'a': {2, 5}, 'b': {4, 8}}, [1, 7])
     []
     >>> keys_containing({'a': {1, 2,3}, 'b': {2}, 'c': {2, 3}},[2, 3])
-['a', 'c']
->>> keys_containing({}, [2])
-[]
->>> keys_containing({'a': set(), 'b': {'x'}}, [])
-['a', 'b']
->>> keys_containing({'a': {'x'}, 'b': {'x', 'y'}}, ['y', 'x'])
-['b']
->>> keys_containing({'a': {1}, 'b': {2}}, [3])
-[]
+    ['a', 'c']
+    >>> keys_containing({}, [2])
+    []
+    >>> keys_containing({'a': set(), 'b': {'x'}}, [])
+    ['a', 'b']
+    >>> keys_containing({'a': {'x'}, 'b': {'x', 'y'}}, ['y', 'x'])
+    ['b']
+    >>> keys_containing({'a': {1}, 'b': {2}}, [3])
+    []
     """
     result = []
     for i in dicti:
