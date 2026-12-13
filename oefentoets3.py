@@ -209,6 +209,13 @@ class Shelter:
 class Team:
     
     def __init__(self, name: str, results: list[tuple]) -> None:
+        """
+>>> t = Team('Ajax', [(2, 1), (0, 0)])
+>>> t.name
+'Ajax'
+>>> t.results
+[(2, 1), (0, 0)]
+"""
         self.name = name
         self.results = results
     
