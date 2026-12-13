@@ -136,6 +136,13 @@ class Gradebook():
 class Pet():
     
     def __init__(self, name: str, species: str) -> None:
+        """
+>>> p = Pet('Bello', 'hond')
+>>> p.name
+'Bello'
+>>> p.species
+'hond'
+"""
         self.name = name
         self.species = species
     
