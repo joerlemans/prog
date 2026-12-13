@@ -157,7 +157,7 @@ class Pet():
 class Shelter():
     
     def __init__(self) -> None:
-        self.pets: list[] = list()
+        self.pets: list[Pet] = list()
         
     def add(self, other: 'Pet') -> None:
         """
