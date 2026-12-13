@@ -1,6 +1,6 @@
 # Schrijf hier je code voor deel 2.
 # Maak deze alleen als je de tussentoets gehaald hebt, of echt klaar met deel 1.
-def group_by_first(inpt: list[tuple[int, int]]) -> dict[str, list[object]]:
+def group_by_first(inpt: list[tuple[str, int]]) -> dict[str, list[object]]:
     """
     >>> group_by_first([('x', [3, 5]), ('y', [10]), ('x', [1])])
     {'x': [3, 5, 1], 'y': [10]}
