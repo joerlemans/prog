@@ -66,7 +66,7 @@ class Gradebook():
     
     def __init__(self) -> None:
         """
->>> g = Gradebook()
+        >>> g = Gradebook()
 >>> g.grades
 {}
 """
