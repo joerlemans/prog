@@ -119,11 +119,11 @@ class Gradebook():
         >>> grade.overall_average()
         6.0
         >>> g = Gradebook()
->>> g.add_grade('Alice', 7.0)
->>> g.add_grade('Bob', 5.0)
->>> g.add_grade('Bob', 9.0)
->>> g.overall_average()
-7.0
+        >>> g.add_grade('Alice', 7.0)
+        >>> g.add_grade('Bob', 5.0)
+        >>> g.add_grade('Bob', 9.0)
+        >>> g.overall_average()
+        7.0
         """
         som = 0
         amount = 0
