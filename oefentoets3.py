@@ -52,7 +52,7 @@ def keys_containing(dicti: dict[str, set[object]], values: list[int]) -> list[st
     >>> keys_containing({'a': {1}, 'b': {2}}, [3])
     []
     """
-    result: list[] = []
+    result: list[object] = []
     for i in dicti:
         match = True
         for j in values:
