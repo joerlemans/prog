@@ -23,7 +23,7 @@ def group_by_first(inpt: list[tuple[str, list[object]]]) -> dict[str, list[objec
     return result
     
 
-def keys_containing(dicti: dict(str, set), values: list[int]) -> list[str]:
+def keys_containing(dicti: dict[str, set), values: list[int]) -> list[str]:
     """
     >>> keys_containing({'a': {1, 2, 3}, 'b': {2}, 'c': {2, 3}}, [2, 3])
     ['a', 'c']
