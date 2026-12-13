@@ -133,7 +133,7 @@ class Gradebook():
             amount += len(self.grades[i])
         return som / amount
 
-class Pet():
+class Pet:
     
     def __init__(self, name: str, species: str) -> None:
         """
