@@ -251,18 +251,18 @@ class Team:
         >>> ams.better_than(roffa)
         False
         >>> ajax = Team('Ajax', [(2, 1), (0, 0)])
->>> psv = Team('PSV', [(1, 0), (1, 1)])
->>> az = Team('AZ', [(1, 1), (1, 1)])
->>> ajax.better_than(az)
-True
->>> az.better_than(ajax)
-False
->>> ajax.better_than(psv)
-False
->>> psv.better_than(ajax)
-False
->>> Team('FC Utrecht', [(5, 0), (1, 1)]).better_than(ajax)
-True
+        >>> psv = Team('PSV', [(1, 0), (1, 1)])
+        >>> az = Team('AZ', [(1, 1), (1, 1)])
+        >>> ajax.better_than(az)
+        True
+        >>> az.better_than(ajax)
+        False
+        >>> ajax.better_than(psv)
+        False
+        >>> psv.better_than(ajax)
+        False
+        >>> Team('FC Utrecht', [(5, 0), (1, 1)]).better_than(ajax)
+        True
         """
         if self.points() > other.points():
             return True
