@@ -99,8 +99,8 @@ class Gradebook():
         >>> grade.average('Henk')
         9.0
         >>> g = Gradebook()
->>> g.add_grade('Bob', 6.0)
->>> g.add_grade('Bob', 7.0)
+        >>> g.add_grade('Bob', 6.0)
+        >>> g.add_grade('Bob', 7.0)
 >>> g.average('Bob')
 6.5
         """
