@@ -154,7 +154,7 @@ class Pet():
         """
         return f"{self.name} ({self.species})"
     
-class Shelter():
+class Shelter:
     
     def __init__(self) -> None:
         self.pets: list[Pet] = list()
