@@ -19,7 +19,7 @@ def group_by_first(inpt: list[tuple[str, list[object]]]) -> dict[str, list[objec
     >>> group_by_first([('a', ['p']), ('b', [True]), ('a', [2.5, 'q'])])
     {'a': ['p', 2.5, 'q'], 'b': [True]}
     """
-    result = {}
+    result: dict[] = {}
     for i in inpt:
         if i[0] in result:
             new = result[i[0]]
