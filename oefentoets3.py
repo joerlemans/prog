@@ -79,11 +79,11 @@ class Gradebook():
         >>> grade.add_grade('Henk', 7.3)
         >>> grade.add_grade('Piet', 3.2)
         >>> g = Gradebook()
->>> g.add_grade('Alice', 7.5)
->>> g.add_grade('Alice', 8.0)
->>> g.add_grade('Bob', 6.0)
->>> g.grades
-{'Alice': [7.5, 8.0], 'Bob': [6.0]}
+        >>> g.add_grade('Alice', 7.5)
+        >>> g.add_grade('Alice', 8.0)
+        >>> g.add_grade('Bob', 6.0)
+        >>> g.grades
+        {'Alice': [7.5, 8.0], 'Bob': [6.0]}
         """
         if student in self.grades:
             self.grades[student].append(grade)
