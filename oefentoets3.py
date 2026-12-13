@@ -65,6 +65,11 @@ def keys_containing(dicti: dict[str, set[object]], values: list[int]) -> list[st
 class Gradebook():
     
     def __init__(self) -> None:
+        """
+>>> g = Gradebook()
+>>> g.grades
+{}
+"""
         self.grades: dict[str, list[float]] = {}
     
     def add_grade(self, student: str, grade: float) -> None:
