@@ -184,7 +184,7 @@ class Shelter():
 Minoes (kat)
 >>> s.adopt('Rex')
 >>> len(s.pets)
-1
+        1
         """
         for i in self.pets:
             if i.name == name:
