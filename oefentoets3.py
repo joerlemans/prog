@@ -101,8 +101,8 @@ class Gradebook():
         >>> g = Gradebook()
         >>> g.add_grade('Bob', 6.0)
         >>> g.add_grade('Bob', 7.0)
->>> g.average('Bob')
-6.5
+        >>> g.average('Bob')
+        6.5
         """
         if self.grades[student]:
             som = 0
