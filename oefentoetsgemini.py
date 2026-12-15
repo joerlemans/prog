@@ -7,4 +7,5 @@ def merge_counts(inp: list[tuple[str, dict[str, int]]]):
     counts: dict[str, int] = {}
     for tup in inp:
         if tup[0] in result:
-            for j in result[tup[1]
+            for j in result[tup[0]]:
+                tup[1]
