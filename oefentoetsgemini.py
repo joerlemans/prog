@@ -1,1 +1,3 @@
-def merge_counts()
+def merge_counts():
+    """
+    """
