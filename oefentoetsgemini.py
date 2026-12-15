@@ -9,3 +9,4 @@ def merge_counts(inp: list[tuple[str, dict[str, int]]]):
         if tup[0] in result:
             for j in result[tup[0]]:
                 for k in tup[1]:
+                    
