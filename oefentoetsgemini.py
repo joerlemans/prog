@@ -5,4 +5,4 @@ def merge_counts(inp: list[tuple[str, dict[str, int]]]):
     """
     result: dict[str, dict[str, int]] = {}
     for tup in inp:
-        
+        tup[1]
