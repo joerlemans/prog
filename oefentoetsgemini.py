@@ -6,4 +6,4 @@ def merge_counts(inp: list[tuple[str, dict[str, int]]]):
     result: dict[str, dict[str, int]] = {}
     counts: dict[str, int] = {}
     for tup in inp:
-        tup[1]
+        if tup[0] intup[1]
