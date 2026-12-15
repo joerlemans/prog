@@ -4,4 +4,4 @@ def merge_counts(inp: list[tuple[str, dict[str, int]]]):
     {'nl': {'a': 2, 'b': 5, 'c': 1}, 'en': {'a': 3}}
     """
     result: dict[str, dict[str, int]] = {}
-    for 
+    for tup in
