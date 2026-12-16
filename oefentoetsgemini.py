@@ -4,4 +4,5 @@ def group_by_first(inp: list[tuple[str, list[object]]]) -> dict[str, list[object
     {'x': [3, 5, 1], 'y': [10]}
     """
     result: dict[str, list[object]] = {}
-    
+    for i in inp:
+        
