@@ -11,7 +11,6 @@ def group_by_first(inp: list[tuple[str, list[object]]]) -> dict[str, list[object
     """
     result: dict[str, list[object]] = {}
     for i in inp:
-        
         if i[0] in result:
             for j in i[1]:
                 result[i[0]].append(j)
