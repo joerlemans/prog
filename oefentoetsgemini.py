@@ -136,3 +136,5 @@ class Shelter:
             if i.name == name:
                 self.pets.remove(i)
                 break
+    
+    
