@@ -122,3 +122,5 @@ class Shelter:
         1
         """
         self.pets.append(other)
+    
+    def
