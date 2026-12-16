@@ -101,6 +101,6 @@ class Pet:
         """
         >>> Bello = Pet('Bello', 'hond')
         >>> print(Bello)
-        
+        Bello (hond)
         """
         return f"{self.name} ({self.species})"
