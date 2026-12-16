@@ -3,4 +3,5 @@ def group_by_first(inp: list[tuple[str, list[object]]]) -> dict[str, list[object
     >>> group_by_first([('x', [3, 5]), ('y', [10]), ('x', [1])])
     {'x': [3, 5, 1], 'y': [10]}
     """
-    result: dict[str, list[object]] = 
+    result: dict[str, list[object]] = {}
+    
