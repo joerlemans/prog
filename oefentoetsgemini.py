@@ -62,4 +62,4 @@ class Gradebook:
         else:
             self.grades.update({student: [grade]})
     
-    def average(student)
+    def average(self, student)
