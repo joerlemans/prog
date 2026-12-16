@@ -27,7 +27,7 @@ def keys_containing(sets: dict[str, set[object]], values: list[object]) -> list[
     >>> keys_containing({'a': {'q', 2, 3}, 'b': {True}}, [True])
     ['b']
     >>> keys_containing({'a': {'q', 2, 3}, 'b': {True}}, [True])
-    ['b']
+    ['a']
     """
     result: list[str] = []
     for i in sets:
