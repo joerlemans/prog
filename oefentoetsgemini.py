@@ -55,4 +55,4 @@ class Gradebook:
         if student in self.grades:
             self.grades[student].append(grade)
         else:
-            self
+            self.grades.updat({})
