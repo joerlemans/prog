@@ -127,4 +127,5 @@ class Shelter:
         """
         """
         for i in self.pets:
-            if i.name
+            if i.name == name:
+                
