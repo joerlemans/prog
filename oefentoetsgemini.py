@@ -1,1 +1,1 @@
-def group_by_first(inp: list[tuple[]])
+def group_by_first(inp: list[tuple[str, list[]]])
