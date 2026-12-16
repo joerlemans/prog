@@ -90,4 +90,4 @@ class Gradebook:
 
 class Pet:
     
-    def __init__(self) -> None
+    def __init__(self, name: str, species: str) -> None
