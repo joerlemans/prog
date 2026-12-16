@@ -71,5 +71,5 @@ class Gradebook:
         3.8
         """
         return sum(self.grades[student]) / len(self.grades[student])
-        
     
+    def
