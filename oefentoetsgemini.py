@@ -97,4 +97,5 @@ class Pet:
         self.name = name
         self.species = species
     
-    
+    def __str__(self):
+        
