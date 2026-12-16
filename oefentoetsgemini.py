@@ -123,4 +123,7 @@ class Shelter:
         """
         self.pets.append(other)
     
-    def adopt(self, name: str)
+    def adopt(self, name: str) -> None:
+        """
+        """
+        
