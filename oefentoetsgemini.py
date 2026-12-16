@@ -52,4 +52,5 @@ class Gradebook:
     def add_grade(self, student: str, grade: float) -> None:
         """
         """
-        if student
+        if student in self.grades:
+            
