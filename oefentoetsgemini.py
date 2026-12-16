@@ -114,4 +114,4 @@ class Shelter:
         self.pets: list[Pet] = []
     
     def add(self, other: 'Pet') -> None:
-        
+        self.pets
