@@ -28,8 +28,7 @@ def keys_containing(sets: dict[str, set[object]], values: list[object]) -> list[
     for i in sets:
         for k in values:
             contains = False
-            for j in sets[i]:
-                if j == k:
-                    contains = True
+            if k in sets[i]:
+                contains = True
         
         
