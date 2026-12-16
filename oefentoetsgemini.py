@@ -10,3 +10,4 @@ def group_by_first(inp: list[tuple[str, list[object]]]) -> dict[str, list[object
                 result[i[0]].append(j)
         else:
             result.update({i[0]: i[1]})
+    return result
