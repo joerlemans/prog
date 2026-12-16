@@ -61,3 +61,5 @@ class Gradebook:
             self.grades[student].append(grade)
         else:
             self.grades.update({student: [grade]})
+    
+    def 
