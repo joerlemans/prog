@@ -44,7 +44,7 @@ class Gradebook:
     def __init__(self):
         """
         >>> g = Gradebook()
-        >>> print(g)
+        >>> print(g.grades)
         {}
         """
         self.grades: dict[str, list[float]] = {}
