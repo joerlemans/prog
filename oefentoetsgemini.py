@@ -88,3 +88,5 @@ class Gradebook:
             grades += len(self.grades[i])
         return score / grades
 
+class Pet:
+    
