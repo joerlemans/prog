@@ -52,6 +52,7 @@ class Gradebook:
     def add_grade(self, student: str, grade: float) -> None:
         """
         >>> add_grade('Jaap', 4.3)
+        
         """
         if student in self.grades:
             self.grades[student].append(grade)
