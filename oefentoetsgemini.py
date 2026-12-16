@@ -81,4 +81,4 @@ class Gradebook:
         >>> print(g.overall_average())
         5.0
         """
-        for i
+        for i in self.grades
