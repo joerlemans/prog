@@ -65,4 +65,4 @@ class Gradebook:
     def average(self, student: str) -> float:
         """
         """
-        return sum(self.grades[student]) / len()
+        return sum(self.grades[student]) / len(self.grades[student])
