@@ -94,7 +94,7 @@ class Pet:
         """
         >>> Bello = Pet('Bello', 'hond')
         >>> print(Bello.name)
-        B
+        
         """
         self.name = name
         self.species = species
