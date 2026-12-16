@@ -137,4 +137,4 @@ class Shelter:
                 self.pets.remove(i)
                 break
     
-    
+    def count_species
