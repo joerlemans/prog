@@ -98,4 +98,4 @@ class Pet:
         self.species = species
     
     def __str__(self):
-        
+        return f"{}"
