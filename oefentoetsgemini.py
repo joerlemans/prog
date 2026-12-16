@@ -59,4 +59,4 @@ class Gradebook:
         if student in self.grades:
             self.grades[student].append(grade)
         else:
-            self.grades.update({student: list[grade})
+            self.grades.update({student: list[rade})
