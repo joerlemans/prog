@@ -129,3 +129,4 @@ class Shelter:
         for i in self.pets:
             if i.name == name:
                 self.pets.remove(i)
+                break
