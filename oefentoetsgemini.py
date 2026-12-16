@@ -92,7 +92,7 @@ class Pet:
     
     def __init__(self, name: str, species: str) -> None:
         """
-        >>> Bello = pet()
+        >>> Bello = Pet()
         """
         self.name = name
         self.species = species
