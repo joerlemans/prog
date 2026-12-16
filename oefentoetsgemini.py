@@ -49,5 +49,4 @@ class Gradebook:
         """
         self.grades: dict[str, list[float]] = {}
     
-        
-        
+    
