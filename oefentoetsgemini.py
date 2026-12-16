@@ -62,4 +62,7 @@ class Gradebook:
         else:
             self.grades.update({student: [grade]})
     
-    def average(self, student: str)
+    def average(self, student: str) -> float:
+        """
+        """
+        
