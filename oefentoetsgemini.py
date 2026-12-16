@@ -22,7 +22,7 @@ def keys_containing(sets: dict[str, set[object]], values: list[object]) -> list[
     """
     >>> keys_containing({'a': {1, 2, 3}, 'b': {2}, 'c': {2, 3}}, [2, 3])
     ['a', 'c']
-    >>> keys_containing({})
+    >>> keys_containing({'a':})
     """
     result: list[str] = []
     
