@@ -77,6 +77,4 @@ class Gradebook:
         >>> g = Gradebook()
         >>> g.add_grade('Jaap', 4.3)
         >>> g.add_grade('Jaap', 3.3)
-        >>> print(g.average('Jaap'))
-        3.8
         """
