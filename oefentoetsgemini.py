@@ -24,4 +24,4 @@ def keys_containing(sets: dict[str, set[object]], values: list[object]) -> list[
     ['a', 'c']
     """
     result: list[str] = []
-    for i i
+    for i in
