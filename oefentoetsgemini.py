@@ -18,3 +18,5 @@ def group_by_first(inp: list[tuple[str, list[object]]]) -> dict[str, list[object
         else:
             result.update({i[0]: i[1]})
     return result
+
+def 
