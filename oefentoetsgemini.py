@@ -85,3 +85,4 @@ class Gradebook:
         grades = 0
         for i in self.grades:
             score += sum(self.grades[i])
+            grades += len(self.gr)
