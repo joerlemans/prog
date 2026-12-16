@@ -116,5 +116,6 @@ class Shelter:
     def add(self, other: 'Pet') -> None:
         """
         >>> s = Shelter()
+        >>> 
         """
         self.pets.append(other)
