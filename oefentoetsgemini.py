@@ -127,4 +127,4 @@ class Shelter:
         """
         """
         for i in self.pets:
-            
+            if i.
