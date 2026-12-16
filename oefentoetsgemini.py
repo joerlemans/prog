@@ -128,7 +128,7 @@ class Shelter:
         >>> s = Shelter()
         >>> p = Pet('Bello', 'hond')
         >>> s.add(p)
-        >>> s.adopt()
+        >>> s.adopt('Bello')
         """
         for i in self.pets:
             if i.name == name:
