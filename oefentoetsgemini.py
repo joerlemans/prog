@@ -112,3 +112,5 @@ class Shelter:
         >>> s = Shelter()
         """
         self.pets: list[Pet] = []
+    
+    
