@@ -109,6 +109,6 @@ class Shelter:
     
     def __init__(self) -> None:
         """
-        
+        >>> s = Shelter()
         """
         self.pets: list[Pet] = []
