@@ -97,7 +97,7 @@ class Pet:
         self.name = name
         self.species = species
     
-    def __str__(self):
+    def __str__(self) -> str:
         """
         >>> Bello = Pet('Bello', 'hond')
         >>> print(Bello)
@@ -107,4 +107,4 @@ class Pet:
 
 class Shelter:
     
-    def __init__(self)
+    def __init__(self) -> None
