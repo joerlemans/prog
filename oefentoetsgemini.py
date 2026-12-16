@@ -75,6 +75,6 @@ class Gradebook:
     def overall_average(self) -> float:
         """
         >>> g = Gradebook()
-        >>> g.add_grade('Jaap', 4.3)
+        >>> g.add_grade('Jaap', 4.0)
         >>> g.add_grade('Jaap', 6.0)
         """
