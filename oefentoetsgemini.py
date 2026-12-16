@@ -20,5 +20,5 @@ def group_by_first(inp: list[tuple[str, list[object]]]) -> dict[str, list[object
 
 def keys_containing(inp: dict[str, set[object]]) -> list[str]:
     """
-    keys_containing({'a': {1, 2, 3}, 'b': {2}, 'c': })
+    keys_containing({'a': {1, 2, 3}, 'b': {2}, 'c': {2, 3}})
     """
