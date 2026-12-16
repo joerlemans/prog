@@ -29,6 +29,7 @@ def keys_containing(sets: dict[str, set[object]], values: list[object]) -> list[
         contains = True
         for k in values:
             if k not in sets[i]:
-                contains = True
+                contains = False
+                break
         
         
