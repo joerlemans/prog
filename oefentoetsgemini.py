@@ -31,7 +31,8 @@ def keys_containing(sets: dict[str, set[object]], values: list[object]) -> list[
             if k not in sets[i]:
                 contains = False
                 break
-        if 
+        if contains:
+            result.append
     
         
         
