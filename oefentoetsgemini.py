@@ -128,4 +128,4 @@ class Shelter:
         """
         for i in self.pets:
             if i.name == name:
-                self.pets
+                self.pets.remove(i)
