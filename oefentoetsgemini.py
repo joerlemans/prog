@@ -20,7 +20,7 @@ def group_by_first(inp: list[tuple[str, list[object]]]) -> dict[str, list[object
 
 def keys_containing(sets: dict[str, set[object]], values: list[object]) -> list[str]:
     """
-    keys_containing({'a': {1, 2, 3}, 'b': {2}, 'c': {2, 3}}, [2, 3])
+    >>> keys_containing({'a': {1, 2, 3}, 'b': {2}, 'c': {2, 3}}, [2, 3])
     ['a', 'c']
     """
     result: list[str] = []
