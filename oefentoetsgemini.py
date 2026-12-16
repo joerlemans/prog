@@ -126,4 +126,4 @@ class Shelter:
     def adopt(self, name: str) -> None:
         """
         """
-        
+        if name in self.
