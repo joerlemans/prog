@@ -32,7 +32,7 @@ def keys_containing(sets: dict[str, set[object]], values: list[object]) -> list[
                 contains = False
                 break
         if contains:
-            result.append
+            result.append()
     
         
         
