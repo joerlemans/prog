@@ -18,4 +18,4 @@ def group_by_first(inp: list[tuple[str, list[object]]]) -> dict[str, list[object
             result.update({i[0]: i[1]})
     return result
 
-def keys_containing(inp: dict[str, set[obj]])
+def keys_containing(inp: dict[str, set[object]])
