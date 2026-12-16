@@ -126,4 +126,4 @@ class Shelter:
     def adopt(self, name: str) -> None:
         """
         """
-        for i in 
+        for i in self.pets
