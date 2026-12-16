@@ -98,4 +98,7 @@ class Pet:
         self.species = species
     
     def __str__(self):
+        """
+        >>> Bello = Pet('Bello', 'hond')
+        """
         return f"{self.name} ({self.species})"
