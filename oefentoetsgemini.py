@@ -107,4 +107,5 @@ class Pet:
 
 class Shelter:
     
-    def __init__(self) -> None
+    def __init__(self) -> None:
+        
