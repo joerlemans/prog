@@ -108,4 +108,6 @@ class Pet:
 class Shelter:
     
     def __init__(self) -> None:
+        """
+        """
         self.pets: list[Pet] = []
