@@ -118,5 +118,6 @@ class Shelter:
         >>> s = Shelter()
         >>> p = Pet('Bello', 'hond')
         >>> s.add(p)
+        
         """
         self.pets.append(other)
