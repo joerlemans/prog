@@ -105,4 +105,5 @@ class Pet:
         """
         return f"{self.name} ({self.species})"
 
-class
+class Shelter:
+    
