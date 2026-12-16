@@ -76,6 +76,7 @@ class Gradebook:
         """
         >>> g = Gradebook()
         >>> g.add_grade('Jaap', 4.0)
+        >>> g.add_grade('Jaap', 4.0)
         >>> g.add_grade('Bert', 6.0)
         >>> print(g.overall_average())
         5.0
