@@ -26,7 +26,6 @@ def keys_containing(sets: dict[str, set[object]], values: list[object]) -> list[
     ['a', 'b']
     """
     result: list[str] = []
-    
     for i in sets:
         contains = True
         for k in values:
