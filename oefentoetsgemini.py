@@ -54,7 +54,7 @@ class Gradebook:
         >>> g = Gradebook()
         >>> g.add_grade('Jaap', 4.3)
         >>> print(g.grades)
-        {}
+        {'Jaap': [4.3]}
         """
         if student in self.grades:
             self.grades[student].append(grade)
