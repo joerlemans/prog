@@ -86,4 +86,4 @@ class Gradebook:
         for i in self.grades:
             score += sum(self.grades[i])
             grades += len(self.grades[i])
-        
+        return score / grades
