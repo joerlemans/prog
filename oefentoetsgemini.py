@@ -8,4 +8,4 @@ def group_by_first(inp: list[tuple[str, list[object]]]) -> dict[str, list[object
         if i[0] in result:
             
         else:
-            result.update({})
+            result.update({i[0]: i[1]})
