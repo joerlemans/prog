@@ -82,4 +82,4 @@ class Gradebook:
         5.0
         """
         for i in self.grades:
-            
+            sum(self.grades[i])
